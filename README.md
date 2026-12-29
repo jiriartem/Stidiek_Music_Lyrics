@@ -1,11 +1,20 @@
 # Stidiek Music Lyrics
 
-Archivo web estático para las letras y textos de canciones reunidos desde la carpeta **Stidiek - Letras**.
+Sitio estático para las letras originales de Stidiek, reunidas desde la carpeta de Drive **Stidiek - Letras**.
+
+## Criterios de publicación
+
+- Se incluyen canciones originales de Stidiek. No se publican letras de otros artistas ni adaptaciones.
+- Si la autoría de una canción no está clara, queda pendiente de confirmación.
+- Las canciones con acordes o notas ofrecen dos archivos: letra sola y letra con sus extras. En la copia con extras se conserva la disposición del material fuente.
+- El sitio mantiene los saltos de línea de las letras.
+
+## Estado de la revisión de Drive
+
+La página muestra 15 canciones propias identificadas hasta ahora. Se han retirado “Side with the Seeds”, “Strawberry Fields Forever” y el bloque de repertorio de InVerso que contenía una versión de “Somewhere Over the Rainbow”. “Tumbleweeds” se conserva como original de Stidiek.
+
+La carpeta de Drive también contiene poemas, duplicados, repertorios y documentos que todavía hay que revisar antes de incorporarlos. “Última carta” procede de una extracción OCR con fragmentos incompletos y necesita cotejo con el original.
 
 ## Sitio
 
-La página principal está en `index.html`. No requiere compilación ni dependencias. Para publicarla con GitHub Pages, selecciona la rama `main` y la carpeta raíz del repositorio en **Settings → Pages**.
-
-## Contenido
-
-La página conserva los títulos de los archivos fuente, mantiene las letras en bloques preformateados para respetar sus saltos de línea y distingue versiones y colaboraciones. Los poemarios ya publicados están enlazados desde Galaxiaplanism Lab.
+La página principal está en `index.html`. No requiere compilación ni dependencias. GitHub Pages se configura desde la rama `main` y la carpeta raíz del repositorio.
