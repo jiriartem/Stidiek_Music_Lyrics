@@ -6,8 +6,9 @@ Sitio estático para las letras originales de Stidiek, reunidas desde la carpeta
 
 - Se incluyen canciones originales de Stidiek. No se publican letras de otros artistas ni adaptaciones.
 - Si la autoría de una canción no está clara, queda pendiente de confirmación.
-- Las canciones con acordes o notas ofrecen dos archivos: letra sola y letra con sus extras. En la copia con extras se conserva la disposición del material fuente.
-- El sitio mantiene los saltos de línea de las letras.
+- Cada canción se puede leer directamente en la página y descargar como archivo de texto.
+- Las canciones con acordes o notas muestran ambas versiones en la página y ofrecen dos descargas: letra sola y letra con sus extras. En esta última se conserva la disposición del material fuente.
+- Se mantienen los saltos de línea de las letras.
 
 ## Estado de la revisión de Drive
 
