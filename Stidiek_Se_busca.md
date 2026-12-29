@@ -13,7 +13,7 @@
 | 06 | Fragile / Frágil | Por confirmar | Por confirmar | Copia impresa localizada. Comprobar el título en papel y digitalizar. |
 | 07 | Whatever | Por confirmar | Por confirmar | Copia impresa localizada. Cotejar el primer verso antes de duplicarla. El título no aparece en las 15 fichas de la web pero puede se runa de ellas. |
 | 08 | Empatía | Por confirmar | Por confirmar | Hay copias de [2006](https://docs.google.com/document/d/10v1oseIkC1Z93UUGLcnR7QVkwHmeJH_7/edit) y [2015 con acordes](https://docs.google.com/document/d/0B6eGxCboxI7ZUF8yNUNJc2JUTGM/edit). Comparar versiones. |
-| 09 | Inventario | Nati Goñi Idoate | Stidiek | Homenaje a Socorro Latasa. Localizar la letra y conservar la dedicatoria. |
+| 09 | Inventario | Socorro Latasa | Stidiek | Homenaje a Nati Goñi Idoate. Letra, partituras y grabación localizadas. Conservar la dedicatoria. |
 | 10 | Las cosas pequeñas | Puede ser instrumental | Por confirmar | Copia impresa localizada. Comprobar si contiene letra o solo música. |
 | 11 | Horas muertas | — | — | Impresa, según la interpretación del dictado. |
 | 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Ya publicada. Posibles copias en papel y ordenador. Contar una sola vez. |
@@ -73,7 +73,7 @@
 - Nº 50. Dictado literal: «Mass warning asterisk open warning asterisk no warning almohadilla uno». Posibles símbolos: `*` y `#1`.
 
 - La expresión «con sonido» precede a «Código deontológico». Confirmar si indica que hay audio, si pertenece al título o si es otra pista.
-- Se han anotado «Empatía» e «Inventario» como obras distintas. El crédito de Natie Goñi Idoate y el homenaje se han asociado provisionalmente a «Inventario».
+- Se han anotado «Empatía» e «Inventario» como obras distintas. Autoría del poema «Inventario»: Socorro Latasa; música de Stidiek. Dedicado a Nati Goñi Idoate, según confirmación del autor.
 
 - En la segunda tanda, «empresa» se ha interpretado como «impresa» y «neijo» como «Aijó». Las rayas en los créditos indican que no se han especificado.
 
@@ -91,7 +91,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 06 | ☐ | Dos fotos localizadas | Localizada | Correo «Frágiles acordes» con dos JPG; posible texto «Fragilidad» en recopilación local, cotejar. |
 | 07 | ☐ | ☐ | Localizada | MP3 en PC y `Whatever trad.txt` (encabezado «Cualquier cosa»). Cotejar con inglés y papel. |
 | 08 | Dos copias | ☐ | ☐ | Copias DOC de 2006 y 2015 también en PC; comparar con Reciclarte. |
-| 09 | [MP3](https://drive.google.com/file/d/1Llkxl21qEvwn0LtZC8jImNgrigANbUmv/view) y WAV | DOCX, TXT, partituras y MP3 localizados | ☐ | Correo «Poema: Inventario»; el nombre del archivo atribuye el poema a Socorro Latasa y la dedicatoria a Nati Goñi Idoate. Confirmar corrección de créditos. |
+| 09 | [MP3](https://drive.google.com/file/d/1Llkxl21qEvwn0LtZC8jImNgrigANbUmv/view) y WAV | DOCX, TXT, partituras y MP3 localizados | ☐ | Correo «Poema: Inventario»; el poema es de Socorro Latasa y está dedicado a Nati Goñi Idoate. Créditos confirmados. |
 | 10 | ☐ | ☐ | Localizada | Posible instrumental |
 | 11 | ☐ | ☐ | Por confirmar | PC: `HM.PPT` contiene letra con título «HORAS MUERTAS»; MP3 y WAV instrumental localizados. |
 | 12 | [PDF](https://drive.google.com/file/d/1YfTVUG3v8neNkdvsjVUb9XjpGzEVdxVQ/view) | ☐ | Por confirmar | Aijó · Comprobar ordenador. |
