@@ -83,54 +83,54 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 
 | Nº | Drives | Correo | Papel | Hallazgo o referencia |
 | --- | --- | --- | --- | --- |
-| 01 | ☐ | ☐ | ☐ | |
-| 02 | ☐ | ☐ | ☐ | |
-| 03 | ☐ | ☐ | ☐ | |
+| 01 | [MP3](https://drive.google.com/file/d/10EZmMdLEW0CfQiJjLuSYne-IJzTnnHAs/view) y WAV | Grabaciones localizadas | ☐ | También MP3 en PC; existen versiones recitadas. Falta texto. |
+| 02 | ☐ | MP3 localizado | ☐ | `Nunca_1.0.mp3` en el PC; correo «Nunca. Teresa Ramos». Falta texto. |
+| 03 | [MP3](https://drive.google.com/file/d/1yt8Qu2cPKvA8At-uOGmCkDeFRErGTfSX/view) y WAV | MP3 localizado | ☐ | Grabación de 2023 y recitado de Iosu Moracho Cortés. Falta texto. |
 | 04 | ☐ | ☐ | ☐ | |
 | 05 | ☐ | ☐ | ☐ | Fragmento sin título |
-| 06 | ☐ | ☐ | Localizada | Fragile / Frágil |
-| 07 | ☐ | ☐ | Localizada | Comprobar posible duplicado |
-| 08 | Dos copias | ☐ | ☐ | [Reciclarte, diapositiva 7](https://docs.google.com/presentation/d/1HlChBzluQg0eomjRN7I8vEN3CltKfyRkxHJOHKp_-wc/edit) |
-| 09 | ☐ | ☐ | ☐ | Homenaje a Socorro Latasa |
+| 06 | ☐ | Dos fotos localizadas | Localizada | Correo «Frágiles acordes» con dos JPG; posible texto «Fragilidad» en recopilación local, cotejar. |
+| 07 | ☐ | ☐ | Localizada | MP3 en PC y `Whatever trad.txt` (encabezado «Cualquier cosa»). Cotejar con inglés y papel. |
+| 08 | Dos copias | ☐ | ☐ | Copias DOC de 2006 y 2015 también en PC; comparar con Reciclarte. |
+| 09 | [MP3](https://drive.google.com/file/d/1Llkxl21qEvwn0LtZC8jImNgrigANbUmv/view) y WAV | DOCX, TXT, partituras y MP3 localizados | ☐ | Correo «Poema: Inventario»; el nombre del archivo atribuye el poema a Socorro Latasa y la dedicatoria a Nati Goñi Idoate. Confirmar corrección de créditos. |
 | 10 | ☐ | ☐ | Localizada | Posible instrumental |
-| 11 | ☐ | ☐ | Por confirmar | Revisar el papel. |
+| 11 | ☐ | ☐ | Por confirmar | PC: `HM.PPT` contiene letra con título «HORAS MUERTAS»; MP3 y WAV instrumental localizados. |
 | 12 | [PDF](https://drive.google.com/file/d/1YfTVUG3v8neNkdvsjVUb9XjpGzEVdxVQ/view) | ☐ | Por confirmar | Aijó · Comprobar ordenador. |
 | 13 | ☐ | ☐ | ☐ | Identificar título. |
-| 14 | Localizada | ☐ | ☐ | Comparar versiones. |
+| 14 | Localizada | ☐ | ☐ | `Piel 2006.doc` también en PC. |
 | 15 | ☐ | ☐ | ☐ |  |
 | 16 | Poema localizado | ☐ | ☐ | Comprobar versión musical. |
 | 17 | ☐ | ☐ | ☐ | Confirmar si es otro título. |
-| 18 | ☐ | ☐ | ☐ | Comprobar ambos idiomas. |
-| 19 | ☐ | ☐ | ☐ | Posible copia · También se dictó «Más reflejos». |
+| 18 | ☐ | ☐ | ☐ | PC: `FILOPATA.PPT`, texto en castellano verificado. Inglés por buscar. |
+| 19 | ☐ | ☐ | ☐ | PC: `E_Reflejos.mid`, posible pista; comprobar relación con la canción. |
 | 20 | ☐ | ☐ | ☐ |  |
-| 21 | Localizada | ☐ | ☐ | Alias de archivo · Vivir en ti. |
-| 22 | Inglés localizado | ☐ | Localizada | Misma hoja que la nº 23. Ver también nº 36. |
-| 23 | ☐ | ☐ | Localizada | Misma hoja que la nº 22. |
+| 21 | Localizada | ☐ | ☐ | `Vivir en ti 2006.DOC` también en PC; alias de archivo. |
+| 22 | Inglés localizado | ☐ | Localizada | PC: `LIQUID GIRL.PPT`, inglés con acordes verificado. Castellano por buscar. |
+| 23 | ☐ | ☐ | Localizada | PC: `S.PPT`; contiene letra y título S. Misma hoja que nº 22 según dictado. |
 | 24 | ☐ | ☐ | ☐ | Buscar por el comienzo. |
 | 25 | ☐ | ☐ | ☐ | Cero |
 | 26 | [PDF](https://drive.google.com/file/d/1pYkQKJuI9qfwpJr7fXU-sV39_g8XEXfR/view) | — | — | Publicada en ambos idiomas. |
 | 27 | [PDF](https://drive.google.com/file/d/1TKYFWa2XOl55xRzFpqSw6pRTdRxK2CFe/view) | — | — | Publicada. |
-| 28 | ☐ | ☐ | ☐ | Estos tres años · Prioridad alta. |
+| 28 | ☐ | ☐ | ☐ | Prioridad alta. Sin coincidencia en primera búsqueda por título en Drive, correo y PC. |
 | 29 | ☐ | ☐ | ☐ | Copia disponible según el autor. Ubicación por confirmar. |
 | 30 | ☐ | ☐ | ☐ | Confirmar grafía. |
-| 31 | ☐ | ☐ | ☐ | Buscar también por frase. |
-| 32 | Posible copia | ☐ | ☐ | Cotejar el comienzo «Él / uno / sólo él». |
-| 33 | Localizada | ☐ | ☐ | Confirmar si tiene otro título. |
-| 34 | Por cotejar | ☐ | ☐ | Comparar el primer verso. |
+| 31 | ☐ | ☐ | ☐ | PC: `Stidiek - Canción para los malditos.mp3` y varias mezclas WAV. Falta letra. |
+| 32 | Posible copia | ☐ | ☐ | PC: `ÉL.txt` con indicaciones de bajo/acordes y `ELIRYC.PPT`; coinciden en el comienzo. También MP3. |
+| 33 | Localizada | ☐ | ☐ | `Me quedé dormido mientras pensaba.doc` también en PC. |
+| 34 | [PDF](https://drive.google.com/file/d/1d_P9skrNS3roMaGnctmtuinSIBCHgIPm/view) | ☐ | ☐ | Cotejar con ficha publicada. |
 | 35 | ☐ | ☐ | ☐ | Buscar en inglés. |
 | 36 | ☐ | ☐ | Junto a Chica Líquida | Letra propia de esta ficha, distinta de «Chica Líquida». |
 | 37 | ☐ | ☐ | ☐ | Comprobar copia antes de buscar. |
-| 38 | Posible copia | ☐ | ☐ | Confirmar si son la misma canción. |
+| 38 | Posible copia | ☐ | ☐ | `Vivir en ti 2006.DOC` también en PC; comparar nº 21. |
 | 39 | ☐ | ☐ | ☐ |  |
-| 40 | ☐ | ☐ | ☐ | Posible versión en castellano. |
+| 40 | ☐ | ☐ | ☐ | PC: `BLUEWIN.HTM` (tablatura y acordes), `INVIERNO.HTM` («Triste invierno azul»); `Blue winter (Instr).mp3`. |
 | 41 | ☐ | ☐ | ☐ | Confirmar idiomas. |
 | 42 | ☐ | ☐ | ☐ |  |
-| 43 | ☐ | ☐ | Localizada | Misma hoja que la nº 53. Buscar también «Otras voces» y BVOOTCAES. |
-| 44 | ☐ | ☐ | ☐ | Confirmar grafía y posible versión en castellano. |
+| 43 | ☐ | ☐ | Localizada | PC: `BVOTCAES.DOC` contiene versos sobre botas/voces y encabezado entrelazado. La nº 53 sigue por localizar. |
+| 44 | ☐ | ☐ | ☐ | PC: MP3 «Nora joan dira» y versión instrumental; grafía confirmada por archivos. |
 | 45 | ☐ | ☐ | ☐ | Inglés ☐ · Castellano ☐ · Letras distintas. |
 | 46 | ☐ | ☐ | ☐ | Crisis |
 | 47 | ☐ | ☐ | ☐ | Nómada / Nomada |
-| 48 | ☐ | ☐ | ☐ | What We Must Overcome |
+| 48 | [Trascender.txt](https://drive.google.com/file/d/1bM36DBoh9CGk9n5bwcJgQeSXsl38il4q/view) y [Trascender2.txt](https://drive.google.com/file/d/1P1x2cvSlVchMk1riknoRivpbDG7EKbNf/view) (por cotejar) | ☐ | ☐ | PC: «What we must overcome» y «Trascender (WWMO)» MP3. Posible pareja de versiones. |
 | 49 | [PDF](https://drive.google.com/file/d/1zAXGVmPja5oD_8GCqDHtotWLk9xL-Prf/view) | — | — | Ambas versiones en la web. |
 | 50 | ☐ | ☐ | ☐ | Warning · Confirmar título y signos. |
 | 51 | ☐ | ☐ | ☐ | Decisión |
@@ -141,7 +141,19 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 56 | ☐ | ☐ | ☐ | Copia con acordes localizada por el autor. |
 | 57 | ☐ | ☐ | ☐ | Una nueva rutina |
 | 58 | ☐ | ☐ | ☐ | Blind Song |
-| 59 | ☐ | ☐ | ☐ | Priorizar una grabación o apuntes de cómo se toca. |
+| 59 | ☐ | ☐ | ☐ | Sin coincidencia exacta en primera búsqueda por título. No confundir con «Un planeta menos» sin confirmación. |
 | 60 | ☐ | ☐ | ☐ | Inglés · Con acordes. |
-| 61 | Repertorio y TXT | ☐ | ☐ | Grabación confirmada, pendiente de localizar. |
-| 62 | ☐ | ☐ | ☐ | Castellano · Con acordes. |
+| 61 | Repertorio y TXT | ☐ | ☐ | PC: MP3 «Montañas de cristal» y «Crystal mountains»; TXT de 2006 también local. Cotejar versión inglesa. |
+| 62 | ☐ | ☐ | ☐ | PC: `LLUVIA.PPT` con letra verificada; cotejar acordes y conservar original. |
+
+## Búsqueda en ordenador y correo · 29 de diciembre de 2026
+
+Se han localizado originales antiguos y grabaciones en el PC. Carpetas a revisar en siguientes tandas, con rutas relativas al perfil de Windows:
+
+- `Downloads/The little bee eater/Letras`: originales PPT, DOC y páginas HTML de canciones. Aquí se encuentran FILOPATA, S, HM, LIQUID GIRL, LLUVIA, ELIRYC, BLUEWIN e INVIERNO.
+- `Documents/Stidiek - Letras`: copias del repertorio, documentos de 2006, PDF y TXT.
+- `Music/recuperar docs`: `Whatever trad.txt`, `BVOTCAES.DOC` y la recopilación `Stidiek, algunas letras.doc`.
+- `Music/MP3/Stidiek & co` y `Desktop/Stidiek - MP3/Stidiek MP3 Lastfm`: grabaciones; consultar también `Music/iTunes`.
+- En el correo hay adjuntos de «Nunca», «Código deontológico», «El Pozo», «Inventario» y «Frágiles acordes». Los datos de acceso se mantienen en el correo original.
+
+La búsqueda inicial por título en Drive y correo se ha complementado con la revisión de las carpetas Stidiek - Letras y Stidiek - Audios de Drive. Las coincidencias de nombre de las fuentes musicales quedan pendientes de cotejo antes de incorporarlas al cancionero. Se mantiene la numeración de las 62 entradas provisionales.
