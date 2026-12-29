@@ -30,3 +30,10 @@ Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha 
 - Usa «Zabaldika's mistake» para la ficha identificada como `go-away`. «+ Albertico» es una anotación personal o dedicatoria.
 - Mantén el título «Bapatean». Sigue pendiente confirmar la colocación exacta de sus acordes.
 - «No Advice» y «No quiero consejos» comparten ficha. También comparten ficha las dos versiones de «Comet» e «Ideas desde las estrellas». El título de la versión inglesa de `esfeo` es «Each Song For Each One».
+- «Estos tres años» es el título confirmado de la canción que en X.HTM figura como «Tres años».
+- Conserva las dos versiones de «Horas muertas» y las tres de «S» en sus respectivas fichas.
+- «Wrong Song» es la versión inglesa de «La canción equivocada». «Nota para su pistola» es la versión castellana de «Bizarre Note to Her Gun». Las letras inglesas completas están pendientes.
+- «Villancico» y «After Christmas» comparten ficha. «Whatever», «Cualquier cosa» y «Banan-banan / Una a una» comparten música y se reúnen como variantes; falta la letra inglesa de Whatever.
+- «Vivir en mí» y «Vivir en ti» son variantes similares que cambian de persona. Conserva cada letra cuando se localice; el documento llamado «Vivir en ti 2006.DOC» contiene «Vivir en mí».
+- Conserva las versiones antiguas de las cuatro canciones del cancionero D.I.C.E. ya publicadas, dentro de las mismas fichas.
+- Cuando exista un archivo original autorizado de la canción, consérvalo en `originales/` y enlázalo con `download` desde su ficha. Evita publicar repertorios colectivos completos con material ajeno.
