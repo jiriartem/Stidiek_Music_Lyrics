@@ -20,12 +20,36 @@ header p{max-width:65ch;color:var(--muted)}h1{font-size:clamp(2rem,7vw,3.8rem);l
 details{border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
 summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;cursor:pointer;font-size:1.12rem;font-weight:700;list-style-position:inside}
 summary::marker{color:var(--accent)}summary small{flex:none;color:var(--muted);font-size:.77rem;font-weight:600}
-.versions{margin:0;padding:0 18px 12px;color:var(--muted);font-size:.92rem}.versions a{display:inline-block;padding:.2rem 0}.source{margin:0;padding:0 18px 12px;color:var(--muted);font-size:.85rem}code{overflow-wrap:anywhere}
+.versions{margin:0;padding:0 18px 12px;color:var(--muted);font-size:.92rem}.versions a{display:inline-block;padding:.2rem 0}code{overflow-wrap:anywhere}
 pre{margin:0;padding:18px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid var(--line);font:inherit;line-height:1.7}
-.version-block h3{margin:0;padding:14px 18px 4px;font-size:1rem;color:var(--accent)}.version-block + .version-block{margin-top:16px;border-top:1px solid var(--line)}.review-note{margin:0;padding:8px 18px 12px;color:#ffd18a;font-size:.9rem}.back{margin:0;padding:10px 18px;border-top:1px solid var(--line);font-size:.9rem}
+.version-block h3{margin:0;padding:14px 18px 4px;font-size:1rem;color:var(--accent)}.version-block + .version-block{margin-top:16px;border-top:1px solid var(--line)}.back{margin:0;padding:10px 18px;border-top:1px solid var(--line);font-size:.9rem}
 footer{padding:24px 4px;color:var(--muted);font-size:.9rem}
 @media(max-width:540px){.index{columns:1}summary{align-items:flex-start;flex-direction:column;gap:2px}.panel{padding:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{color-scheme:dark;--accent:#ffa4b6}
+nav h2{margin-top:0}
+.index a{display:inline-block;padding:6px 0;text-underline-offset:4px}
+.track>details[open]{border-color:#6d85a7}
+summary::after{content:"＋";color:var(--accent);font-size:1.35rem}
+details[open]>summary::after{content:"−"}
+summary small{margin-left:auto}
+.versions{display:flex;flex-wrap:wrap;gap:8px}
+.versions a,.jump a,.back a{display:inline-flex;align-items:center;padding:10px 12px;min-height:44px;text-decoration:none;border:1px solid #53667f;border-radius:10px}
+.versions a:hover,.jump a:hover,.back a:hover{background:#293951}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 14px}
+.jump a{font-size:.92rem;color:var(--text);background:#253349}
+h3,h4{scroll-margin-top:12px}
+.version-block h3{font-size:1.13rem;padding:14px 18px}
+h4{margin:0;padding:12px 18px;background:#141a26;line-height:1.5}
+h4 small{color:var(--muted);font-weight:500;margin-left:.7em}
+pre{font-size:1.05rem}
+pre.score,pre.poem{white-space:pre;overflow-wrap:normal;overflow-x:auto;font:clamp(.875rem,2.7vw,1.02rem)/1.52 ui-monospace,"DejaVu Sans Mono",monospace;font-variant-ligatures:none;tab-size:8}
+pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
+.credits,.note{margin:0;padding:14px 18px;color:var(--muted);font-size:.95rem;line-height:1.65}
+.note{color:#ffd99f}
+.back{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:540px){summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px}summary small{grid-column:1;margin:0}summary::after{grid-column:2;grid-row:1/3}pre{padding:14px}.jump,.versions{padding-left:14px}}
 </style>
 </head>
 <body>
@@ -33,32 +57,29 @@ footer{padding:24px 4px;color:var(--muted);font-size:.9rem}
 <header>
 <p class="kicker">Archivo musical de Stidiek</p>
 <h1>Music Lyrics</h1>
-<p>Letras y textos de canciones reunidos desde la carpeta <strong>Stidiek - Letras</strong>. El índice conserva los títulos de origen; las versiones y colaboraciones aparecen señaladas.</p>
+<p>15 canciones de Stidiek en castellano, euskera e inglés. Elige un título para leer la letra o descargarla. Las versiones con acordes conservan la alineación al desplazarte en horizontal.</p>
 <p><a href="#indice">Ir al índice de canciones ↓</a></p>
 </header>
 <nav class="panel" id="indice" aria-label="Índice de letras">
 <h2>Índice</h2>
-<ul class="index"><li><a href="#banan-banan">Banan-banan</a></li>
+<ul class="index"><li><a href="#banan-banan">Banan-banan / Una a una</a></li>
 <li><a href="#nacimiento-de-un-villano">Nacimiento de un villano</a></li>
-<li><a href="#el-mismo">El mismo</a></li>
+<li><a href="#el-mismo">El mismo / Berdina</a></li>
 <li><a href="#en-blanco">En blanco</a></li>
 <li><a href="#dressed-in-chains">Dressed in Chains</a></li>
-<li><a href="#esfeo">Esfeo</a></li>
-<li><a href="#dia-frio">Día frío</a></li>
-<li><a href="#comet">Comet</a></li>
-<li><a href="#ultima-carta">Última carta</a></li>
+<li><a href="#esfeo">Each Song For Each One / Distancias vacías</a></li>
+<li><a href="#dia-frio">Un día frío</a></li>
+<li><a href="#comet">Following You, Comet / Ideas desde las estrellas</a></li>
+<li><a href="#ultima-carta">La última carta</a></li>
 <li><a href="#bapatean">Bapatean</a></li>
 <li><a href="#amigos-atras">Amigos atrás</a></li>
-<li><a href="#xmas">Xmas</a></li>
-<li><a href="#advice">Advice</a></li>
-<li><a href="#go-away">Go Away</a></li>
-<li><a href="#tumbleweeds-revisada">Tumbleweeds (revisada)</a></li>
-</ul>
-</nav>
+<li><a href="#xmas">After Christmas</a></li>
+<li><a href="#advice">No Advice / No quiero consejos</a></li>
+<li><a href="#go-away">Zabaldika's mistake</a></li>
+<li><a href="#tumbleweeds-revisada">Tumbleweeds</a></li></ul></nav>
 <section aria-label="Letras de canciones">
-<article id="banan-banan" class="track"><details><summary><span>Banan-banan</span><small>Letra</small></summary><p class="versions"><a href="letras/banan-banan-letra.txt" download>Descargar solo la letra</a></p><p class="source">Archivo fuente: <code>Banan-banan</code></p><section class="version-block"><h3>Letra</h3><pre>Una a una
-
-Ven y di lo que quieras
+<article id="banan-banan" class="track"><details><summary><span>Banan-banan / Una a una</span><small>ES · EU</small></summary>
+<div class="jump"><a href="#banan-banan-letra-es">Castellano</a><a href="#banan-banan-letra-eu">Euskera</a></div><div class="versions"><a href="letras/banan-banan-letra.txt" download>Descargar solo letra</a></div><section class="version-block" id="banan-banan-letra"><h3>Solo letra</h3><h4 id="banan-banan-letra-es"><span lang="es">Una a una</span><small>Castellano</small></h4><pre lang="es">Ven y di lo que quieras
  ven y di lo que quieras decir
  cualquier cosa me vale
  no hace falta que me hagas reir
@@ -84,11 +105,8 @@ Ven
  una a una
  todas
  una a una
- todas
-
-Banan Banan
-
-Nahi duzuna esanez
+ todas</pre>
+<h4 id="banan-banan-letra-eu"><span lang="eu">Banan-banan</span><small>Euskera</small></h4><pre lang="eu">Nahi duzuna esanez
 Nahi duzuna esanez, zatoz
 Gauza bera esateko
 Gauza bera esateko, ez
@@ -110,12 +128,13 @@ Malkoak gorantz erortzen bezala
 Banan-banan
  piztuko dugu
 Izarrak,
-Zeru osoa</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="nacimiento-de-un-villano" class="track"><details><summary><span>Nacimiento de un villano</span><small>Letra</small></summary><p class="versions"><a href="letras/nacimiento-de-un-villano-letra.txt" download>Descargar solo la letra</a> · <a href="letras/nacimiento-de-un-villano-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>Nacimiento de un villano.docx</code></p><section class="version-block"><h3>Letra</h3><pre>Nacimiento de un villano
-¡Cuantas palabras desgastad                                                               as
- por…  tantas mentiras!
+Zeru osoa</pre>
+</section><p class="back"><a href="#banan-banan">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="nacimiento-de-un-villano" class="track"><details><summary><span>Nacimiento de un villano</span><small>ES · EU</small></summary>
+<div class="jump"><a href="#nacimiento-de-un-villano-letra-es">Castellano</a><a href="#nacimiento-de-un-villano-letra-eu">Euskera</a><a href="#nacimiento-de-un-villano-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/nacimiento-de-un-villano-letra.txt" download>Descargar solo letra</a><a href="letras/nacimiento-de-un-villano-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="nacimiento-de-un-villano-letra"><h3>Solo letra</h3><h4 id="nacimiento-de-un-villano-letra-es"><span lang="es">Nacimiento de un villano</span><small>Castellano</small></h4><pre lang="es">¡Cuantas palabras desgastadas
+por… tantas mentiras!
 ¡Cuántos recursos desperdiciados
- por… tanta avaricia
+por… tanta avaricia
 
 ¡Cuántas casa vacías!
 ¡Cuántos paisajes rotos!
@@ -123,16 +142,15 @@ Zeru osoa</pre></section><p class="back"><a href="#indice">Volver al índice ↑
 ¡Cuántas mujeres muertas!
 
 ¿Dónde quedan los valores tapados
- por lo sagrado?
+por lo sagrado?
 ¿Por qué seguir creciendo ciegos
- dejando que el mundo colapse?
+dejando que el mundo colapse?
 
 ¡Cuántas especies menos!
 ¡Cuánta basura absurda!
 ¿Qué hacemos con el tiempo?
-¡Que desperdicio de tiempo!
-
-Zenbat hitz
+¡Que desperdicio de tiempo!</pre>
+<h4 id="nacimiento-de-un-villano-letra-eu"><span lang="eu">Nacimiento de un villano</span><small>Euskera</small></h4><pre lang="eu">Zenbat hitz
  higatzen dituzun!
  gezurrengatik!
 
@@ -156,115 +174,118 @@ Animali aniztasun gutxi!
 Zenbat zabor zentzugabe!
 
 Daukagun denbora guztia
- alferrik galdutako denbora da.</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>Nacimiento de un villano
-Mi-                                 Fa#                  Si-        Do 
-¡Cuantas palabras desgastad                                                               as
-Mi-                 Fa#                 Sol        La 
- por…  tantas mentiras!
-Mi-                                 Fa#                  Si-        Do 
+ alferrik galdutako denbora da.</pre>
+</section>
+<section class="version-block" id="nacimiento-de-un-villano-extras"><h3>Letra con acordes y notas</h3><h4 id="nacimiento-de-un-villano-extras-es"><span lang="es">Nacimiento de un villano</span><small>Castellano</small></h4><pre lang="es" class="score" tabindex="0" role="region" aria-label="Nacimiento de un villano · Castellano · Letra con acordes y notas">Mi-           Fa#       Si- Do
+¡Cuantas palabras desgastadas
+Mi-   Fa#    Sol  La
+ por… tantas mentiras!
+Mi-           Fa#       Si- Do
 ¡Cuántos recursos desperdiciados
-Mi-                 Fa#                 Sol        La 
+Mi-   Fa#     Sol  La
  por… tanta avaricia
 
-
-Mi-        Fa#  Mi-                 “Fa#- Sib7 Fa#-“
+Mi- Fa# Mi-    “Fa#- Sib7 Fa#-“
 ¡Cuántas casa vacías!
-Mi-        Fa#  Sol                 “Si- Re#7 Si-“
+Mi- Fa# Sol   “Si- Re#7 Si-“
 ¡Cuántos paisajes rotos!
-Mi-        Fa#  Sol                 “Si- Re#7 Si-“
+Mi- Fa# Sol   “Si- Re#7 Si-“
 ¡Cuánto mirar a otro lado!
-Mi-        Fa#  Sol                 “Re- Fa#7 Re-“
+Mi- Fa# Sol   “Re- Fa#7 Re-“
 ¡Cuántas mujeres muertas!
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Mi-                                 Fa#                  Si-        Do 
+Mi-         Fa#        Si-  Do
 ¿Dónde quedan los valores tapados
-Mi-                 Fa#                 Sol        La 
+Mi-     Fa#    Sol  La
  por lo sagrado?
-Mi-                                 Fa#                  Si-        Do 
+Mi-           Fa#       Si-  Do
 ¿Por qué seguir creciendo ciegos
-Mi-                 Fa#                 Sol        La 
+Mi-    Fa#    Sol  La
  dejando que el mundo colapse?
 
-
-
-
-Mi-        Fa#  Mi-                 “Fa#- Sib7 Fa#-“
+Mi- Fa# Mi-   “Fa#- Sib7 Fa#-“
 ¡Cuántas especies menos!
-Mi-        Fa#  Sol                 “Si- Re#7 Si-“
+Mi- Fa# Sol   “Si- Re#7 Si-“
 ¡Cuánta basura absurda!
-Mi-        Fa#  Sol                 “Si- Re#7 Si-“
+Mi- Fa# Sol “Si- Re#7 Si-“
 ¿Qué hacemos con el tiempo?
-Mi-        Fa#  Sol                 “Re- Fa#7 Re-“
-¡Que desperdicio de tiempo!
-
-
-Zenbat hitz
+Mi- Fa# Sol   “Re- Fa#7 Re-“
+¡Que desperdicio de tiempo!</pre>
+<h4 id="nacimiento-de-un-villano-extras-eu"><span lang="eu">Nacimiento de un villano</span><small>Euskera</small></h4><pre lang="eu">Zenbat hitz
  higatzen dituzun!
  gezurrengatik!
-
 
 Alferrik galdutako
  baliabideak
  zikoizkeriagatik
- 
+
 Zenbat etxe hutsik!
 Zenbat paisaia hautsi!
-
 
 Zenbat urrun begiratu!
 Zenbat emakume hil!
 
-
 Non geratzen dira balioak
 sakratuak estalita?
-
 
 Zergatik jarraitu itsu hazten
 ama lur lehorraren gainean?
 
-
 Animali aniztasun gutxi!
 Zenbat zabor zentzugabe!
 
+Daukagun denbora guztia
+ alferrik galdutako denbora da.</pre>
+</section><p class="back"><a href="#nacimiento-de-un-villano">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="el-mismo" class="track"><details><summary><span>El mismo / Berdina</span><small>ES · EU</small></summary>
+<div class="jump"><a href="#el-mismo-letra-es">Castellano</a><a href="#el-mismo-letra-eu">Euskera</a><a href="#el-mismo-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/el-mismo-letra.txt" download>Descargar solo letra</a><a href="letras/el-mismo-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="el-mismo-letra"><h3>Solo letra</h3><h4 id="el-mismo-letra-es"><span lang="es">El mismo</span><small>Castellano</small></h4><pre lang="es">De todos los deseos
+ de todos los anhelos
+ de todos los caminos
+ de todos los destinos
+ siempre
+ elijo
+el mismo
 
-Daukagun denbora guztia 
- alferrik galdutako denbora da.</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="el-mismo" class="track"><details><summary><span>El mismo</span><small>Letra</small></summary><p class="versions"><a href="letras/el-mismo-letra.txt" download>Descargar solo la letra</a> · <a href="letras/el-mismo-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>Mismo</code></p><section class="version-block"><h3>Letra</h3><pre>el mismo
+Porque el resto siempre falla
+ porque el resto  se derrumba
+ porque me llena la luna
+ porque me vacía el alma
+ siempre
+ he sido
+ el mismo
 
-De todos los deseos
+Cuando se me acaba el tiempo
+ cuando nace un día nuevo
+ cuando los problemas grandes
+ de lejos son pequeños
+ siempre
+ sueño
+ lo mismo</pre>
+<h4 id="el-mismo-letra-eu"><span lang="eu">Berdina</span><small>Euskera</small></h4><pre lang="eu">Nahi guztien artean
+Irrika guztien artean
+Bide guztien artean
+Helmuga guztien artean
+Beti
+ bera
+ aukeratzen dut
+
+Askotan galtzen delako
+Ia dena erortzen delako
+Ilargia betetzen didalako
+Arima husten didalako
+Beti
+ berdina
+ izan naiz
+
+Denbora amaitzen denean
+Eguna jaiotzen denean
+Arazo handiek, aldentzean,
+ txikiak diruditenean
+beti
+ abesti bat
+ amesten dut</pre>
+</section>
+<section class="version-block" id="el-mismo-extras"><h3>Letra con acordes y notas</h3><h4 id="el-mismo-extras-es"><span lang="es">El mismo</span><small>Castellano</small></h4><pre lang="es" class="score" tabindex="0" role="region" aria-label="El mismo · Castellano · Letra con acordes y notas">De todos los deseos
  de todos los anhelos
  de todos los caminos
  de todos los destinos
@@ -297,9 +318,19 @@ Descend2:
 Into Chorus:
  1F32 0222/0 Let the 3 string fall to empty 0 as riff
 
-berdina
+El mismo (acordes)
 
-Nahi guztien artean
+Do La-+ abierto (1) (2)  5 6
+ riff si la sol#
+
+5 cuerda 2 y 3
+Fa mi- re- do
+6 cuerda 3 y 4
+Si(la) La(sol) La(sol) Sol(mi)
+
+Estribillo
+Fa Mi(la)..mi-</pre>
+<h4 id="el-mismo-extras-eu"><span lang="eu">Berdina</span><small>Euskera</small></h4><pre lang="eu">Nahi guztien artean
 Irrika guztien artean
 Bide guztien artean
 Helmuga guztien artean
@@ -321,89 +352,89 @@ Arazo handiek, aldentzean,
  txikiak diruditenean
 beti
  abesti bat
- amesten dut</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>el mismo    
-
-
-De todos los deseos
- de todos los anhelos
- de todos los caminos
- de todos los destinos
- siempre
- elijo
-el mismo
-       
-Porque el resto siempre falla
- porque el resto  se derrumba
- porque me llena la luna
- porque me vacía el alma
- siempre  
- he sido
- el mismo
-
-
-Cuando se me acaba el tiempo
- cuando nace un día nuevo
- cuando los problemas grandes
- de lejos son pequeños
- siempre
- sueño
- lo mismo       
-
-
-
-
-C* A*+Dm RiffNotes (B A G#)
-
-
-Descend From 4 string / 3/4 strings:
- 8Dm 7C/Em 5Dm 3C
-Descend2:
- 7B77 (repeated2x) 5A55 3G24
-Into Chorus:
- 1F32 0222/0 Let the 3 string fall to empty 0 as riff
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-berdina    
-
-
-Nahi guztien artean
-Irrika guztien artean
-Bide guztien artean
-Helmuga guztien artean
-Beti
- bera 
- aukeratzen dut
-
-
-Askotan galtzen delako
-Ia dena erortzen delako
-Ilargia betetzen didalako
-Arima husten didalako
-Beti
- berdina
- izan naiz
-
-
-Denbora amaitzen denean
-Eguna jaiotzen denean
-Arazo handiek, aldentzean,
- txikiak diruditenean
-beti 
- abesti bat
- amesten dut</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="en-blanco" class="track"><details><summary><span>En blanco</span><small>Letra</small></summary><p class="versions"><a href="letras/en-blanco-letra.txt" download>Descargar solo la letra</a> · <a href="letras/en-blanco-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>En blanco.docx</code></p><section class="version-block"><h3>Letra</h3><pre>...
+ amesten dut</pre>
+</section><p class="back"><a href="#el-mismo">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="en-blanco" class="track"><details><summary><span>En blanco</span><small>ES</small></summary>
+<div class="jump"><a href="#en-blanco-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/en-blanco-letra.txt" download>Descargar solo letra</a><a href="letras/en-blanco-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="en-blanco-letra"><h3>Solo letra</h3><pre lang="es" class="poem" tabindex="0" role="region" aria-label="En blanco · Solo letra">...
+No sé
+         porqué
+                     no puedes ver
+que vives
+                siempre el mismo
+                                               día.
+Tristes colores
+                        desvanecidos
+por el tiempo
+                     perdido,
+                                    en vano.
+Ya sólo te queda
+                            blanco y negro,
+ya no tienes
+                    siquiera,
+                                    grises
+Y hay quien te dice,
+                                 todavía:
+‘Dos colores te complican
+                                           la vida;
+mejor
+          deja tu mente
+en
+    un
+         solo
+                 color
+deja
+        tu mente
+                        en blanco,
+                                           en blanco,
+                                                             deja de pensar’.
+¿Cómo puedo hacer
+                                que descubras
+que todos
+                tus movimientos
+                                             son lentos?
+Si cada palabra
+                         que dices
+suena como
+                    el silencio,
+                                        vacía.
+Quiero despertarte
+                               con una
+                                              sorpresa
+                                                             llena de vida,
+distinta.
+Y hay quien te dice
+                                de memoria:
+‘Permanecer es otra historia
+                                              más sencilla;
+mejor
+          deja tu cuerpo
+dormido,
+              por
+                     favor
+deja
+        tu cuerpo
+                         inmóvil
+                                        inmóvil
+                                                     quédate quieto ya’.
+No te sorprendas
+                            de que diga:
+‘Todo eso es una aburrida
+                                             mentira;
+mejor
+           abre los ojos
+y deja
+          que
+                 entre
+                           yo
+deja
+        en tus ojos
+                            colores
+                                          figuras
+                                                       empieza a mirar
+                                     empiézate a mover
+                        empieza a pensar</pre>
+</section>
+<section class="version-block" id="en-blanco-extras"><h3>Letra con acordes y notas</h3><pre lang="es" class="poem" tabindex="0" role="region" aria-label="En blanco · Letra con acordes y notas">...
 No sé
          porqué
                      no puedes ver
@@ -481,87 +512,7 @@ deja
                                                        empieza a mirar
                                      empiézate a mover
                         empieza a pensar
-   (DO*)                        (SI-7)
-(SI-7)                (DO*)....
-SO- FA RE
-SI-7, DO* SI-7...</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>...
-No sé
-         porqué
-                     no puedes ver
-que vives
-                siempre el mismo
-                                               día.
-Tristes colores
-                        desvanecidos
-por el tiempo
-                     perdido,
-                                    en vano.
-Ya sólo te queda
-                            blanco y negro,
-ya no tienes
-                    siquiera,
-                                    grises
-Y hay quien te dice,
-                                 todavía:
-‘Dos colores te complican
-                                           la vida;
-mejor
-          deja tu mente
-en
-    un
-         solo
-                 color
-deja
-        tu mente
-                        en blanco,
-                                           en blanco,
-                                                             deja de pensar’.
-¿Cómo puedo hacer
-                                que descubras
-que todos
-                tus movimientos
-                                             son lentos?
-Si cada palabra
-                         que dices
-suena como
-                    el silencio,
-                                        vacía.
-Quiero despertarte
-                               con una
-                                              sorpresa
-                                                             llena de vida,
-distinta.
-Y hay quien te dice
-                                de memoria:
-‘Permanecer es otra historia
-                                              más sencilla;
-mejor
-          deja tu cuerpo
-dormido,
-              por
-                     favor
-deja
-        tu cuerpo
-                         inmóvil
-                                        inmóvil
-                                                     quédate quieto ya’.
-No te sorprendas
-                            de que diga:
-‘Todo eso es una aburrida
-                                             mentira;
-mejor
-           abre los ojos
-y deja
-          que
-                 entre
-                           yo
-deja
-        en tus ojos
-                            colores
-                                          figuras
-                                                       empieza a mirar
-                                     empiézate a mover
-                        empieza a pensar
+
 ARPEGIO SOLOS:
 3:            4                                2
 4:    2          2       0          0            0      0
@@ -570,7 +521,7 @@ ARPEGIO SOLOS:
 PASO SOLOS:
 1:        2  0
 2:                3 0
-3: ...2 
+3: ...2
 (SI-7)                (DO*)....
 ‘BAJO’ SOLOS:
 6: 3 5 3  5/7 7 7  7 7 6 5
@@ -579,17 +530,39 @@ SOL- LA- SIB
 SOL- LA- SIB
 SO- FA RE
 SOL- FA DO
-SI-7, DO* SI-7...</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="dressed-in-chains" class="track"><details><summary><span>Dressed in Chains</span><small>Letra</small></summary><p class="versions"><a href="letras/dressed-in-chains-letra.txt" download>Descargar solo la letra</a> · <a href="letras/dressed-in-chains-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>dressedinchains.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>‘DRESSED IN CHAINS’JLI
-I SAW A GIRL, DRESSED IN GLASS
+SI-7, DO* SI-7...
+
+DO*:
+1: 0
+2: 0
+3: 4
+4: 2
+5: 3
+6: 0
+
+SI-7:
+1: 2
+2: 0
+3: 2
+4: 0
+5: 2
+6: 0
+
+FINAL:
+¿ SOL RE LA DO... ?</pre>
+</section><p class="back"><a href="#en-blanco">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="dressed-in-chains" class="track"><details><summary><span>Dressed in Chains</span><small>EN</small></summary>
+<div class="jump"><a href="#dressed-in-chains-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/dressed-in-chains-letra.txt" download>Descargar solo letra</a><a href="letras/dressed-in-chains-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="dressed-in-chains-letra"><h3>Solo letra</h3><pre lang="en">I SAW A GIRL, DRESSED IN GLASS
 STARING AT ME, WITH A SMILE FLYING AROUND
 I TRIED TO SEE, THE COLOUR OF HER EYES
 BUT A FADING LIGHT, BLINDED MY SIGHT
 EVERYTHING AROUND HER, HAD NO SENSE AT ALL
 SHE BECAME THE ONLY THING, THROUGH I COULD SEE
+
 WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
 I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS
 I WAS BLIND AGAIN
+
 THAT CHAINS OF HATRED, CHAINS OF JEALOUS LOVE
 SAID SHE WAS NOT MINE, BUT I DIDN’T WANT HER THAT WAY
 I FELT I WAS IN CHAINS TOO, I FELT I WAS INSANE
@@ -600,223 +573,337 @@ MADE ME FORGET (EVERYTHING I KNEW), ‘TIL I WAS READY TO LEARN (AGAIN)
 WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
 I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS
 OUT OF MINE EVERY TIME AFTER TIME I WAS BLIND I NEVER WANTED HER TO BE MINE
+
 I’M NOT THAT KIND, NOT A MAN LIKE THAT
 I WOULD LET YOU GO JUST TO SEE YOU GO WITHOUT SORE
-(MUSIC)
+
 WE COULDN’T GO TO THE MOUNTAINS
 AND SO THE MOUNTAINS CAME TO US
 YEAH, BUT SOMETIMES SHE WAS AFRAID
 AND SHE STAYED FOR DAYS AWAY
+
 WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
 I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS
 OUT OF MINE EVERY TIME AFTER TIME, I WAS BLIND, I NEVER WANTED HER TO BE MINE
 AND TODAY WE CAN SAY WE JUST FELT THIS TALE WILL NEVER END
 I DON’T CARE WHAT THEY SAY ‘BOUT THE CHAINS YEAH, THEY DON’T UNDERSTAND
+
 I THINK ABOUT THE CHAINS, YEAH I THINK ABOUT IT
 THE ONLY THING IMPERFECT
-AND THAT MAKES THIS REAL</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>‘DRESSED IN CHAINS’JLI
-MI- SOL 
-I SAW A GIRL, DRESSED IN GLASS
-SI- LA STARING AT ME, WITH A SMILE FLYING AROUND
-MI- SOL 
+AND THAT MAKES THIS REAL</pre>
+</section>
+<section class="version-block" id="dressed-in-chains-extras"><h3>Letra con acordes y notas</h3><pre lang="en" class="score" tabindex="0" role="region" aria-label="Dressed in Chains · Letra con acordes y notas">MI-            SOL
+ I SAW A GIRL, DRESSED IN GLASS
+ SI-                   LA-
+STARING AT ME, WITH A SMILE FLYING AROUND
+  MI-               SOL
 I TRIED TO SEE, THE COLOUR OF HER EYES
- SI- LA BUT A FADING LIGHT, BLINDED MY SIGHT
- MI- SOL 
+     SI-               LA-
+BUT A FADING LIGHT, BLINDED MY SIGHT
+  MI-                   SOL
 EVERYTHING AROUND HER, HAD NO SENSE AT ALL
- SI- LA SHE BECAME THE ONLY THING, THROUGH I COULD SEE
- RE LA- SI WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
- RE LA- DO
-I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS 
- MI- SOL SI- LA-...
-I WAS BLIND AGAIN
-MI- SOL 
+  SI-                             LA-
+SHE BECAME THE ONLY THING, THROUGH I COULD SEE
+
+      RE                                LA-        SI-
+WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
+      RE                                    LA-              DO
+I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS
+MI-                SOL SI- LA-...
+ I WAS BLIND AGAIN
+
+  MI-                     SOL
 THAT CHAINS OF HATRED, CHAINS OF JEALOUS LOVE
-SI- LA SAID SHE WAS NOT MINE, BUT I DIDN’T WANT HER THAT WAY
-MI- SOL 
-I FELT I WAS IN CHAINS TOO, I FELT I WAS INSANE
-SI- LA BUT I WAS CURED WITH KISSES, I DIDN’T RUN TO REACH THE END
-MI- SOL 
+SI-                                 LA-
+SAID SHE WAS NOT MINE, BUT I DIDN’T WANT HER THAT WAY
+MI-                             SOL
+  I FELT I WAS IN CHAINS TOO, I FELT I WAS INSANE
+    SI-                              LA-
+BUT I WAS CURED WITH KISSES, I DIDN’T RUN TO REACH THE END
+     MI-                             SOL
 CRYSTAL SKIN (IN HER EYES A GHOST), THE GIRL I LOVE THE MOST
-SI- LA MADE ME FORGET (EVERYTHING I KNEW), ‘TIL I WAS READY TO LEARN (AGAIN)
- 
- RE LA- SI WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
- RE LA- SI I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS 
- RE LA- DO
+   SI-                                     LA-
+MADE ME FORGET (EVERYTHING I KNEW), ‘TIL I WAS READY TO LEARN (AGAIN)
+
+        RE                              LA-        SI-
+WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
+        RE                                  LA-            SI-
+I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS
+           RE                                         LA-            DO
 OUT OF MINE EVERY TIME AFTER TIME I WAS BLIND I NEVER WANTED HER TO BE MINE
- LA- DO MI- SOL 
+
+ LA-          DO       MI-        SOL
 I’M NOT THAT KIND, NOT A MAN LIKE THAT
- LA- DO MI- SOL LA- DO MI- SOL...
+   LA-         DO       MI-        SOL            LA- DO MI- SOL...
 I WOULD LET YOU GO JUST TO SEE YOU GO WITHOUT SORE
-(MUSIC) 
-MI- SOL 
-WE COULDN’T GO TO THE MOUNTAINS
- SI- LA AND SO THE MOUNTAINS CAME TO US
- RE- LA YEAH, BUT SOMETIMES SHE WAS AFRAID
- SI7 MI AND SHE STAYED FOR DAYS AWAY
-RE LA- SI WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
- RE LA- SI I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS 
- RE LA- SI OUT OF MINE EVERY TIME AFTER TIME, I WAS BLIND, I NEVER WANTED HER TO BE MINE
- RE LA- SI AND TODAY WE CAN SAY WE JUST FELT THIS TALE WILL NEVER END
- RE LA- DO
-I DON’T CARE WHAT THEY SAY ‘BOUT THE CHAINS YEAH, THEY DON’T UNDERSTAND 
- MI- SOL 
+
+(MUSIC)
+
+MI-              SOL
+ WE COULDN’T GO TO THE MOUNTAINS
+ SI-                  LA-
+AND SO THE MOUNTAINS CAME TO US
+RE-                         LA-
+ YEAH, BUT SOMETIMES SHE WAS AFRAID
+SI7                      MI-
+AND SHE STAYED FOR DAYS AWAY
+
+     RE                              LA-        SI-
+WHEN I MET HER THAT WAY I JUST FELT SHE SEEMED SO CLOSE
+        RE                                 LA-            SI-
+I MAKE PLANS TO SCAPE ANYWHERE WITH HER I DIDN’T SEE THE CHAINS
+         RE                                              LA-            SI-
+OUT OF MINE EVERY TIME AFTER TIME, I WAS BLIND, I NEVER WANTED HER TO BE MINE
+       RE                               LA-           SI-
+AND TODAY WE CAN SAY WE JUST FELT THIS TALE WILL NEVER END
+          RE                                         LA-            DO
+I DON’T CARE WHAT THEY SAY ‘BOUT THE CHAINS YEAH, THEY DON’T UNDERSTAND
+
+   MI-                        SOL
 I THINK ABOUT THE CHAINS, YEAH I THINK ABOUT IT
-RE# 
+ RE#
 THE ONLY THING IMPERFECT
- RE- DO#- SOL#
-AND THAT MAKES THIS REAL</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="esfeo" class="track"><details><summary><span>Esfeo</span><small>Letra</small></summary><p class="versions"><a href="letras/esfeo-letra.txt" download>Descargar solo la letra</a> · <a href="letras/esfeo-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>esfeo.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>THIS SONG
+          RE- DO#-   SOL#
+AND THAT MAKES THIS REAL</pre>
+</section><p class="back"><a href="#dressed-in-chains">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="esfeo" class="track"><details><summary><span>Each Song For Each One / Distancias vacías</span><small>EN · ES</small></summary>
+<div class="jump"><a href="#esfeo-letra-en">Inglés</a><a href="#esfeo-letra-es">Castellano</a><a href="#esfeo-extras">Ver letra y créditos</a></div><div class="versions"><a href="letras/esfeo-letra.txt" download>Descargar solo letra</a><a href="letras/esfeo-letra-con-acordes.txt" download>Descargar letra y créditos</a></div><section class="version-block" id="esfeo-letra"><h3>Solo letra</h3><h4 id="esfeo-letra-en"><span lang="en">Each Song For Each One</span><small>Inglés</small></h4><pre lang="en">THERE’S ENOUGH ROOM ROUND HERE
+MY HOME‘S FULL OF FRIENDS
+BUT WE SOMETIMES FEEL THE EMPTYNESS
+THE ABSENCE, THE ABYSS OF DISTANCE
+
+WE NEED SOMETHING, FRIEND
+TO PUT IT IN YOUR PLACE
+IT COULD BE
+THIS SONG
+
 SO I SING YOUR SONG AGAIN
 IT’S EASY TO FORGET
 I’LL NEVER DO IT
 NO MORE
+
 AND NOW I START TO THINK
 I’D LIKE TO HEAR YOUR DREAMS
 FANTASIES
 NOW I’M COLD
+
 AND I WONDER ‘HOW ARE YOU?’
 ANOTHER GLASS AND ‘I’M A FOOL’
 I HAVE A VISION
 ‘IT’S NICE TO MEET YOU,
 ‘SEE YOU SOON’
+
 I THINK TOO MUCH ON THINGS LIKE THIS
 BUT EVEN NOW, WHEN MY HEAD IS GONE,
 THERE ARE THINGS THAT I CAN’T SEE
 I DON’T REMEMBER IF I EVER FORGOT YOU
+
 WE PLAY THE SONG UNTIL
 THE STARS START TO SING
 AND IN THE END
 WE FEEL YOU’RE HERE
+
 NIGHT IS DARK BUT FREE
 MOON KEEPS OUR DREAMS
 AND NO ONE ELSE
 ONLY YOU HEAR US
+
 AND I CAN’T DESCRIBE
 THE WAY THAT YOU CRY
 YOU’RE EYES ARE DRY
 TEARS OF LIGHT
+
 AND I WONDER ‘HOW ARE YOU?’
 ANOTHER GLASS AND ‘I AM A FOOL’
 I HAVE A VISION
 ‘IT’S NICE TO MEET YOU,
-‘SEE YOU SOON’
+‘SEE YOU SOON’</pre>
+<h4 id="esfeo-letra-es"><span lang="es">Distancias vacías</span><small>Castellano</small></h4><pre lang="es">TIENES UN LUGAR DONDE PUEDES IR
+UN SITIO DONDE DESCANSAR
+PERO AHORA SIENTES EL VACÍO,
+LA AUSENCIA, EL ABISMO DE DISTANCIA
+
+NECESITO ALGO QUE PONER EN TU LUGAR
+PERO SÉ MUY BIEN QUE NADA SERVIRÁ
+INTENTO NO SABER QUE ES FÁCIL OLVIDAR
+PORQUE NO LO HARÉ NUNCA MÁS
+
 Y NO QUIERO PERDER LA SONRISA AL ESCUCHAR
 UNA Y OTRA VEZ DÓNDE ESTÁS DÓNDE, NO PUEDO LLEGAR
 Y LE PREGUNTO ‘¿COMO ESTÁS?’ A MI VASO, UNA VEZ MÁS
-MIENTRAS ME RÍODEL DESTINO Y ÉL, HACE IGUAL
+MIENTRAS ME RÍO DEL DESTINO Y ÉL, HACE IGUAL
+
 POR MUCHO QUE PIENSO EN COSAS ASÍ
 INTIÉNDOME MAL SIN PODERLO EVITAR
 NUNCA PARO DE BEBER Y PENSAR
 (Y, LUEGO,) NUNCA RECUERDO SI ME OLVIDÉ DE TI
+
 Y EMPIEZO A RECORDAR ES MI FORMA DE SER,
 HAY POR QUIEN BRINDAR HAY POR QUIEN BEBER
-NOCHE ES LIBERTAD NO HAY TIEMPO QUE PERDER,
+SI LA NOCHE ES LIBERTAD NO HAY TIEMPO QUE PERDER,
 PODEMOS SOÑAR Y TÚ PUEDES VOLVER
+
 PERO COMO DESCRIBIR TU MANERA DE LLORAR
-SI PARECES REIR Y SI VIENES O VAS NO PARECE IMPORTAR.</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>THIS SONG
+SI PARECES REIR Y SI VIENES O VAS NO PARECE IMPORTAR.</pre>
+</section>
+<section class="version-block" id="esfeo-extras"><h3>Letra y créditos</h3><h4 id="esfeo-extras-en"><span lang="en">Each Song For Each One</span><small>Inglés</small></h4><pre lang="en">THERE’S ENOUGH ROOM ROUND HERE
+MY HOME‘S FULL OF FRIENDS
+BUT WE SOMETIMES FEEL THE EMPTYNESS
+THE ABSENCE, THE ABYSS OF DISTANCE
+
+WE NEED SOMETHING, FRIEND
+TO PUT IT IN YOUR PLACE
+IT COULD BE
+THIS SONG
+
 SO I SING YOUR SONG AGAIN
 IT’S EASY TO FORGET
 I’LL NEVER DO IT
 NO MORE
+
 AND NOW I START TO THINK
 I’D LIKE TO HEAR YOUR DREAMS
 FANTASIES
 NOW I’M COLD
+
 AND I WONDER ‘HOW ARE YOU?’
 ANOTHER GLASS AND ‘I’M A FOOL’
 I HAVE A VISION
 ‘IT’S NICE TO MEET YOU,
 ‘SEE YOU SOON’
+
 I THINK TOO MUCH ON THINGS LIKE THIS
 BUT EVEN NOW, WHEN MY HEAD IS GONE,
 THERE ARE THINGS THAT I CAN’T SEE
 I DON’T REMEMBER IF I EVER FORGOT YOU
+
 WE PLAY THE SONG UNTIL
 THE STARS START TO SING
 AND IN THE END
 WE FEEL YOU’RE HERE
+
 NIGHT IS DARK BUT FREE
 MOON KEEPS OUR DREAMS
 AND NO ONE ELSE
 ONLY YOU HEAR US
+
 AND I CAN’T DESCRIBE
 THE WAY THAT YOU CRY
 YOU’RE EYES ARE DRY
 TEARS OF LIGHT
+
 AND I WONDER ‘HOW ARE YOU?’
 ANOTHER GLASS AND ‘I AM A FOOL’
 I HAVE A VISION
 ‘IT’S NICE TO MEET YOU,
-‘SEE YOU SOON’
+‘SEE YOU SOON’</pre>
+<h4 id="esfeo-extras-es"><span lang="es">Distancias vacías</span><small>Castellano</small></h4><pre lang="es">TIENES UN LUGAR DONDE PUEDES IR
+UN SITIO DONDE DESCANSAR
+PERO AHORA SIENTES EL VACÍO,
+LA AUSENCIA, EL ABISMO DE DISTANCIA
+
+NECESITO ALGO QUE PONER EN TU LUGAR
+PERO SÉ MUY BIEN QUE NADA SERVIRÁ
+INTENTO NO SABER QUE ES FÁCIL OLVIDAR
+PORQUE NO LO HARÉ NUNCA MÁS
+
 Y NO QUIERO PERDER LA SONRISA AL ESCUCHAR
 UNA Y OTRA VEZ DÓNDE ESTÁS DÓNDE, NO PUEDO LLEGAR
 Y LE PREGUNTO ‘¿COMO ESTÁS?’ A MI VASO, UNA VEZ MÁS
-MIENTRAS ME RÍODEL DESTINO Y ÉL, HACE IGUAL
-POR MUCHO QUE PIENSO EN COSAS ASÍ 
+MIENTRAS ME RÍO DEL DESTINO Y ÉL, HACE IGUAL
+
+POR MUCHO QUE PIENSO EN COSAS ASÍ
 INTIÉNDOME MAL SIN PODERLO EVITAR
 NUNCA PARO DE BEBER Y PENSAR
-(Y, LUEGO,) NUNCA RECUERDO SI ME OLVIDÉ DE TI 
+(Y, LUEGO,) NUNCA RECUERDO SI ME OLVIDÉ DE TI
+
 Y EMPIEZO A RECORDAR ES MI FORMA DE SER,
 HAY POR QUIEN BRINDAR HAY POR QUIEN BEBER
 SI LA NOCHE ES LIBERTAD NO HAY TIEMPO QUE PERDER,
 PODEMOS SOÑAR Y TÚ PUEDES VOLVER
+
 PERO COMO DESCRIBIR TU MANERA DE LLORAR
-SI PARECES REIR Y SI VIENES O VAS NO PARECE IMPORTAR.</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="dia-frio" class="track"><details><summary><span>Día frío</span><small>Letra</small></summary><p class="versions"><a href="letras/dia-frio-letra.txt" download>Descargar solo la letra</a></p><p class="source">Archivo fuente: <code>diafrio.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>TU MANO PASA UNA PÁGINA
+SI PARECES REIR Y SI VIENES O VAS NO PARECE IMPORTAR.</pre>
+<p class="credits">Letra · José Luis Iriarte (Stidiek)</p></section><p class="back"><a href="#esfeo">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="dia-frio" class="track"><details><summary><span>Un día frío</span><small>ES</small></summary>
+<div class="versions"><a href="letras/dia-frio-letra.txt" download>Descargar solo letra</a></div><section class="version-block" id="dia-frio-letra"><h3>Solo letra</h3><pre lang="es">EL FRÍO ME HA HECHO ACERCARME A TI
+TÚ SIGUES LEYENDO SIN FIJARTE EN MI
+TU MANO PASA UNA PÁGINA
 CADA VEZ QUE LA MÍA
 LA INTENTA TOCAR
+
 ME LEVANTO Y EMPIEZO A ANDAR
 INTENTO DEJARTE, PERO ME VUELVO A SENTAR
+
 TÚ ESBOZAS UNA TÍMIDA SONRISA
 Y VUELVES LA VISTA
 A TU HISTORIA DEL MAR
+
 TE SUSURRO UNA SILENCIOSA SÚPLICA DE AMOR
 SÓLO TE PIDO UN VAGO RECUERDO DE PASIÓN
+
 TE MIRO, AUNQUE BAJANDO MI CARA
 PERO ENTRE TU PELO NO CONSIGO VER NADA
+
 CIERRO EL LIBRO QUE TÚ EN REALIDAD NO MIRAS
 LA HISTORIA INTIMISTA
 DE UN GRAN CAPITÁN
+
 POR FIN, CON LOS OJOS CERRADOS
 ME ECHAS A UN LADO, ME DEJAS TUMBADO
+
 INMÓVIL, ESPERO SIN PRISA
 LA PRIMERA CARICIA
 QUE ME HAGA RECORDAR
+
 QUE UNA VEZ NOS ABRAZAMOS TAN FUERTE LOS DOS
 QUE NO SUPE DECIR CÚAL DE NOSOTROS ERA YO...
 Y CÚAL ERAS TÚ...
+
 QUE UNA VEZ NOS ABRAZAMOS TAN FUERTE LOS DOS
 QUE NO SUPE DECIR CÚAL DE NOSOTROS ERA YO...
-Y CÚAL ERAS TÚ...</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="comet" class="track"><details><summary><span>Comet</span><small>Letra</small></summary><p class="versions"><a href="letras/comet-letra.txt" download>Descargar solo la letra</a> · <a href="letras/comet-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>comet.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>TO FIND
+Y CÚAL ERAS TÚ...</pre>
+</section><p class="back"><a href="#dia-frio">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="comet" class="track"><details><summary><span>Following You, Comet / Ideas desde las estrellas</span><small>EN · ES</small></summary>
+<div class="jump"><a href="#comet-letra-en">Inglés</a><a href="#comet-letra-es">Castellano</a><a href="#comet-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/comet-letra.txt" download>Descargar solo letra</a><a href="letras/comet-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="comet-letra"><h3>Solo letra</h3><h4 id="comet-letra-en"><span lang="en">Following You, Comet</span><small>Inglés</small></h4><pre lang="en">THE TIME IS MINE,
+IS TIME TO WASTE MY TIME.
+THERE ARE THINGS TO DO
+TO CHOOSE MY LIFE.
+BUT NOT INTO THE LIGHT
+THAT WAITS THE NIGHT,
+ME TOO INTO THE LIGHT
+TO CHANGE MY MIND.
+
+AND I AM HERE,
+UNTIL
+THE NIGHT,
+TO FIND
 MY STAR.
+
 ‘CAUSE WE’RE ALWAYS WAITING FOR SOMETHING TO END
 BUT IT NEVER SEEMS TO END.
 WE’RE ALWAYS TRYING TO CHOOSE A NEW WAY
 BUT NOTHING SEEMS TO CHANGE.
 WE’RE ALWAYS LOVING A GIRL, ANYWAY,
 NO ONE SEEMS TO BE A FRIEND... A FRIEND
+
 ONLY ENJOY THE CHOICE
 IF YOU’RE ON YOUR OWN.
 BUT ALL THE VOICES, TALKING
 DON’T LET YOU ALONE.
 SO GO AWAY AGAIN
 OR JUST COME HOME,
-WHAT YOU WANT,
+DO WHAT YOU WANT,
 PUT SOME BLOOD.
+
 ‘CAUSE YOU ARE, MY GUIDE,
 TONIGHT, YOU ARE, MY STAR.
-AND I SEEM SO AFRAID... AFRAID (3)
-(LA-) SOL LA FOLLOWING YOU, COMET, FOLLOWING YOU (BIS)
-* LA-*
-COMET, FOLLOWING YOU COMET
-LA(+) N.C. MI- FA LA- MI ESTRIBILLO:
-DO, LA- MI,-FA DO SOL (BIS)
-DO, LA- MI,- FA DO, SIB SOL, SIB SOL
-*LA-*
-(BIS)
-IDEAS DESDE LAS ESTRELLAS
-TENGO EL TIEMPO QUE QUIERO
+
+AND I SEEM SO AFRAID... AFRAID
+
+FOLLOWING YOU, COMET, FOLLOWING YOU
+COMET, FOLLOWING YOU COMET</pre>
+<h4 id="comet-letra-es"><span lang="es">Ideas desde las estrellas</span><small>Castellano</small></h4><pre lang="es">TENGO EL TIEMPO QUE QUIERO
 PARA PERDER EL TIEMPO,
 TODAS LAS COSAS POR HACER
 LAS HARÉ AL REVÉS,
@@ -824,7 +911,9 @@ NUNCA PENSÉ BIEN
 AL AMANECER
 Y SÓLO LA OSCURIDAD
 ME HACE PENSAR.
+
 Y ASÍ ESTARÉ HASTA QUE LAS ESTRELLAS ME OFREZCAN IDEAS.
+
 TODOS SABEN QUE HACER
 PARA ESTAR BIEN,
 YO SÓLO SÉ PERDER
@@ -833,88 +922,146 @@ QUIERO ESTAR MAL,
 ES MI FORMA DE SER,
 YO NO SÉ LUCHAR,
 SÓLO INTENTO ESCAPAR.
+
 Y SEGUIRÉ SIN CREER HASTA QUE VEA SECRETAS ESTRELLAS.
+
 PERO ¿CÓMO ACABAR CON MIS PROBLEMAS
-NUNCA PARECEN PASAR?
+SI NUNCA PARECEN PASAR?
 ¿POR QUÉ HACER CASO A TANTAS IDEAS
-NADA PARECE CAMBIAR?
+SI NADA PARECE CAMBIAR?
 ¿PARA QUÉ CONOCER A MÁS GENTE NUEVA
-NO NECESITO A NADIE MÁS... A NADIE MÁS?
-Y NO QUIERO NADA MÁS... NADA MÁS (BIS)
+SI NO NECESITO A NADIE MÁS... A NADIE MÁS?
+Y NO QUIERO NADA MÁS... NADA MÁS
+
 OIRÉ LAS ESTRELLAS DESDE CERCA
-HUIRÉ EN UN COMETA LEJOS DE LA TIERRA</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>LA TO FIND
-MI MY STAR.
- FA DO LA- MI-
+HUIRÉ EN UN COMETA LEJOS DE LA TIERRA</pre>
+</section>
+<section class="version-block" id="comet-extras"><h3>Letra con acordes y notas</h3><h4 id="comet-extras-en"><span lang="en">Following You, Comet</span><small>Inglés</small></h4><pre lang="en" class="score" tabindex="0" role="region" aria-label="Following You, Comet · Inglés · Letra con acordes y notas">INTRO, BAJO
+
+MI-
+THE TIME IS MINE,
+                      SOL
+IS TIME TO WASTE MY TIME.
+MI-
+ THERE ARE THINGS TO DO
+             SOL
+TO CHOOSE MY LIFE.
+MI-
+ BUT NOT INTO THE LIGHT
+                 SOL
+THAT WAITS THE NIGHT,
+MI-
+ ME TOO INTO THE LIGHT
+               SOL
+TO CHANGE MY MIND.
+
+         LA
+AND I AM HERE,
+  MI-
+UNTIL
+    FA
+THE NIGHT,
+   LA-
+TO FIND
+   MI-
+MY STAR.
+
+       FA           DO            LA-        MI-
 ‘CAUSE WE’RE ALWAYS WAITING FOR SOMETHING TO END
- FA DO SOL 
+      FA      DO       SOL
 BUT IT NEVER SEEMS TO END.
-FA DO LA- MI WE’RE ALWAYS TRYING TO CHOOSE A NEW WAY
-FA DO SOL 
+FA           DO           LA-         MI-
+WE’RE ALWAYS TRYING TO CHOOSE A NEW WAY
+     FA      DO       SOL
 BUT NOTHING SEEMS TO CHANGE.
-FA DO LA- MI WE’RE ALWAYS LOVING A GIRL, ANYWAY,
- FA DO SIB SOL SIB SOL
+FA       DO           LA-          MI-
+ WE’RE ALWAYS LOVING A GIRL, ANYWAY,
+       FA      DO       SIB SOL  SIB SOL
 NO ONE SEEMS TO BE A FRIEND... A FRIEND
+
 PUNTEO
-MI ONLY ENJOY THE CHOICE
- SOL
+
+MI-
+ONLY ENJOY THE CHOICE
+                   SOL
 IF YOU’RE ON YOUR OWN.
-MI BUT ALL THE VOICES, TALKING
- SOL
+MI-
+BUT ALL THE VOICES, TALKING
+               SOL
 DON’T LET YOU ALONE.
-MI SO GO AWAY AGAIN
- SOL
+MI-
+ SO GO AWAY AGAIN
+              SOL
 OR JUST COME HOME,
-MI DO WHAT YOU WANT,
- SOL
+MI-
+ DO WHAT YOU WANT,
+           SOL
 PUT SOME BLOOD.
- LA MI-
+
+              LA     MI-
 ‘CAUSE YOU ARE, MY GUIDE,
- FA LA- MI TONIGHT, YOU ARE, MY STAR.
+  FA         LA-       MI-
+TONIGHT, YOU ARE, MY STAR.
+
 ESTRIBILLO +
- FA DO SIB SOL SIB SOL 
+
+       FA  DO     SIB SOL SIB SOL
 AND I SEEM SO AFRAID... AFRAID (3)
+
 MÚSICA
 ESTRIBILLO +...
-(LA-) SOL LA FOLLOWING YOU, COMET, FOLLOWING YOU (BIS)
-MI- * LA-* 
+
+(LA-)               SOL           LA-
+  FOLLOWING YOU, COMET, FOLLOWING YOU (BIS)
+  MI-                 * LA-*
 COMET, FOLLOWING YOU COMET
+
 SOLOS:
-4: 2 2 2 0 2 2 2 0 2 2 2 0 2/3/2 0
-5: 2 2 2 0 2 2 2 0 2 2 2 0 2/3/2 0
-6: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-MI- N.C. MI-...
-4: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-5: 2 2 2 0 2 2 2 0 2 2 2 0 2 3 2 0
-6: 3 3 3 0 3 3 3 0 3 3 3 0 3 3 3 0
-SOL N.C. SOL...
+
+4: 2 2  2  0  2 2  2  0  2 2 2  0  2/3/2   0
+5: 2 2  2  0  2 2  2  0  2 2 2  0  2/3/2   0
+6: 0 0  0  0  0 0  0  0  0 0 0  0  0  0 0  0
+ MI-   N.C.   MI-...
+4: 0 0  0  0  0 0  0  0  0 0 0  0  0  0 0  0
+5: 2 2  2  0  2 2  2  0  2 2 2  0  2  3 2  0
+6: 3 3  3  0  3 3  3  0  3 3 3  0  3  3 3  0
+SOL    N.C.   SOL...
+
 PUENTE:
-1: 0... 0... 0...
-2: 1... 1... 0...
-3: 6... 6/76 2... 2... 0...
-4: 7... (BIS) 0 2... 2/32 2... 3... 2... 2...
-5: 7... 0 2... 2.... 3... 0... 2...
-6: 5... 0 0... 0.... 0...
-LA(+) N.C. MI- FA LA- MI ESTRIBILLO:
+
+1:                                           0... 0... 0...
+2:                                           1... 1... 0...
+3: 6... 6/76                                 2... 2... 0...
+4: 7...        (BIS)    0  2... 2/32   2... 3... 2... 2...
+5: 7...                 0  2...        2.... 3... 0... 2...
+6: 5...                 0  0...        0....          0...
+LA(+)               N.C.  MI-              FA   LA-  MI-
+
+ESTRIBILLO:
 FA DO, LA- MI,-FA DO SOL (BIS)
 FA DO, LA- MI,- FA DO, SIB SOL, SIB SOL
+
 *LA-*
 4: 7
 5: 0
 6: 5
-PUNTEO: 
-2: 5 5 3 5 3 5 3 5 5/6/5 3 0 3 0 0 3 0 0 3 0
-3: 4 4 4 4 4 4 4 4 4 0 0 2 0 2
-4: 0 0 (BIS)
-5: 2 2
-6: 3 3
- MI- SOL
+
+PUNTEO:
+
+2: 5  5 3  5 3     5    3 5  5/6/5  3  0  3  0   0  3 0   0  3 0
+3: 4  4 4  4 4  4  4  4             4  0  0    2   0     2
+4:                                        0        0          (BIS)
+5:                                        2        2
+6:                                        3        3
+   MI-                                   SOL
+
+MÚSICA:HARMÓNICA.
 ACORDES:
 LA- FA MI- SOL
 DO LA- RE9 FA7
 (BIS)
-LA- SOL
-IDEAS DESDE LAS ESTRELLAS
-TENGO EL TIEMPO QUE QUIERO
+LA- SOL</pre>
+<h4 id="comet-extras-es"><span lang="es">Ideas desde las estrellas</span><small>Castellano</small></h4><pre lang="es" class="score" tabindex="0" role="region" aria-label="Ideas desde las estrellas · Castellano · Letra con acordes y notas">TENGO EL TIEMPO QUE QUIERO
 PARA PERDER EL TIEMPO,
 TODAS LAS COSAS POR HACER
 LAS HARÉ AL REVÉS,
@@ -922,7 +1069,9 @@ NUNCA PENSÉ BIEN
 AL AMANECER
 Y SÓLO LA OSCURIDAD
 ME HACE PENSAR.
+
 Y ASÍ ESTARÉ HASTA QUE LAS ESTRELLAS ME OFREZCAN IDEAS.
+
 TODOS SABEN QUE HACER
 PARA ESTAR BIEN,
 YO SÓLO SÉ PERDER
@@ -931,7 +1080,9 @@ QUIERO ESTAR MAL,
 ES MI FORMA DE SER,
 YO NO SÉ LUCHAR,
 SÓLO INTENTO ESCAPAR.
+
 Y SEGUIRÉ SIN CREER HASTA QUE VEA SECRETAS ESTRELLAS.
+
 PERO ¿CÓMO ACABAR CON MIS PROBLEMAS
 SI NUNCA PARECEN PASAR?
 ¿POR QUÉ HACER CASO A TANTAS IDEAS
@@ -939,300 +1090,414 @@ SI NADA PARECE CAMBIAR?
 ¿PARA QUÉ CONOCER A MÁS GENTE NUEVA
 SI NO NECESITO A NADIE MÁS... A NADIE MÁS?
 Y NO QUIERO NADA MÁS... NADA MÁS (BIS)
+
 OIRÉ LAS ESTRELLAS DESDE CERCA
-HUIRÉ EN UN COMETA LEJOS DE LA TIERRA</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="ultima-carta" class="track"><details><summary><span>Última carta</span><small>Letra</small></summary><p class="versions"><a href="letras/ultima-carta-letra.txt" download>Descargar solo la letra</a> · <a href="letras/ultima-carta-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>ultimacarta.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>MA CARTA
-EL MOMENTO
-ESCRIBIRTE
-SAR PALABRAS
-UNA VEZ TE DIJE
-US RECUERDOS
-NTRO DE MÍ
-QUE SEA CIERTO
-MENTIR
-TANTAS VECES
-BRAS AL AIRE
-OBRE EL PAPEL
-O DE SIEMPRE
+HUIRÉ EN UN COMETA LEJOS DE LA TIERRA</pre>
+</section><p class="back"><a href="#comet">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="ultima-carta" class="track"><details><summary><span>La última carta</span><small>ES</small></summary>
+<div class="jump"><a href="#ultima-carta-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/ultima-carta-letra.txt" download>Descargar solo letra</a><a href="letras/ultima-carta-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="ultima-carta-letra"><h3>Solo letra</h3><pre lang="es">CREO QUE ES EL MOMENTO
+DE VOLVER A ESCRIBIRTE
+DE VOLVER A USAR PALABRAS
+COMO LAS QUE UNA VEZ TE DIJE
+
+BUSCAR EN TUS RECUERDOS
+NUNCA DENTRO DE MÍ
+BUSCAR NADA QUE SEA CIERTO
+VOLVER A MENTIR
+
+HE LANZADO TANTAS VECES
+FALSAS PALABRAS AL AIRE
+QUE CAÍAN SOBRE EL PAPEL
+PARA DECIR LO DE SIEMPRE
+
 MES TRAS MES TUS CARTAS
 ME HACEN REVIVIR
 MALAS COSAS PASADAS
 NO ME REFIERO A TI
+
 Y ES QUE DE LO DEMÁS
 NO QUIERO SABER NADA
 ¿POR QUÉ ME LO RECUERDAS?
 SERÁ LA ÚLTIMA CARTA
+
 Y ES MEJOR DEJARTE
 Y DEJAR ESOS RECUERDOS
 Y ES MEJOR, ANTES QUE ODIARTE
 OLVIDARTE O ECHARTE DE MENOS
-(bis)
-....
-POR ESO CIERRO
-Y ESCRIBO FRASES
-PALABRAS QUE T
-OJALÁ NO LAS VIE
-NO PIENSO LO QUE
-NI ESCRIBO LO QU
-AL DEJARTE EN E
-SIN TUS RECU
-HE QUERIDO TAN
-ESCRIBIRTE LA ÚLT
-DECIRTE TANTA
-PARA AL FINAL NO D
-...
-ola: Raúl Muñoz.
-érez. (interviene en la parte sombreada)
-s Iriarte.(interviene en la parte en cursiva)</pre></section><p class="review-note">Fuente con fragmentos OCR incompletos; requiere cotejo con el original de Drive.</p><section class="version-block"><h3>Letra con acordes y notas</h3><pre>MA CARTA
-LA- DO SOL
-DO MI 
-EL MOMENTO
-A ESCRIBIRTE
-SAR PALABRAS
-UNA VEZ TE DIJE
-US RECUERDOS
-NTRO DE MÍ
-QUE SEA CIERTO
-A MENTIR
-SI 
-TANTAS VECES
-FA SOL
-BRAS AL AIRE
-SI 
-OBRE EL PAPEL
-FA SOL
-O DE SIEMPRE
-MI- DO LA- SI 
-MI- DO LA- SI RE SI- LA MES TRAS MES TUS CARTAS
-SI- RE MI ME HACEN REVIVIR
-SOL RE LA MALAS COSAS PASADAS
-SI- DO MI NO ME REFIERO A TI
-RE SI- LA Y ES QUE DE LO DEMÁS
-SI- RE MI NO QUIERO SABER NADA
-SOL RE LA- 
+
+POR ESO CIERRO LOS OJOS
+Y ESCRIBO FRASES OSCURAS
+PALABRAS QUE TIEMBLAN
+OJALÁ NO LAS VIESES NUNCA
+
+NO PIENSO LO QUE ESCRIBO
+NI ESCRIBO LO QUE PIENSO
+AL DEJARTE EN EL OLVIDO
+SIN TUS RECUERDOS
+
+HE QUERIDO TANTAS VECES
+ESCRIBIRTE LA ÚLTIMA CARTA
+DECIRTE TANTAS COSAS
+PARA AL FINAL NO DECIRTE NADA</pre>
+</section>
+<section class="version-block" id="ultima-carta-extras"><h3>Letra con acordes y notas</h3><pre lang="es" class="score" tabindex="0" role="region" aria-label="La última carta · Letra con acordes y notas">INTRO: RE LA- DO SOL
+RE LA- DO MI-
+
+  RE SI- LA-
+CREO QUE ES EL MOMENTO
+ SI- RE MI-
+DE VOLVER A ESCRIBIRTE
+   SOL RE LA-
+DE VOLVER A USAR PALABRAS
+ SI- DO MI-
+COMO LAS QUE UNA VEZ TE DIJE
+
+ RE SI- LA-
+BUSCAR EN TUS RECUERDOS
+SI- RE MI-
+NUNCA DENTRO DE MÍ
+ SOL RE LA-
+BUSCAR NADA QUE SEA CIERTO
+SI- DO MI-
+  VOLVER A MENTIR
+
+    LA-            SI-
+HE LANZADO TANTAS VECES
+  DO            FA SOL
+FALSAS PALABRAS AL AIRE
+    LA-            SI-
+QUE CAÍAN SOBRE EL PAPEL
+  DO             FA SOL
+PARA DECIR LO DE SIEMPRE
+
+LA- SI- MI- DO LA- SI-
+LA- SI- MI- DO LA- SI-
+
+  RE SI- LA-
+MES TRAS MES TUS CARTAS
+SI- RE MI-
+ME HACEN REVIVIR
+ SOL RE LA-
+MALAS COSAS PASADAS
+SI- DO MI-
+NO ME REFIERO A TI
+
+  RE SI- LA-
+Y ES QUE DE LO DEMÁS
+ SI- RE MI-
+NO QUIERO SABER NADA
+  SOL RE LA-
 ¿POR QUÉ ME LO RECUERDAS?
-SI- DO MI SERÁ LA ÚLTIMA CARTA
-LA- SI Y ES MEJOR DEJARTE
-DO FA SOL
+SI- DO MI-
+SERÁ LA ÚLTIMA CARTA
+
+   LA-         SI-
+Y ES MEJOR DEJARTE
+    DO          FA SOL
 Y DEJAR ESOS RECUERDOS
-LA- SI Y ES MEJOR, ANTES QUE ODIARTE
-DO FA SOL
+       LA-            SI-
+Y ES MEJOR, ANTES QUE ODIARTE
+    DO              FA SOL
 OLVIDARTE O ECHARTE DE MENOS
-LA- MI LA RE- LA- MI LA RE- LA- MI LA RE- SOL LA- DO
+
+LA- MI LA-
+RE- LA- MI LA-
+RE- LA- MI LA-
+RE- SOL LA- DO
 (bis)
 MI-
-.... 
-RE SI- LA POR ESO CIERRO 
-SI- RE 
-Y ESCRIBO FRASES 
-RE- 
-PALABRAS QUE T
-LA- 
-OJALÁ NO LAS VIE
-RE SI- LA NO PIENSO LO QUE 
-SI- RE MI NI ESCRIBO LO QU
-RE- 
-AL DEJARTE EN E
-LA- 
-SIN TUS RECU
-SI- 
-HE QUERIDO TAN
-RE 
-ESCRIBIRTE LA ÚLT
-SI- 
-DECIRTE TANTA
-FA#- RE SI- 
-PARA AL FINAL NO D
-...
-ola: Raúl Muñoz.
-érez. (interviene en la parte sombreada)
-s Iriarte.(interviene en la parte en cursiva)</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="bapatean" class="track"><details><summary><span>Bapatean</span><small>Letra</small></summary><p class="versions"><a href="letras/bapatean-letra.txt" download>Descargar solo la letra</a> · <a href="letras/bapatean-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>bapatean.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>TA NOLA ZUTAZ OROITZEN
+....
+
+  RE SI- LA-
+POR ESO CIERRO LOS OJOS
+    SI- RE          MI-
+Y ESCRIBO FRASES OSCURAS
+ RE-              SOL
+PALABRAS QUE TIEMBLAN
+   LA-               DO
+OJALÁ NO LAS VIESES NUNCA
+
+  RE SI- LA-
+NO PIENSO LO QUE ESCRIBO
+   SI- RE MI-
+NI ESCRIBO LO QUE PIENSO
+    RE-           SOL
+AL DEJARTE EN EL OLVIDO
+  LA-         DO
+SIN TUS RECUERDOS
+
+   SI-             DO#-
+HE QUERIDO TANTAS VECES
+  RE               SOL LA
+ESCRIBIRTE LA ÚLTIMA CARTA
+  SI-           DO#-
+DECIRTE TANTAS COSAS
+   FA#-   RE    SI-      FA#-
+PARA AL FINAL NO DECIRTE NADA
+
+...</pre>
+<p class="credits">Letra · Stidiek<br>Voz y guitarra española · Raúl Muñoz<br>Flauta · Luis Felipe Pérez<br>Armónica · José Luis Iriarte</p></section><p class="back"><a href="#ultima-carta">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="bapatean" class="track"><details><summary><span>Bapatean</span><small>EU</small></summary>
+<div class="jump"><a href="#bapatean-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/bapatean-letra.txt" download>Descargar solo letra</a><a href="letras/bapatean-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="bapatean-letra"><h3>Solo letra</h3><pre lang="eu">IA BAPATEAN DENA GALDU NUEN
+BAINA EZ DAKIT NOLA IZAN ZEN
+ASKOTAN ZU AGERTZEN ZARA
+NIRE AMETSETAN BETI POLITENA
+
+EZ DAKIZU NOLA BEHAR ZAITUT,
+TA NOLA ZUTAZ OROITZEN
 ZURE BEGIAK HAIN URDINAK
 EZ DITUT AHAZTEN
+
 ORAIN BAKARRIK NAGO
 ZU JOAN ZINELAKO
 GUTXI FALTA ZAIO
 ZOROA BIHURTZEKO
+
 ORAINDIK IRUDITZEN
 ZAIT ZURE AHOTSA ENTSUTEA
 NIRE KITARRA JOTZEN DUDANEAN
+
 EZIN ZAITUT
 NERE BURUTIK KENDU
 ZURE AURPEGIA
 EZIN DUT AHAZTU
+
 GAUEKO ILULDEAN BERRIRO
 GALDETZEN NAIZ
 ZERGAITIK BAPATEAN
 NI GABE JOAN HAIZ
+
 EZ DAKIZU NOLA BEHAR ZAITUT,
 TA NOLA ZUTAZ OROITZEN
 ZURE BEGIAK HAIN URDINAK
-EZ DITUT AHAZTEN</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>TA NOLA ZUTAZ OROITZEN
+EZ DITUT AHAZTEN</pre>
+</section>
+<section class="version-block" id="bapatean-extras"><h3>Letra con acordes y notas</h3><p class="note">Los acordes siguen el orden del documento original. Su posición sobre los versos está pendiente de confirmar.</p><pre lang="eu" class="score" tabindex="0" role="region" aria-label="Bapatean · Letra con acordes y notas">IA BAPATEAN DENA GALDU NUEN
+BAINA EZ DAKIT NOLA IZAN ZEN
+ASKOTAN ZU AGERTZEN ZARA
+NIRE AMETSETAN BETI POLITENA
+
+EZ DAKIZU NOLA BEHAR ZAITUT,
+TA NOLA ZUTAZ OROITZEN
 ZURE BEGIAK HAIN URDINAK
 EZ DITUT AHAZTEN
+
 ORAIN BAKARRIK NAGO
 ZU JOAN ZINELAKO
 GUTXI FALTA ZAIO
 ZOROA BIHURTZEKO
+
 ORAINDIK IRUDITZEN
 ZAIT ZURE AHOTSA ENTSUTEA
 NIRE KITARRA JOTZEN DUDANEAN
+
 EZIN ZAITUT
 NERE BURUTIK KENDU
 ZURE AURPEGIA
 EZIN DUT AHAZTU
+
 GAUEKO ILULDEAN BERRIRO
 GALDETZEN NAIZ
 ZERGAITIK BAPATEAN
-NI GABE JOAN HAIZ 
+NI GABE JOAN HAIZ
+
 EZ DAKIZU NOLA BEHAR ZAITUT,
 TA NOLA ZUTAZ OROITZEN
 ZURE BEGIAK HAIN URDINAK
 EZ DITUT AHAZTEN
-LA DO#- SI- RE 
- LA DO#- SI- MI 
-LA DO#- SI- RE 
-LA DO#- 
- SI- MI 
- LA DO#- 
- 
- SI- RE 
- LA DO#- 
- SI- MI 
- LA DO#- SI- RE 
- LA DO#- 
- SI- MI 
- LA DO#- 
- 
- SI- RE 
- LA DO#- SI-
- MI 
- LA DO#- 
- 
- SI- RE 
-LA MI SI- FA#- 
- SOL FA#- MI
-LA MI SI- FA#- 
- SOL FA#- MI
-LA MI SI- FA#- 
- SOL FA#- MI
-LA MI SI- FA#- 
- SOL FA#- MI</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="amigos-atras" class="track"><details><summary><span>Amigos atrás</span><small>Letra</small></summary><p class="versions"><a href="letras/amigos-atras-letra.txt" download>Descargar solo la letra</a> · <a href="letras/amigos-atras-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>amigosatras.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>HABRÉ VUELTO A MI CIUDAD
+
+Acordes · orden del original
+
+LA DO#- SI- MI
+LA DO#- SI- RE
+LA DO#- SI- MI
+LA DO#- SI- RE
+
+LA DO#-
+SI- MI
+LA DO#-
+SI- RE
+LA DO#-
+SI- MI
+LA DO#- SI- RE
+LA DO#-
+SI- MI
+LA DO#-
+SI- RE
+LA DO#- SI-
+MI
+LA DO#-
+SI- RE
+
+LA MI SI- FA#-
+SOL FA#- MI
+LA MI SI- FA#-
+SOL FA#- MI
+LA MI SI- FA#-
+SOL FA#- MI
+LA MI SI- FA#-
+SOL FA#- MI</pre>
+</section><p class="back"><a href="#bapatean">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="amigos-atras" class="track"><details><summary><span>Amigos atrás</span><small>ES</small></summary>
+<div class="jump"><a href="#amigos-atras-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/amigos-atras-letra.txt" download>Descargar solo letra</a><a href="letras/amigos-atras-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="amigos-atras-letra"><h3>Solo letra</h3><pre lang="es">LOS KILOMETROS SON MUY LARGOS
+LOS RECUERDOS TAN CERCANOS
+LOS LUGARES QUE RECORRÍ
+YA, NO SE ACUERDAN DE MÍ
+
+DENTRO DE POCO TIEMPO
+HABRÉ VUELTO A MI CIUDAD
 ¿DEBERÍA ESTAR CONTENTO?
 SÓLO SE LO QUE SIENTO
 QUE ALGO YA NO TENGO
 NI TENDRÉ JAMÁS
+
 CADA VEZ QUE VUELVO A CASA
 DEJO OTRO LUGAR
 CADA VEZ QUE DEJO UN LUGAR
 DEJO, AMIGOS ATRÁS
+
 AHORA MIRO ATRÁS
 Y SÓLO VEO OSCURIDAD
 EN CASO DE QUE FUERA AMISTAD
 LO QUE AHORA DEJO
 ¿NO ME ECHARÁN DE MENOS
 NI ME RECORDARÁN?
-...(punteo)
+
 CADA VEZ QUE VUELVO A CASA
 DEJO OTRO LUGAR
 CADA VEZ QUE DEJO UN LUGAR
-DEJO AMIGOS ATRÁS
-...</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>DO LA HABRÉ VUELTO A MI CIUDAD
-MI- SI-
+DEJO AMIGOS ATRÁS</pre>
+</section>
+<section class="version-block" id="amigos-atras-extras"><h3>Letra con acordes y notas</h3><pre lang="es" class="score" tabindex="0" role="region" aria-label="Amigos atrás · Letra con acordes y notas"> RE9                   LA-
+LOS KILOMETROS SON MUY LARGOS
+ DO                    SOL
+LOS RECUERDOS TAN CERCANOS
+ RE9                LA-
+LOS LUGARES QUE RECORRÍ
+  DO                MI-
+YA, NO SE ACUERDAN DE MÍ
+
+(punteo) RE LA- RE LA-DO SI- LA- DO RE LA- DO MI RE LA- DO SOL RE LA- DO SOL
+
+  MI-            SI-
+DENTRO DE POCO TIEMPO
+   DO               LA-
+HABRÉ VUELTO A MI CIUDAD
+   MI-              SI-
 ¿DEBERÍA ESTAR CONTENTO?
-MI- SI SÓLO SE LO QUE SIENTO
-DO LA QUE ALGO YA NO TENGO
-DO MI NI TENDRÉ JAMÁS
-SOL LA CADA VEZ QUE VUELVO A CASA
-SI- DO
+  MI-             SI-
+SÓLO SE LO QUE SIENTO
+  DO            LA-
+QUE ALGO YA NO TENGO
+  DO        MI-
+NI TENDRÉ JAMÁS
+
+   SOL              LA-
+CADA VEZ QUE VUELVO A CASA
+  SI-       DO
 DEJO OTRO LUGAR
-MI- SI CADA VEZ QUE DEJO UN LUGAR
- DO LA- MI- SI- DO LA- MI-.
+ MI-                   SI-
+CADA VEZ QUE DEJO UN LUGAR
+DO LA-           MI- SI- DO LA- MI-.
 DEJO, AMIGOS ATRÁS
-MI- SI AHORA MIRO ATRÁS
-DO LA Y SÓLO VEO OSCURIDAD
-MI- SI EN CASO DE QUE FUERA AMISTAD
-MI- SI LO QUE AHORA DEJO
-DO LA-
+
+ MI-          SI-
+AHORA MIRO ATRÁS
+DO                LA-
+Y SÓLO VEO OSCURIDAD
+ MI-                      SI-
+EN CASO DE QUE FUERA AMISTAD
+MI-             SI-
+LO QUE AHORA DEJO
+  DO                LA-
 ¿NO ME ECHARÁN DE MENOS
-DO MI NI ME RECORDARÁN?
-...(punteo)
-SOL LA CADA VEZ QUE VUELVO A CASA
-SI- DO
-DEJO OTRO LUGAR
-MI- SI CADA VEZ QUE DEJO UN LUGAR
- DO LA- MI- SI- DO LA- MI DEJO AMIGOS ATRÁS
-...</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="xmas" class="track"><details><summary><span>Xmas</span><small>Letra</small></summary><p class="versions"><a href="letras/xmas-letra.txt" download>Descargar solo la letra</a> · <a href="letras/xmas-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>xmas.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>ITS TOO LATE
-TO TAKE ME WITH YOU
-AND WELL, I COULD FORGET YOU
-IF YOU COME TO SAY GOODBYE
-(AT CHRISTMAS)
-IF YOU KISS ME FOR LAST TIME
-IF YOU KISS ME FOR FIRST TIME
-(JUST KISS ME GOODBYE
-AFTER CHRISTMAS)
-NOW I CAN
-LAY ON THE SNOW,
-IT SEEMS SAND
-BUT I REALLY KNOW
-THERE IS NO
-SUN SHINING HERE.
-AND WELL, I COULD FORGET YOU
-IF YOU COME TO SAY GOODBYE
-(AT CHRISTMAS)
-IF YOU KISS ME FOR LAST TIME
-IF YOU KISS ME FOR FIRST TIME
-(JUST KISS ME GOODBYE
-AFTER CHRISTMAS)</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>ITS TOO LATE
-TO TAKE ME WITH YOU
-AND WELL, I COULD FORGET YOU
-IF YOU COME TO SAY GOODBYE
-(AT CHRISTMAS)
-IF YOU KISS ME FOR LAST TIME
-IF YOU KISS ME FOR FIRST TIME
-(JUST KISS ME GOODBYE
-AFTER CHRISTMAS)
-NOW I CAN
-LAY ON THE SNOW,
-IT SEEMS SAND
-BUT I REALLY KNOW
-THERE IS NO
-SUN SHINING HERE.
-AND WELL, I COULD FORGET YOU
-IF YOU COME TO SAY GOODBYE
-(AT CHRISTMAS)
-IF YOU KISS ME FOR LAST TIME
-IF YOU KISS ME FOR FIRST TIME
-(JUST KISS ME GOODBYE
-AFTER CHRISTMAS)
-DO
-RE7 SOL
-SOL RE7
-SOL RE7
-SOL RE7
-SOL RE7
-SOL RE7
-SOL RE7 DO- SOL</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="advice" class="track"><details><summary><span>Advice</span><small>Letra</small></summary><p class="versions"><a href="letras/advice-letra.txt" download>Descargar solo la letra</a></p><p class="source">Archivo fuente: <code>advice.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>THAT’S WHAT I’M THINKING ABOUT
-AND WHAT’S SPINNING IN MY HEAD
-(MY DREAMS ARE FADING AWAY)
-THAT’S WHAT I NEED YOU TO FORGET
-(IF YOU EVER REALIZE)
-THESE THINGS I’M TRYING TO HIDE
-TONIGHT
-TONIGHT
-TONIGHT
+   DO         MI-
+NI ME RECORDARÁN?
+
 ...
-I FIND IT SO DIRTY
-I FIND IT SO STALE
-IT MAKES ME FEEL SO LOW
-(NO MORE THAN EVERYBODY ELSE)
-SO DON’T WASTE MY TIME
-WITH YOUR USELESS ADVICE
-AND SAY: ‘I’M WORSE THAN YOU’
+(punteo)
+
+ SOL                   LA-
+CADA VEZ QUE VUELVO A CASA
+  SI-       DO
+DEJO OTRO LUGAR
+  MI-                  SI-
+CADA VEZ QUE DEJO UN LUGAR
+DO LA-          MI- SI- DO LA- MI-
+ DEJO AMIGOS ATRÁS
+
+...</pre>
+<p class="credits">Letra · Stidiek<br>Grupo · Aijó</p></section><p class="back"><a href="#amigos-atras">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="xmas" class="track"><details><summary><span>After Christmas</span><small>EN</small></summary>
+<div class="jump"><a href="#xmas-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/xmas-letra.txt" download>Descargar solo letra</a><a href="letras/xmas-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="xmas-letra"><h3>Solo letra</h3><pre lang="en">IT’S TOO SOON
+TO REMIND YOU AGAIN
+YOU’RE IN THE MOON
+WHILE I’M IN HELL,
+IT’S TOO LATE
+TO TAKE ME WITH YOU
+
+AND WELL, I COULD FORGET YOU
+IF YOU COME TO SAY GOODBYE
+(AT CHRISTMAS)
+IF YOU KISS ME FOR LAST TIME
+IF YOU KISS ME FOR FIRST TIME
+(JUST KISS ME GOODBYE
+AFTER CHRISTMAS)
+
+NOW I CAN
+LAY ON THE SNOW,
+IT SEEMS SAND
+BUT I REALLY KNOW
+THERE IS NO
+SUN SHINING HERE.
+
+AND WELL, I COULD FORGET YOU
+IF YOU COME TO SAY GOODBYE
+(AT CHRISTMAS)
+IF YOU KISS ME FOR LAST TIME
+IF YOU KISS ME FOR FIRST TIME
+(JUST KISS ME GOODBYE
+AFTER CHRISTMAS)</pre>
+</section>
+<section class="version-block" id="xmas-extras"><h3>Letra con acordes y notas</h3><pre lang="en" class="score" tabindex="0" role="region" aria-label="After Christmas · Letra con acordes y notas">SOL               IT’S TOO SOON
+MI-7              TO REMIND YOU AGAIN
+LA7               YOU’RE IN THE MOON
+SI-7              WHILE I’M IN HELL,
+DO                IT’S TOO LATE
+RE7 SOL           TO TAKE ME WITH YOU
+
+                  AND WELL, I COULD FORGET YOU
+SOL RE7           IF YOU COME TO SAY GOODBYE
+SOL RE7           (AT CHRISTMAS)
+SOL RE7           IF YOU KISS ME FOR LAST TIME
+SOL RE7           IF YOU KISS ME FOR FIRST TIME
+SOL RE7           (JUST KISS ME GOODBYE
+SOL RE7 DO- SOL   AFTER CHRISTMAS)
+
+                  NOW I CAN
+                  LAY ON THE SNOW,
+                  IT SEEMS SAND
+                  BUT I REALLY KNOW
+                  THERE IS NO
+                  SUN SHINING HERE.
+
+                  AND WELL, I COULD FORGET YOU
+                  IF YOU COME TO SAY GOODBYE
+                  (AT CHRISTMAS)
+                  IF YOU KISS ME FOR LAST TIME
+                  IF YOU KISS ME FOR FIRST TIME
+                  (JUST KISS ME GOODBYE
+                  AFTER CHRISTMAS)</pre>
+</section><p class="back"><a href="#xmas">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="advice" class="track"><details><summary><span>No Advice / No quiero consejos</span><small>EN · ES</small></summary>
+<div class="jump"><a href="#advice-letra-en">Inglés</a><a href="#advice-letra-es">Castellano</a></div><div class="versions"><a href="letras/advice-letra.txt" download>Descargar solo letra</a></div><section class="version-block" id="advice-letra"><h3>Solo letra</h3><h4 id="advice-letra-en"><span lang="en">No Advice</span><small>Inglés</small></h4><pre lang="en">I FIND IT NO EASY
+I JUST FIND NO REASON
+WHY DO I NEED YOU TO FEEL
+AS DIZZY AS ME ?
+YOU SAID THAT YOU’RE SINKING
+IT MAKES ME FEEL BETTER
+IT MAKES ME FEEL GUILTY
+
 THAT’S WHAT I’M THINKING ABOUT
 AND WHAT’S SPINNING IN MY HEAD
 (MY DREAMS ARE FADING AWAY)
@@ -1243,6 +1508,26 @@ TONIGHT
 TONIGHT
 TONIGHT
 ...
+
+I FIND IT SO DIRTY
+I FIND IT SO STALE
+IT MAKES ME FEEL SO LOW
+(NO MORE THAN EVERYBODY ELSE)
+SO DON’T WASTE MY TIME
+WITH YOUR USELESS ADVICE
+AND SAY: ‘I’M WORSE THAN YOU’
+
+THAT’S WHAT I’M THINKING ABOUT
+AND WHAT’S SPINNING IN MY HEAD
+(MY DREAMS ARE FADING AWAY)
+THAT’S WHAT I NEED YOU TO FORGET
+(IF YOU EVER REALIZE)
+THESE THINGS I’M TRYING TO HIDE
+TONIGHT
+TONIGHT
+TONIGHT
+...
+
 I NEED TO SLEEP
 BUT I CAN’T
 YOU NEED TO THINK
@@ -1250,29 +1535,37 @@ YOU’RE SLEEPING
 I NEED TO DREAM
 BUT I CAN’T
 YOU NEED TO THINK
-YOU’RE DREAMING
-NO QUIERO CONSEJOS
-NO ES NADA FÁCIL, NO ENCUENTRO NINGUNA RAZÓN,
+YOU’RE DREAMING</pre>
+<h4 id="advice-letra-es"><span lang="es">No quiero consejos</span><small>Castellano</small></h4><pre lang="es">NO ES NADA FÁCIL, NO ENCUENTRO NINGUNA RAZÓN,
 ¿POR QUÉ NECESITO QUE TÚ ESTÉS TAN MAL COMO YO?
 ME HABLAS DE TUS PROBLEMAS ESO ME HACE SENTIRME MEJOR
 PERO ME SIENTO CULPABLE Y ACABO AÚN PEOR
+
 IDEAS GIRANDO EN MI CABEZA QUE DEBERÍAN SER YA SUEÑOS,
 Y MI CABEZA DANDO VUELTAS DEBERÍA ESTAR DURMIENDO,
 ¿QUIZÁS LA NOCHE ME PROTEJA? NO SÉ... SI CREERLO
+
 NO SÉ QUE PUEDO HACER PARA SALIR DE ESTE LODO
 ME HACE SENTIRME TAN SUCIO ¡NO MÁS... QUE CUALQUIER OTRO!
 NO PIERDAS EL TIEMPO Y DI QUE TE SIENTES PEOR
 ES EL ÚNICO CONSEJO QUE ME HACE SENTIRME MEJOR
+
 NECESITO DORMIR PERO NO PUEDO.
 NECESITO SOÑAR PERO HOY NO HAY SUEÑOS.
 NO ME HABLES MÁS, NO QUIERO CONSEJOS.
 ¡ALÉJATE DE MI, QUIERO VERTE LEJOS!
-...Y TODO LO QUE TENGO SON IDEAS GIRANDO...</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="go-away" class="track"><details><summary><span>Go Away</span><small>Letra</small></summary><p class="versions"><a href="letras/go-away-letra.txt" download>Descargar solo la letra</a> · <a href="letras/go-away-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>ao1sh-gs60p.pdf</code></p><section class="version-block"><h3>Letra</h3><pre>GO AWAY
+...Y TODO LO QUE TENGO SON IDEAS GIRANDO...</pre>
+</section><p class="back"><a href="#advice">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="go-away" class="track"><details><summary><span>Zabaldika's mistake</span><small>EN</small></summary>
+<div class="jump"><a href="#go-away-extras">Ver letra e indicaciones</a></div><div class="versions"><a href="letras/go-away-letra.txt" download>Descargar solo letra</a><a href="letras/go-away-letra-con-acordes.txt" download>Descargar letra e indicaciones</a></div><section class="version-block" id="go-away-letra"><h3>Solo letra</h3><pre lang="en">IF YOU DON’T KNOW ME
+SHUT UP
+IF YOU’RE HERE
+GO AWAY
 IF YOU ARE THERE
 LOOKING FOR ME
 THEN GO TO THE
 W.C.
+
 IF I’M HUNGRY
 YOU’RE MY SANDWICH
 IF I’M THIRSTY
@@ -1281,6 +1574,7 @@ IF I WANT TO DREAM
 YOU’RE MY DREAM
 IF I’M TIRED
 YOU’RE MY REST
+
 IF I’M ALONE
 YOU’RE NOT HERE
 IF YOU ARE HERE
@@ -1289,6 +1583,7 @@ IF I’M HERE
 YOU ARE ALONE
 IF I’M NOT HERE
 YOU’RE NOT ALONE
+
 IF YOU DON’T LOVE ME
 FUCK AWAY
 IF THIS IS FUNNY FOR ME
@@ -1298,17 +1593,28 @@ IF THIS IS FUNNY FOR
 YOU
 MAYBE FUNNY
 EVERYTHING?
+
 IF YOU DON’T LOVE ME
 FUCK AWAY
 IF THIS IS FUNNY FOR ME
 IT MAYBE FUNNY FOR
 YOU
 IF THIS IS FUNNY FOR
-YOU</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>GO AWAY
+YOU
+MAYBE FUNNY
+EVERYTHING?</pre>
+</section>
+<section class="version-block" id="go-away-extras"><h3>Letra e indicaciones</h3><pre lang="en" class="score" tabindex="0" role="region" aria-label="Zabaldika's mistake · Letra e indicaciones">(SOLOS)
+
+IF YOU DON’T KNOW ME
+SHUT UP
+IF YOU’RE HERE
+GO AWAY
 IF YOU ARE THERE
 LOOKING FOR ME
 THEN GO TO THE
 W.C.
+
 IF I’M HUNGRY
 YOU’RE MY SANDWICH
 IF I’M THIRSTY
@@ -1317,6 +1623,7 @@ IF I WANT TO DREAM
 YOU’RE MY DREAM
 IF I’M TIRED
 YOU’RE MY REST
+
 IF I’M ALONE
 YOU’RE NOT HERE
 IF YOU ARE HERE
@@ -1324,27 +1631,30 @@ I’M NOT ALONE
 IF I’M HERE
 YOU ARE ALONE
 IF I’M NOT HERE
-YOU’RE NOT ALONE 
-IF YOU DON’T LOVE ME
-FUCK AWAY 
-IF THIS IS FUNNY FOR ME
-IT MAYBE FUNNY FOR 
-YOU
-IF THIS IS FUNNY FOR 
-YOU
-MAYBE FUNNY 
-EVERYTHING?
-IF YOU DON’T LOVE ME
-FUCK AWAY 
-IF THIS IS FUNNY FOR ME
-IT MAYBE FUNNY FOR 
-YOU
-IF THIS IS FUNNY FOR 
-YOU</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-<article id="tumbleweeds-revisada" class="track"><details><summary><span>Tumbleweeds (revisada)</span><small>Letra</small></summary><p class="versions"><a href="letras/tumbleweeds-revisada-letra.txt" download>Descargar solo la letra</a> · <a href="letras/tumbleweeds-revisada-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></p><p class="source">Archivo fuente: <code>Tumbleweeds revisada.docx</code></p><section class="version-block"><h3>Letra</h3><pre>Germen/Tumbleweeds
-Break: A Em Gm(A#)
+YOU’RE NOT ALONE
 
-Éramos pequeñas ramas
+IF YOU DON’T LOVE ME
+FUCK AWAY
+IF THIS IS FUNNY FOR ME
+IT MAYBE FUNNY FOR
+YOU
+IF THIS IS FUNNY FOR
+YOU
+MAYBE FUNNY
+EVERYTHING?
+
+IF YOU DON’T LOVE ME
+FUCK AWAY
+IF THIS IS FUNNY FOR ME
+IT MAYBE FUNNY FOR
+YOU
+IF THIS IS FUNNY FOR
+YOU
+MAYBE FUNNY
+EVERYTHING?</pre>
+</section><p class="back"><a href="#go-away">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="tumbleweeds-revisada" class="track"><details><summary><span>Tumbleweeds</span><small>ES</small></summary>
+<div class="jump"><a href="#tumbleweeds-revisada-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/tumbleweeds-revisada-letra.txt" download>Descargar solo letra</a><a href="letras/tumbleweeds-revisada-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="tumbleweeds-revisada-letra"><h3>Solo letra</h3><pre lang="es">Éramos pequeñas ramas
  en los juegos de algún niño
  sin saber qué era el agua
  transformamos toda en vino
@@ -1372,25 +1682,24 @@ Y veréis... no estamos secos
 Aquí tienes este pico,
  aquí tienes esta pala
  cávate tu propia tumba,
- entre el polvo del desierto.</pre></section><section class="version-block"><h3>Letra con acordes y notas</h3><pre>Germen/Tumbleweeds
+ entre el polvo del desierto.</pre>
+</section>
+<section class="version-block" id="tumbleweeds-revisada-extras"><h3>Letra con acordes y notas</h3><pre lang="es" class="score" tabindex="0" role="region" aria-label="Tumbleweeds · Letra con acordes y notas">Germen/Tumbleweeds
 Intro. (A7sus4 Am G/A…)
 Riff: A7sus4 Am ... G D (4X)
 Break: A Em Gm(A#)
 Puente (fuerte): C A (4x)
-
 
 Éramos pequeñas ramas
  en los juegos de algún niño
  sin saber qué era el agua
  transformamos toda en vino
 
-
 Mientras todo se secaba
  dimos frutos sin espinas
  sólo tarde concebimos
  que otros seres se movían
 Riff: A7sus4 Am ... G D (4X)
-
 
 Devoraban las raíces
  y los árboles caían
@@ -1398,43 +1707,48 @@ Por brindar nuestro silencio
  somos bolas del desierto
 Puente (fuerte): C A (4x) bis
 
-
-	
-
 Solos/Est:
  Am Am6 Am7
 Asus2/E Am Am6
-
 
 Derrocháis en paraísos
  el aire que no cuidabais
  os creéis dueños de todo
  pero sólos no sois nada
 
-
 Y veréis... no estamos secos
  conservamos las semillas
  ya no nos estamos quietos
  ya afilamos las espinas.
 
-
 Riff: A7sus4 Am ... G D (4X)
-
 
 Aquí tienes este pico,
  aquí tienes esta pala
  cávate tu propia tumba,
- entre el polvo del desierto.   
-Puente (fuerte): C A (4x) bis</pre></section><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
-
-
-
+ entre el polvo del desierto.
+Puente (fuerte): C A (4x) bis</pre>
+</section><p class="back"><a href="#tumbleweeds-revisada">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
 </section>
 <section class="panel">
 <h2>Poesía y textos</h2>
 <p>Los poemarios y otros textos están en <a href="https://jiriartem.github.io/Galaxiaplanism-lab/poesia/">Poesía y textos · Galaxiaplanismo Lab</a>.</p>
 </section>
-<footer><p>Material organizado a partir de archivos de Drive facilitados por Stidiek. Se mantienen los textos y variantes disponibles en cada fuente.</p></footer>
+<footer>Stidiek · Music Lyrics</footer>
 </main>
-</body>
-</html>
+<script>
+function openTrack(hash) {
+  const target = document.getElementById(hash.slice(1));
+  const article = target?.closest('article.track');
+  if (!article) return;
+  article.querySelector('details').open = true;
+  target.scrollIntoView({block: 'start'});
+}
+window.addEventListener('hashchange', () => openTrack(location.hash));
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link && link.hash === location.hash) openTrack(link.hash);
+});
+openTrack(location.hash);
+</script>
+</body></html>

@@ -1,9 +1,5 @@
-El mismo — letra y acordes/notas
-===================================
-Archivo fuente: Mismo
-
-el mismo    
-
+El mismo · Castellano
+─────────────────────
 
 De todos los deseos
  de todos los anhelos
@@ -12,15 +8,14 @@ De todos los deseos
  siempre
  elijo
 el mismo
-       
+
 Porque el resto siempre falla
  porque el resto  se derrumba
  porque me llena la luna
  porque me vacía el alma
- siempre  
+ siempre
  he sido
  el mismo
-
 
 Cuando se me acaba el tiempo
  cuando nace un día nuevo
@@ -28,13 +23,9 @@ Cuando se me acaba el tiempo
  de lejos son pequeños
  siempre
  sueño
- lo mismo       
-
-
-
+ lo mismo
 
 C* A*+Dm RiffNotes (B A G#)
-
 
 Descend From 4 string / 3/4 strings:
  8Dm 7C/Em 5Dm 3C
@@ -43,30 +34,30 @@ Descend2:
 Into Chorus:
  1F32 0222/0 Let the 3 string fall to empty 0 as riff
 
+El mismo (acordes)
+
+Do La-+ abierto (1) (2)  5 6
+ riff si la sol#
+
+5 cuerda 2 y 3
+Fa mi- re- do
+6 cuerda 3 y 4
+Si(la) La(sol) La(sol) Sol(mi)
+
+Estribillo
+Fa Mi(la)..mi-
 
 
-
-
-
-
-
-
-
-
-
-
-
-berdina    
-
+Berdina · Euskera
+─────────────────
 
 Nahi guztien artean
 Irrika guztien artean
 Bide guztien artean
 Helmuga guztien artean
 Beti
- bera 
+ bera
  aukeratzen dut
-
 
 Askotan galtzen delako
 Ia dena erortzen delako
@@ -76,11 +67,10 @@ Beti
  berdina
  izan naiz
 
-
 Denbora amaitzen denean
 Eguna jaiotzen denean
 Arazo handiek, aldentzean,
  txikiak diruditenean
-beti 
+beti
  abesti bat
  amesten dut

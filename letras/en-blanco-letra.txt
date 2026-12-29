@@ -1,5 +1,6 @@
 En blanco
-=========
+─────────
+
 ...
 No sé
          porqué
@@ -78,7 +79,3 @@ deja
                                                        empieza a mirar
                                      empiézate a mover
                         empieza a pensar
-   (DO*)                        (SI-7)
-(SI-7)                (DO*)....
-SO- FA RE
-SI-7, DO* SI-7...

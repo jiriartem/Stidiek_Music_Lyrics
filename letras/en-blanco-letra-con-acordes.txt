@@ -1,6 +1,5 @@
-En blanco — letra y acordes/notas
-====================================
-Archivo fuente: En blanco.docx
+En blanco
+─────────
 
 ...
 No sé
@@ -80,6 +79,7 @@ deja
                                                        empieza a mirar
                                      empiézate a mover
                         empieza a pensar
+
 ARPEGIO SOLOS:
 3:            4                                2
 4:    2          2       0          0            0      0
@@ -88,7 +88,7 @@ ARPEGIO SOLOS:
 PASO SOLOS:
 1:        2  0
 2:                3 0
-3: ...2 
+3: ...2
 (SI-7)                (DO*)....
 ‘BAJO’ SOLOS:
 6: 3 5 3  5/7 7 7  7 7 6 5
@@ -98,3 +98,22 @@ SOL- LA- SIB
 SO- FA RE
 SOL- FA DO
 SI-7, DO* SI-7...
+
+DO*:
+1: 0
+2: 0
+3: 4
+4: 2
+5: 3
+6: 0
+
+SI-7:
+1: 2
+2: 0
+3: 2
+4: 0
+5: 2
+6: 0
+
+FINAL:
+¿ SOL RE LA DO... ?

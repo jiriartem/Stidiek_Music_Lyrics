@@ -1,79 +1,136 @@
-Comet — letra y acordes/notas
-================================
-Archivo fuente: comet.pdf
+Following You, Comet · Inglés
+─────────────────────────────
 
-LA TO FIND
-MI MY STAR.
- FA DO LA- MI-
+INTRO, BAJO
+
+MI-
+THE TIME IS MINE,
+                      SOL
+IS TIME TO WASTE MY TIME.
+MI-
+ THERE ARE THINGS TO DO
+             SOL
+TO CHOOSE MY LIFE.
+MI-
+ BUT NOT INTO THE LIGHT
+                 SOL
+THAT WAITS THE NIGHT,
+MI-
+ ME TOO INTO THE LIGHT
+               SOL
+TO CHANGE MY MIND.
+
+         LA
+AND I AM HERE,
+  MI-
+UNTIL
+    FA
+THE NIGHT,
+   LA-
+TO FIND
+   MI-
+MY STAR.
+
+       FA           DO            LA-        MI-
 ‘CAUSE WE’RE ALWAYS WAITING FOR SOMETHING TO END
- FA DO SOL 
+      FA      DO       SOL
 BUT IT NEVER SEEMS TO END.
-FA DO LA- MI WE’RE ALWAYS TRYING TO CHOOSE A NEW WAY
-FA DO SOL 
+FA           DO           LA-         MI-
+WE’RE ALWAYS TRYING TO CHOOSE A NEW WAY
+     FA      DO       SOL
 BUT NOTHING SEEMS TO CHANGE.
-FA DO LA- MI WE’RE ALWAYS LOVING A GIRL, ANYWAY,
- FA DO SIB SOL SIB SOL
+FA       DO           LA-          MI-
+ WE’RE ALWAYS LOVING A GIRL, ANYWAY,
+       FA      DO       SIB SOL  SIB SOL
 NO ONE SEEMS TO BE A FRIEND... A FRIEND
+
 PUNTEO
-MI ONLY ENJOY THE CHOICE
- SOL
+
+MI-
+ONLY ENJOY THE CHOICE
+                   SOL
 IF YOU’RE ON YOUR OWN.
-MI BUT ALL THE VOICES, TALKING
- SOL
+MI-
+BUT ALL THE VOICES, TALKING
+               SOL
 DON’T LET YOU ALONE.
-MI SO GO AWAY AGAIN
- SOL
+MI-
+ SO GO AWAY AGAIN
+              SOL
 OR JUST COME HOME,
-MI DO WHAT YOU WANT,
- SOL
+MI-
+ DO WHAT YOU WANT,
+           SOL
 PUT SOME BLOOD.
- LA MI-
+
+              LA     MI-
 ‘CAUSE YOU ARE, MY GUIDE,
- FA LA- MI TONIGHT, YOU ARE, MY STAR.
+  FA         LA-       MI-
+TONIGHT, YOU ARE, MY STAR.
+
 ESTRIBILLO +
- FA DO SIB SOL SIB SOL 
+
+       FA  DO     SIB SOL SIB SOL
 AND I SEEM SO AFRAID... AFRAID (3)
+
 MÚSICA
 ESTRIBILLO +...
-(LA-) SOL LA FOLLOWING YOU, COMET, FOLLOWING YOU (BIS)
-MI- * LA-* 
+
+(LA-)               SOL           LA-
+  FOLLOWING YOU, COMET, FOLLOWING YOU (BIS)
+  MI-                 * LA-*
 COMET, FOLLOWING YOU COMET
+
 SOLOS:
-4: 2 2 2 0 2 2 2 0 2 2 2 0 2/3/2 0
-5: 2 2 2 0 2 2 2 0 2 2 2 0 2/3/2 0
-6: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-MI- N.C. MI-...
-4: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-5: 2 2 2 0 2 2 2 0 2 2 2 0 2 3 2 0
-6: 3 3 3 0 3 3 3 0 3 3 3 0 3 3 3 0
-SOL N.C. SOL...
+
+4: 2 2  2  0  2 2  2  0  2 2 2  0  2/3/2   0
+5: 2 2  2  0  2 2  2  0  2 2 2  0  2/3/2   0
+6: 0 0  0  0  0 0  0  0  0 0 0  0  0  0 0  0
+ MI-   N.C.   MI-...
+4: 0 0  0  0  0 0  0  0  0 0 0  0  0  0 0  0
+5: 2 2  2  0  2 2  2  0  2 2 2  0  2  3 2  0
+6: 3 3  3  0  3 3  3  0  3 3 3  0  3  3 3  0
+SOL    N.C.   SOL...
+
 PUENTE:
-1: 0... 0... 0...
-2: 1... 1... 0...
-3: 6... 6/76 2... 2... 0...
-4: 7... (BIS) 0 2... 2/32 2... 3... 2... 2...
-5: 7... 0 2... 2.... 3... 0... 2...
-6: 5... 0 0... 0.... 0...
-LA(+) N.C. MI- FA LA- MI ESTRIBILLO:
+
+1:                                           0... 0... 0...
+2:                                           1... 1... 0...
+3: 6... 6/76                                 2... 2... 0...
+4: 7...        (BIS)    0  2... 2/32   2... 3... 2... 2...
+5: 7...                 0  2...        2.... 3... 0... 2...
+6: 5...                 0  0...        0....          0...
+LA(+)               N.C.  MI-              FA   LA-  MI-
+
+ESTRIBILLO:
 FA DO, LA- MI,-FA DO SOL (BIS)
 FA DO, LA- MI,- FA DO, SIB SOL, SIB SOL
+
 *LA-*
 4: 7
 5: 0
 6: 5
-PUNTEO: 
-2: 5 5 3 5 3 5 3 5 5/6/5 3 0 3 0 0 3 0 0 3 0
-3: 4 4 4 4 4 4 4 4 4 0 0 2 0 2
-4: 0 0 (BIS)
-5: 2 2
-6: 3 3
- MI- SOL
+
+PUNTEO:
+
+2: 5  5 3  5 3     5    3 5  5/6/5  3  0  3  0   0  3 0   0  3 0
+3: 4  4 4  4 4  4  4  4             4  0  0    2   0     2
+4:                                        0        0          (BIS)
+5:                                        2        2
+6:                                        3        3
+   MI-                                   SOL
+
+MÚSICA:HARMÓNICA.
 ACORDES:
 LA- FA MI- SOL
 DO LA- RE9 FA7
 (BIS)
 LA- SOL
-IDEAS DESDE LAS ESTRELLAS
+
+
+Ideas desde las estrellas · Castellano
+──────────────────────────────────────
+
 TENGO EL TIEMPO QUE QUIERO
 PARA PERDER EL TIEMPO,
 TODAS LAS COSAS POR HACER
@@ -82,7 +139,9 @@ NUNCA PENSÉ BIEN
 AL AMANECER
 Y SÓLO LA OSCURIDAD
 ME HACE PENSAR.
+
 Y ASÍ ESTARÉ HASTA QUE LAS ESTRELLAS ME OFREZCAN IDEAS.
+
 TODOS SABEN QUE HACER
 PARA ESTAR BIEN,
 YO SÓLO SÉ PERDER
@@ -91,7 +150,9 @@ QUIERO ESTAR MAL,
 ES MI FORMA DE SER,
 YO NO SÉ LUCHAR,
 SÓLO INTENTO ESCAPAR.
+
 Y SEGUIRÉ SIN CREER HASTA QUE VEA SECRETAS ESTRELLAS.
+
 PERO ¿CÓMO ACABAR CON MIS PROBLEMAS
 SI NUNCA PARECEN PASAR?
 ¿POR QUÉ HACER CASO A TANTAS IDEAS
@@ -99,5 +160,6 @@ SI NADA PARECE CAMBIAR?
 ¿PARA QUÉ CONOCER A MÁS GENTE NUEVA
 SI NO NECESITO A NADIE MÁS... A NADIE MÁS?
 Y NO QUIERO NADA MÁS... NADA MÁS (BIS)
+
 OIRÉ LAS ESTRELLAS DESDE CERCA
 HUIRÉ EN UN COMETA LEJOS DE LA TIERRA
