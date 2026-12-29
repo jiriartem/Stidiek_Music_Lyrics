@@ -5,51 +5,51 @@
 
 | Nº | Título o pista | Letra | Música | Qué queda por hacer |
 | --- | --- | --- | --- | --- |
-| 01 | Código deontológico | Isabel Ualde | Stidiek | Localizar el texto o la grabación. |
+| 01 | Código deontológico | Isabel Hualde | Stidiek | Localizar el texto o la grabación. |
 | 02 | Nunca | Teresa Ramos | Stidiek | Buscar también por el nombre de la letrista. |
-| 03 | El pozo | Josu Moracho | Stidiek | Buscar también por el nombre del letrista. |
+| 03 | El pozo | Iosu Moracho | Stidiek | Buscar también por el nombre del letrista. |
 | 04 | Día de trabajo | Stidiek | Stidiek | Localizar la letra. |
-| 05 | Poema sin título identificado | Por confirmar | Por confirmar | Buscar por «Cientocientos de manos urdiendo en mi cabeza». Es un fragmento, no un título. Probar también «manos urdiendo en mi cabeza». |
+| 05 | Poema sin título identificado | Por confirmar | Por confirmar | Buscar por «Siento cientos de manos urdiendo en mi cabeza». Es un fragmento, no un título. Probar también «manos urdiendo en mi cabeza» |
 | 06 | Fragile / Frágil | Por confirmar | Por confirmar | Copia impresa localizada. Comprobar el título en papel y digitalizar. |
-| 07 | Whatever | Por confirmar | Por confirmar | Copia impresa localizada. Cotejar el primer verso antes de duplicarla. El título no aparece en las 15 fichas de la web. |
+| 07 | Whatever | Por confirmar | Por confirmar | Copia impresa localizada. Cotejar el primer verso antes de duplicarla. El título no aparece en las 15 fichas de la web pero puede se runa de ellas. |
 | 08 | Empatía | Por confirmar | Por confirmar | Hay copias de [2006](https://docs.google.com/document/d/10v1oseIkC1Z93UUGLcnR7QVkwHmeJH_7/edit) y [2015 con acordes](https://docs.google.com/document/d/0B6eGxCboxI7ZUF8yNUNJc2JUTGM/edit). Comparar versiones. |
-| 09 | Inventario | Natie Goñi Idoate | Stidiek | Homenaje a Socorro Latasa. Localizar la letra y conservar la dedicatoria. |
+| 09 | Inventario | Nati Goñi Idoate | Stidiek | Homenaje a Socorro Latasa. Localizar la letra y conservar la dedicatoria. |
 | 10 | Las cosas pequeñas | Puede ser instrumental | Por confirmar | Copia impresa localizada. Comprobar si contiene letra o solo música. |
 | 11 | Horas muertas | — | — | Impresa, según la interpretación del dictado. |
 | 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Ya publicada. Posibles copias en papel y ordenador. Contar una sola vez. |
-| 13 | Sin título · «¿Quieres sentir nieve caer?» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
+| 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
 | 14 | Piel | — | — | Hay un [documento de 2006](https://docs.google.com/document/d/1_FgIP-r7OGFwnnWUFmE2xQlJTB5kz-yU/edit) y una versión en el repertorio de Reciclarte, diapositiva 12. |
-| 15 | Peking Rain | — | — | Conservar la grafía del dictado hasta cotejarla. |
+| 15 | Picking Rain | — | — | Conservar la grafía del dictado hasta cotejarla. |
 | 16 | Rutina de un imposible | — | — | Hay un [poema en castellano y euskera](https://docs.google.com/document/d/1PQsh6b1bRuzzFG4PteSiP7uv105UVzPO/edit). Comprobar si coincide con la versión cantada. |
 | 17 | Faith | — | — | Título provisional. Se oyó justo antes de «Amigos atrás». |
 | 18 | Filópata | — | — | Posible versión en inglés. Averiguar su título si existe. |
 | 19 | Reflejos | — | — | En la quinta tanda se repite «Reflejos». Puede que ya haya copia. Conservar «Más reflejos» como pista anterior. |
-| 20 | Ron Song | — | — | Grafía del dictado pendiente de cotejo. |
+| 20 | Wrong Song | — | — | Grafía del dictado pendiente de cotejo. |
 | 21 | Vivir en mí | — | — | El encabezado coincide en [Vivir en ti 2006.DOC](https://docs.google.com/document/d/1t_HIA0MpD2IipO7Le2TdTBp4uX5aLRUd/edit) y en Reciclarte, diapositiva 18. Comparar con la nº 38. |
 | 22 | Liquid Girl / Chica Líquida | — | — | Inglés y castellano. El texto en inglés figura como «Hello, Liquid Girl!» en [Reciclarte, diapositiva 10](https://docs.google.com/presentation/d/1HlChBzluQg0eomjRN7I8vEN3CltKfyRkxHJOHKp_-wc/edit). «Chica Líquida» podría ser la versión en castellano. Revisar junto a «Fuera» (nº 36) y la hoja compartida con «S» (nº 23). |
 | 23 | S | — | — | Impresa en la misma hoja que «Liquid Girl». Conservar la letra S como título provisional. |
-| 24 | Sin título · «Tú lo dijiste» | — | — | Primeras palabras. Identificar el título. |
-| 25 | Cero | — | — | Buscar la letra. |
+| 24 | Sin título · «Tú lo dijiste» | — | — | Primeras palabras. Identificar el título.  La letra es reflexión generacional|
+| 25 | Cero | — | — | Buscar la letra. Esto está mal anotado, no sé cual puede ser|
 | 26 | [No quiero consejos / No Advice](https://jiriartem.github.io/Stidiek_Music_Lyrics/#advice) | Stidiek | — | Publicada en castellano e inglés en la misma ficha. En la novena tanda apareció otra copia de «No Advice». |
 | 27 | [La última carta](https://jiriartem.github.io/Stidiek_Music_Lyrics/#ultima-carta) | Stidiek | — | Publicada con créditos de interpretación. |
 | 28 | Estos tres años | — | — | Probablemente falte. Priorizar su búsqueda. |
-| 29 | It's One | — | — | Según el dictado ya hay copia. Identificar dónde está o con qué título figura. No aparece con este nombre en la web. |
-| 30 | Mi vida con forma de sonrisa | — | — | Buscar también por «conforma de sonrisa», tal como se transcribió. |
+| 29 | It's One | — | — | Mal anotado. Según el dictado ya hay copia. Identificar dónde está o con qué título figura. No aparece con este nombre en la web. |
+| 30 | Mi herida con forma de sonrisa | — | — | Buscar también por «conforma de sonrisa», tal como se transcribió. |
 | 31 | Canción para los malditos | — | — | Podría figurar con otro título. Conservar «para los malditos» como pista. |
 | 32 | Él | Alberto Sánchez | Stidiek | Letra de Alberto Sánchez y música de Stidiek. Posible coincidencia con [ELBIS.PPT](https://docs.google.com/presentation/d/1wJScm3bUVCs_TYF22vbCY45WV97wjd72sV8lHw1-3j4/edit) y [Reciclarte, diapositiva 21](https://docs.google.com/presentation/d/1HlChBzluQg0eomjRN7I8vEN3CltKfyRkxHJOHKp_-wc/edit). Mantener el crédito de colaboración. |
 | 33 | «Me quedé dormido mientras pensaba» | — | — | Primer verso y título provisional. Coincide con [el documento de Drive](https://docs.google.com/document/d/1qFyz69bdeW3T-mTEwk2ADSBhvlGAUrgy/edit) y [Reciclarte, diapositiva 17](https://docs.google.com/presentation/d/1HlChBzluQg0eomjRN7I8vEN3CltKfyRkxHJOHKp_-wc/edit). |
-| 34 | Dressing Change | — | — | Ya hay copia según el dictado. Posible coincidencia fonética con [Dressed in Chains](https://jiriartem.github.io/Stidiek_Music_Lyrics/#dressed-in-chains). Mantener separada hasta confirmación. |
+| 34 | Dressed in chains | — | — | Ya hay copia según el dictado. Posible coincidencia fonética con [Dressed in Chains](https://jiriartem.github.io/Stidiek_Music_Lyrics/#dressed-in-chains). Mantener separada hasta confirmación. |
 | 35 | Whispers | — | — | Letra en inglés. |
 | 36 | Fuera | — | — | Título confirmado. Es una canción independiente. Aparece junto a «Chica Líquida» (nº 22). |
 | 37 | Not For You | — | — | Mencionada dos veces en esta tanda. Posible copia ya disponible. También se mencionó «Reflejos» (nº 19). |
 | 38 | Vivir en ti | — | — | Comparar con «Vivir en mí» (nº 21). El [archivo de 2006](https://docs.google.com/document/d/1t_HIA0MpD2IipO7Le2TdTBp4uX5aLRUd/edit) lleva «ti» en el nombre y «mi» en el encabezado. |
-| 39 | Simpático | — | — | Localizar la letra. |
+| 39 | Simpatético | — | — | Localizar la letra.  Es una palabra inventada |
 | 40 | Blue Winter | — | — | Buscar la letra y comprobar si existe una versión en castellano. |
 | 41 | Silently | — | — | Pendiente de localizar. Se desconoce si hubo versión en castellano. |
 | 42 | Las horas y yo | — | — | Localizar la letra. Mantener separada de «Horas muertas» (nº 11). |
 | 43 | Las dos voces de mis dos botas | — | — | Título de la hoja impresa. También identificada como «Otras voces». Comparte hoja con la nº 53. En «Botas / Voces» ambas palabras aparecen entrelazadas. Transcripción exacta del dictado: `B V O O T C A E S`. Alternando las letras se leen BOTAS y VOCES, con la S final compartida. |
 | 44 | Nora joan dira | — | — | Grafía provisional en euskera. El dictado transcribió «Nora John dirá». Posible versión en castellano. |
-| 45 | Living | — | — | Hay una versión en castellano con letra totalmente distinta. Localizar y conservar ambos textos por separado. |
+| 45 | Leaving | — | — | Hay una versión en castellano con letra totalmente distinta. Localizar y conservar ambos textos por separado. |
 | 46 | Crisis | — | — | Localizar la letra. |
 | 47 | Nómada | — | — | Buscar también sin tilde. |
 | 48 | What We Must Overcome | — | — | Localizar la letra. |
