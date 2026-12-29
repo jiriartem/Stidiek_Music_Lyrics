@@ -17,6 +17,8 @@ Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha 
 
 ## Lectura y descargas
 
+- Ordena alfabéticamente el índice y las fichas visibles de `index.html` por su título principal, con ordenación española que no distingue mayúsculas ni tildes. Aplica este orden al incorporar nuevas canciones.
+
 - Cada versión debe poder leerse directamente en `index.html` y descargarse en TXT UTF-8. Actualiza juntos el texto visible y su archivo.
 - **Solo letra** — Guarda la letra en `letras/<id>-letra.txt`. Retira acordes, tablaturas y anotaciones musicales sin perder palabras del verso como «si», «la» o «do». Si toda la letra está en mayúsculas, pásala a mayúsculas y minúsculas naturales únicamente en esta versión, tanto en la web como en el TXT. Respeta nombres propios, siglas y las reglas de cada idioma.
 - **Letra con extras** — Si hay acordes, notas, tablaturas u otras indicaciones, conserva además la letra con ese material en `letras/<id>-letra-con-acordes.txt`. Mantén las mayúsculas originales, los espacios y los saltos de línea. Comprueba que cada nota o acorde quede sobre la sílaba correspondiente. En la web usa letra monoespaciada y desplazamiento horizontal en pantallas estrechas para evitar que se rompa la alineación.
