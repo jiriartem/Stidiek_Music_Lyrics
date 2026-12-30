@@ -20,7 +20,7 @@
 | 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
 | 14 | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel) | — | — | Publicada con indicaciones musicales y DOC original. |
 | 15 | Picking Rain | — | — | Conservar la grafía del dictado hasta cotejarla. |
-| 16 | Rutina de un imposible | — | — | Hay un [poema en castellano y euskera](https://docs.google.com/document/d/1PQsh6b1bRuzzFG4PteSiP7uv105UVzPO/edit) cuyo primer verso corresponde a la pista nº 53, según confirmación del autor. Comprobar con la versión cantada. |
+| 16 | Rutina de un imposible | — | — | [Publicada en castellano y euskera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#rutina-de-un-imposible) a partir del documento bilingüe. Cotejar con el papel y la versión cantada. El texto en euskera termina en coma en el original. |
 | 17 | Faith | — | — | Título provisional. Se oyó justo antes de «Amigos atrás». |
 | 18 | [Filópata](https://jiriartem.github.io/Stidiek_Music_Lyrics/#filopata) | — | — | Publicada castellano con acordes por secciones y PPT original. Falta posible versión inglesa. |
 | 19 | Reflejos | — | — | En la quinta tanda se repite «Reflejos». Puede que ya haya copia. Conservar «Más reflejos» como pista anterior. |
@@ -98,7 +98,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 13 | ☐ | ☐ | ☐ | Identificar título. |
 | 14 | Localizada | ☐ | ☐ | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel). Publicada con indicaciones musicales y DOC original. |
 | 15 | ☐ | ☐ | ☐ |  |
-| 16 | Poema localizado | ☐ | ☐ | Comprobar versión musical. |
+| 16 | Documento bilingüe localizado | ☐ | ☐ | Publicada. Cotejar con el papel y la versión cantada. El texto en euskera termina en coma en el original. |
 | 17 | ☐ | ☐ | ☐ | Confirmar si es otro título. |
 | 18 | ☐ | ☐ | ☐ | [Filópata](https://jiriartem.github.io/Stidiek_Music_Lyrics/#filopata). Publicada castellano con acordes por secciones y PPT original. Falta posible versión inglesa. |
 | 19 | ☐ | ☐ | ☐ | PC: `E_Reflejos.mid`, posible pista; comprobar relación con la canción. |
