@@ -6,23 +6,197 @@
 - [Jamendo · Singles](https://www.jamendo.com/artist/2222/stidiek/singles) — fuente principal.
 - [Last.fm · Temas de todos los tiempos](https://www.last.fm/es/music/Stidiek/+tracks?date_preset=ALL) — fuente complementaria para títulos antiguos y variantes. La vista consultada tiene 50 temas por página y muestra enlaces hasta la página 7.
 
-## Álbumes de Jamendo localizados
+## Estado del inventario
 
-| Álbum | Año | Revisión de pistas |
+Se han recorrido los 11 álbumes y la lista de singles hasta el final. **113 grabaciones catalogadas** (73 pistas de álbumes y 40 singles); **69 instrumentales confirmadas por Stidiek**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. Las etiquetas de Jamendo aportan indicios; la clasificación probable queda marcada explícitamente.
+
+En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son instrumentales. Si aparece una versión cantada en francés vinculada al proyecto, su letra es de Stéphane Deprost. Las dos pistas de título idéntico «Código deontológico» conservan sus identificadores individuales: el autor confirma que una es instrumental y las etiquetas apuntan a 2128845, pendiente de verificar.
+
+## Álbumes de Jamendo
+
+### 8 Horas (2025)
+[Ficha del álbum](https://www.jamendo.com/album/593467/8-horas)
+
+| Pista | Clasificación |
+| --- | --- |
+| [8 horas](https://www.jamendo.com/track/2232618/8-horas) | Con voz |
+| [8 horas - (Cityzen AI-SpliNremix)](https://www.jamendo.com/track/2232617/8-horas-cityzen-ai-splinremix) | Instrumental |
+
+### (2) (2024)
+[Ficha del álbum](https://www.jamendo.com/album/571993/2)
+
+| Pista | Clasificación |
+| --- | --- |
+| [(2)](https://www.jamendo.com/track/2184717/2) | Pendiente de confirmar |
+| [Cuando la sirena canta desde otro puerto](https://www.jamendo.com/track/2184715/cuando-la-sirena-canta-desde-otro-puerto) | Cantada |
+| [Poesías](https://www.jamendo.com/track/2184714/poesias) | Recitado probable (etiqueta spokenword) |
+| [La estrella fugaz que me pedía deseos](https://www.jamendo.com/track/2184716/la-estrella-fugaz-que-me-pedia-deseos) | Pendiente de confirmar |
+
+### Código Deontológico (De Isabel Hualde) (2023)
+[Ficha del álbum](https://www.jamendo.com/album/547113/codigo-deontologico-de-isabel-hualde)
+
+| Pista | Clasificación |
+| --- | --- |
+| [Código deontológico (Recitado por la autora Isabel Hualde)](https://www.jamendo.com/track/2128846/codigo-deontologico-recitado-por-la-autora-isabel-hualde) | Recitado por la autora |
+| [Código deontológico (de Isabel Hualde)](https://www.jamendo.com/track/2128844/codigo-deontologico-de-isabel-hualde) | Recitado probable (etiqueta spokenword) |
+| [Código deontológico (de Isabel Hualde)](https://www.jamendo.com/track/2128845/codigo-deontologico-de-isabel-hualde) | Instrumental probable (una instrumental confirmada; etiqueta filmscore) |
+
+### 88 Keys Not To Write Words (2013)
+[Ficha del álbum](https://www.jamendo.com/album/122492/88-keys-not-to-write-words)
+
+| Pista | Clasificación |
+| --- | --- |
+| [Sinking Sheeps](https://www.jamendo.com/track/1039732/sinking-sheeps) | Instrumental |
+| [The end of the word](https://www.jamendo.com/track/1039735/the-end-of-the-word) | Instrumental |
+| [Words falling](https://www.jamendo.com/track/1039742/words-falling) | Instrumental |
+| [Breaking the harp](https://www.jamendo.com/track/1039736/breaking-the-harp) | Instrumental |
+| [Harp in the beach](https://www.jamendo.com/track/1039743/harp-in-the-beach) | Instrumental |
+| [Haunted house](https://www.jamendo.com/track/1039737/haunted-house) | Instrumental |
+| [Arrotzak](https://www.jamendo.com/track/1039738/arrotzak) | Instrumental |
+| [Ilundura](https://www.jamendo.com/track/1039741/ilundura) | Instrumental |
+| [Smokin Love](https://www.jamendo.com/track/1039733/smokin-love) | Instrumental |
+| [Dire Streets](https://www.jamendo.com/track/1039739/dire-streets) | Instrumental |
+| [Shooting star dandelion](https://www.jamendo.com/track/1039744/shooting-star-dandelion) | Instrumental |
+| [Boxing for a job](https://www.jamendo.com/track/1039745/boxing-for-a-job) | Instrumental |
+
+### Esa and other sea tracks (2011)
+[Ficha del álbum](https://www.jamendo.com/album/101043/esa-and-other-sea-tracks)
+
+| Pista | Clasificación |
+| --- | --- |
+| [Breaking The Harp Egg](https://www.jamendo.com/track/862801/breaking-the-harp-egg) | Instrumental |
+| [Agoraphobia](https://www.jamendo.com/track/862356/agoraphobia) | Instrumental |
+| [Hideaway](https://www.jamendo.com/track/860262/hideaway) | Instrumental |
+| [Haunted house](https://www.jamendo.com/track/860298/haunted-house) | Instrumental |
+| [Little Umbrella](https://www.jamendo.com/track/860401/little-umbrella) | Instrumental |
+| [Shuffle Along](https://www.jamendo.com/track/862369/shuffle-along) | Instrumental |
+| [Harp in the beach](https://www.jamendo.com/track/862838/harp-in-the-beach) | Instrumental |
+| [Words falling](https://www.jamendo.com/track/862345/words-falling) | Instrumental |
+| [The end of the word](https://www.jamendo.com/track/862810/the-end-of-the-word) | Instrumental |
+
+### Arrotzak (2008)
+[Ficha del álbum](https://www.jamendo.com/album/35246/arrotzak)
+
+| Pista | Clasificación |
+| --- | --- |
+| [Kale](https://www.jamendo.com/track/242952/kale) | Instrumental |
+| [Ilundura](https://www.jamendo.com/track/242953/ilundura) | Instrumental |
+| [Arrotzak](https://www.jamendo.com/track/242950/arrotzak) | Instrumental |
+
+### Feelms (2007)
+[Ficha del álbum](https://www.jamendo.com/album/9025/feelms)
+
+| Pista | Clasificación |
+| --- | --- |
+| [El tercer lado del espejo](https://www.jamendo.com/track/91820/el-tercer-lado-del-espejo) | Instrumental |
+| [Boxing for a job](https://www.jamendo.com/track/91810/boxing-for-a-job) | Instrumental |
+| [Shooting star dandelion](https://www.jamendo.com/track/91823/shooting-star-dandelion) | Instrumental |
+| [Zig Zag](https://www.jamendo.com/track/91825/zig-zag) | Instrumental |
+| [Last shot ever echoes](https://www.jamendo.com/track/91821/last-shot-ever-echoes) | Instrumental |
+| [Princesa (instrumental)](https://www.jamendo.com/track/91822/princesa-instrumental) | Instrumental |
+| [Sadness locked in a song](https://www.jamendo.com/track/91824/sadness-locked-in-a-song) | Instrumental |
+| [Feelms](https://www.jamendo.com/track/91826/feelms) | Instrumental |
+
+### Náufragos (2007)
+[Ficha del álbum](https://www.jamendo.com/album/7510/naufragos)
+
+| Pista | Clasificación |
+| --- | --- |
+| [Náufragos I](https://www.jamendo.com/track/81792/naufragos-i) | Instrumental |
+| [Náufragos II](https://www.jamendo.com/track/81793/naufragos-ii) | Instrumental |
+| [Náufragos Meditación](https://www.jamendo.com/track/81794/naufragos-meditacion) | Instrumental |
+| [Náufragos Hoguera](https://www.jamendo.com/track/81795/naufragos-hoguera) | Instrumental |
+| [Náufragos Pesca](https://www.jamendo.com/track/81796/naufragos-pesca) | Instrumental |
+| [Náufragos Frío](https://www.jamendo.com/track/81797/naufragos-frio) | Instrumental |
+| [Náufragos Piedras](https://www.jamendo.com/track/81798/naufragos-piedras) | Instrumental |
+
+### Un planeta menos (2007)
+[Ficha del álbum](https://www.jamendo.com/album/7507/un-planeta-menos)
+
+| Pista | Clasificación |
+| --- | --- |
+| [Un planeta menos](https://www.jamendo.com/track/81755/un-planeta-menos) | Con voz |
+| [Érase una vez el cuento de nunca acabar](https://www.jamendo.com/track/81756/erase-una-vez-el-cuento-de-nunca-acabar) | Instrumental |
+| [Melodía sobre armónicos](https://www.jamendo.com/track/81757/melodia-sobre-armonicos) | Instrumental |
+| [Retorno](https://www.jamendo.com/track/81758/retorno) | Instrumental |
+
+### Bad City (2007)
+[Ficha del álbum](https://www.jamendo.com/album/7500/bad-city)
+
+| Pista | Clasificación |
+| --- | --- |
+| [The Bad Begins](https://www.jamendo.com/track/81706/the-bad-begins) | Instrumental |
+| [Bad City](https://www.jamendo.com/track/81707/bad-city) | Instrumental |
+| [Femme Fatale](https://www.jamendo.com/track/81708/femme-fatale) | Instrumental |
+| [Smoking Love](https://www.jamendo.com/track/81709/smoking-love) | Instrumental |
+| [The Smoke Can't Be Locked](https://www.jamendo.com/track/81710/the-smoke-can-t-be-locked) | Instrumental |
+| [Dire Streets](https://www.jamendo.com/track/81711/dire-streets) | Instrumental |
+| [No](https://www.jamendo.com/track/81712/no) | Instrumental |
+| [Wendy](https://www.jamendo.com/track/81713/wendy) | Instrumental |
+| [You've Made Your Bad (Now You'll Have To Lie In It)](https://www.jamendo.com/track/81714/you-ve-made-your-bad-now-you-ll-have-to-lie-in-it) | Instrumental |
+
+### InVerso Troupe (2007)
+[Ficha del álbum](https://www.jamendo.com/album/7426/inverso-troupe)
+
+| Pista | Clasificación |
+| --- | --- |
+| [Exilio en la calle mayor](https://www.jamendo.com/track/81074/exilio-en-la-calle-mayor) | Recitado con música |
+| [Pixel](https://www.jamendo.com/track/81075/pixel) | Recitado con música |
+| [Piojoxepadas I](https://www.jamendo.com/track/81076/piojoxepadas-i) | Recitado con música |
+| [Piojoxepadas II](https://www.jamendo.com/track/81077/piojoxepadas-ii) | Recitado con música |
+| [Circunstancias](https://www.jamendo.com/track/81078/circunstancias) | Recitado con música |
+| [Árboles](https://www.jamendo.com/track/81079/arboles) | Recitado con música |
+| [Les mouchoirs](https://www.jamendo.com/track/81080/les-mouchoirs) | Recitado con música |
+| [Louis](https://www.jamendo.com/track/81081/louis) | Recitado con música |
+| [En un bote de pintura](https://www.jamendo.com/track/81082/en-un-bote-de-pintura) | Recitado con música |
+| [Manifiesto de Ombligos Unidos](https://www.jamendo.com/track/81083/manifiesto-de-ombligos-unidos) | Recitado con música |
+| [Inspiración](https://www.jamendo.com/track/81084/inspiracion) | Recitado con música |
+| [Premoniciones](https://www.jamendo.com/track/81085/premoniciones) | Recitado con música |
+
+## Singles de Jamendo
+
+| Pista | Duración | Clasificación |
 | --- | --- | --- |
-| [8 Horas](https://www.jamendo.com/album/593467/8-horas) | 2025 | ☐ |
-| [(2)](https://www.jamendo.com/album/571993/2) | 2024 | ☐ |
-| [Código Deontológico (De Isabel Hualde)](https://www.jamendo.com/album/547113/codigo-deontologico-de-isabel-hualde) | 2023 | ☐ |
-| [88 Keys Not To Write Words](https://www.jamendo.com/album/122492/88-keys-not-to-write-words) | 2013 | ☐ |
-| [Esa And Other Sea Tracks](https://www.jamendo.com/album/101043/esa-and-other-sea-tracks) | 2011 | ☐ |
-| [Arrotzak](https://www.jamendo.com/album/35246/arrotzak) | 2008 | ☐ |
-| [Feelms](https://www.jamendo.com/album/9025/feelms) | 2007 | ☐ |
-| [Náufragos](https://www.jamendo.com/album/7510/naufragos) | 2007 | ☐ |
-| [Un Planeta Menos](https://www.jamendo.com/album/7507/un-planeta-menos) | 2007 | ☐ |
-| [Bad City](https://www.jamendo.com/album/7500/bad-city) | 2007 | ☐ |
-| [InVerso Troupe](https://www.jamendo.com/album/7426/inverso-troupe) | 2007 | ☐ |
-
-La vista inicial de singles muestra 26 pistas. Queda por comprobar la extensión completa de la lista. Para cada grabación se registrarán el título, la duración, el enlace de origen y su condición vocal, instrumental, mixta o pendiente de confirmar. Las versiones instrumentales de canciones con letra conservarán el vínculo con su ficha correspondiente.
+| [Galaxiaplanism](https://www.jamendo.com/track/2361738/galaxiaplanism) | 03:39 | Instrumental |
+| [Intsektuak mundu mailako greba baten ametsetan](https://www.jamendo.com/track/2332811/intsektuak-mundu-mailako-greba-baten-ametsetan) | 04:45 | Instrumental |
+| [Un día frío](https://www.jamendo.com/track/2236446/un-dia-frio) | 04:21 | Letra disponible en el cancionero; grabación por confirmar |
+| [Blue Winter](https://www.jamendo.com/track/2236445/blue-winter) | 03:30 | Letra disponible en el cancionero; grabación por confirmar |
+| [Retorno (Theremin mix)](https://www.jamendo.com/track/2234294/retorno-theremin-mix) | 03:30 | Instrumental |
+| [No hay corazón](https://www.jamendo.com/track/2234228/no-hay-corazon) | 04:50 | Pendiente de confirmar |
+| [Desenredarse](https://www.jamendo.com/track/2223762/desenredarse) | 02:29 | Pendiente de confirmar |
+| [Olagarro txikiena (Antiheroica)](https://www.jamendo.com/track/2209180/olagarro-txikiena-antiheroica) | 09:57 | Instrumental |
+| [A través de mi](https://www.jamendo.com/track/2208592/a-traves-de-mi) | 03:07 | Pendiente de confirmar |
+| [En blanco](https://www.jamendo.com/track/2208590/en-blanco) | 03:15 | Letra disponible en el cancionero; grabación por confirmar |
+| [Excluido](https://www.jamendo.com/track/2208588/excluido) | 03:36 | Pendiente de confirmar |
+| [Taxi](https://www.jamendo.com/track/2208585/taxi) | 04:31 | Pendiente de confirmar |
+| [Negro](https://www.jamendo.com/track/2208583/negro) | 08:08 | Pendiente de confirmar |
+| [Réquiem a los infinitos](https://www.jamendo.com/track/2191739/requiem-a-los-infinitos) | 03:57 | Instrumental |
+| [Hoy no voy a despertarme](https://www.jamendo.com/track/2179739/hoy-no-voy-a-despertarme) | 03:43 | Pendiente de confirmar |
+| [Sadness unlocked](https://www.jamendo.com/track/2169132/sadness-unlocked) | 01:55 | Instrumental |
+| [Ni pueblo, ni especie elegida](https://www.jamendo.com/track/2140240/ni-pueblo-ni-especie-elegida) | 01:46 | Pendiente de confirmar |
+| [Aire en el sistema solar](https://www.jamendo.com/track/2132311/aire-en-el-sistema-solar) | 02:11 | Pendiente de confirmar |
+| [Flor ruidosa](https://www.jamendo.com/track/2128984/flor-ruidosa) | 02:46 | Pendiente de confirmar |
+| [Desberdinek Arteko Antolaketa II - BI (Clean Mix)](https://www.jamendo.com/track/2128857/desberdinek-arteko-antolaketa-ii-bi-clean-mix) | 01:11 | Instrumental |
+| [Basati baten jaiotza](https://www.jamendo.com/track/2127768/basati-baten-jaiotza) | 02:54 | Pendiente de confirmar |
+| [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos) | 02:58 | Obra con letra de Teresa Ramos; grabación por confirmar |
+| [Desberdinek Arteko Antolaketa II](https://www.jamendo.com/track/2061815/desberdinek-arteko-antolaketa-ii) | 01:11 | Instrumental |
+| [Código deontológico (Del poemario de Isabel Hualde)](https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde) | 02:34 | Recitado (etiqueta spokenword) |
+| [Inventario (A Nati Goñi Idoate) 2023](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023) | 02:57 | Obra con letra de Socorro Latasa; grabación por confirmar |
+| [Habia hutsena hirian](https://www.jamendo.com/track/2018701/habia-hutsena-hirian) | 02:20 | Pendiente de confirmar |
+| [El Pozo (Iosu Moracho Cortés)](https://www.jamendo.com/track/2004387/el-pozo-iosu-moracho-cortes) | 03:31 | Obra con letra de Iosu Moracho; grabación por confirmar |
+| [Urederra](https://www.jamendo.com/track/1952592/urederra) | 02:06 | Instrumental |
+| [Ching Shih](https://www.jamendo.com/track/1911343/ching-shih) | 03:44 | Instrumental |
+| [Giotto](https://www.jamendo.com/track/1890774/giotto) | 02:00 | Instrumental |
+| [ZityZen](https://www.jamendo.com/track/1767659/zityzen) | 02:20 | Instrumental |
+| [Zerhotz](https://www.jamendo.com/track/1763477/zerhotz) | 03:43 | Instrumental |
+| [Nubes - Live @ Corte Inglés](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) | 04:15 | Pendiente de confirmar |
+| [Desberdinek Arteko Antolaketa](https://www.jamendo.com/track/1708558/desberdinek-arteko-antolaketa) | 08:58 | Instrumental |
+| [Antigravitatearen Erreinua](https://www.jamendo.com/track/1708553/antigravitatearen-erreinua) | 05:28 | Instrumental |
+| [Autoportrait Anonyme](https://www.jamendo.com/track/1633314/autoportrait-anonyme) | 03:16 | Instrumental |
+| [Meditestrange](https://www.jamendo.com/track/1626996/meditestrange) | 01:34 | Instrumental |
+| [Isabel Hualde. Reconstrucciones. Campo de refugiados](https://www.jamendo.com/track/1437733/isabel-hualde-reconstrucciones-campo-de-refugiados) | 01:01 | Recitado (etiqueta spokenword) |
+| [Isabel Hualde. Reconstrucciones. Caparazones](https://www.jamendo.com/track/1437734/isabel-hualde-reconstrucciones-caparazones) | 01:05 | Recitado (etiqueta spokenword) |
+| [Mismo](https://www.jamendo.com/track/1378824/mismo) | 02:39 | Pendiente de confirmar |
 
 ## Pistas útiles para el cancionero
 
