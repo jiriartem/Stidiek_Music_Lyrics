@@ -39,3 +39,7 @@ Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha 
 - «Vivir en mí» y «Vivir en ti» son variantes similares que cambian de persona. Conserva cada letra cuando se localice; el documento llamado «Vivir en ti 2006.DOC» contiene «Vivir en mí».
 - Conserva las versiones antiguas de las cuatro canciones del cancionero D.I.C.E. ya publicadas, dentro de las mismas fichas.
 - Cuando exista un archivo original autorizado de la canción, consérvalo en `originales/` y enlázalo con `download` desde su ficha. Evita publicar repertorios colectivos completos con material ajeno.
+- «Hombre gris» es de Stidiek. «Mio Jesuaitor» y «Amor de vaca (Rogelia)» son obras a medias de Aitor Sánchez / José Luis Iriarte (grupo Aijó). En estas colaboraciones, Aitor figura primero.
+- «Summer wind» y «Pecados que trae el verano» comparten ficha. La letra inglesa es de Luisfe Pérez.
+- «Hitz batzuk»: letra y música de Aitor Sánchez / José Luis Iriarte, con colaboración de Raúl Muñoz.
+- Los PowerPoint históricos empleaban bloques superpuestos para los acordes. Coteja su posición con una vista estática si es recuperable y conserva el original. Si solo se puede extraer el contenido, indica que la alineación queda pendiente.

@@ -170,3 +170,7 @@ El archivo local `RUPERTC.PPT` confirma títulos de repertorio: «El simulador d
 - «Hitz batzuk» tiene letra de Aitor Sánchez y José Luis Iriarte. La música corresponde a ambos, con Raúl Muñoz como colaborador.
 - `IRELAND.PPT` contiene «Ireland’s songs» y el fragmento «To send a tear». La autoría de la letra queda pendiente de confirmar, posiblemente Raúl Muñoz.
 - Los PowerPoint antiguos usan bloques superpuestos para colocar acordes sobre el texto. Para las próximas fichas se conservará una versión limpia y otra monoespaciada, y se consultará el original visual cuando la posición sea relevante.
+
+### Segunda tanda de originales PPT
+
+Publicadas seis fichas nuevas: Hombre gris, Marioneta, Lemonade, Hitz batzuk, Mio Jesuaitor y Amor de vaca (Rogelia). Incorporada la versión inglesa Summer wind, con letra de Luisfe Pérez, a Pecados que trae el verano. Aitor Sánchez / José Luis Iriarte comparten autoría de las dos obras de Aijó. Hitz batzuk conserva la colaboración de Raúl Muñoz. Ireland’s songs continúa pendiente de autoría y delimitación del texto.
