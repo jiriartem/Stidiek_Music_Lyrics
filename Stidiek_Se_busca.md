@@ -20,7 +20,7 @@
 | 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
 | 14 | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel) | — | — | Publicada con indicaciones musicales y DOC original. |
 | 15 | Picking Rain | — | — | Conservar la grafía del dictado hasta cotejarla. |
-| 16 | Rutina de un imposible | — | — | Hay un [poema en castellano y euskera](https://docs.google.com/document/d/1PQsh6b1bRuzzFG4PteSiP7uv105UVzPO/edit). Comprobar si coincide con la versión cantada. |
+| 16 | Rutina de un imposible | — | — | Hay un [poema en castellano y euskera](https://docs.google.com/document/d/1PQsh6b1bRuzzFG4PteSiP7uv105UVzPO/edit) cuyo primer verso coincide con la pista nº 53. Comprobar si coincide con la versión cantada. |
 | 17 | Faith | — | — | Título provisional. Se oyó justo antes de «Amigos atrás». |
 | 18 | [Filópata](https://jiriartem.github.io/Stidiek_Music_Lyrics/#filopata) | — | — | Publicada castellano con acordes por secciones y PPT original. Falta posible versión inglesa. |
 | 19 | Reflejos | — | — | En la quinta tanda se repite «Reflejos». Puede que ya haya copia. Conservar «Más reflejos» como pista anterior. |
@@ -57,7 +57,7 @@
 | 50 | Warning #1 | — | — | Título provisional. Confirmar la grafía, los asteriscos y si son varias obras. Ver el dictado literal debajo. |
 | 51 | Decisión | — | — | Buscar la letra. |
 | 52 | [Distancias vacías](https://jiriartem.github.io/Stidiek_Music_Lyrics/#esfeo-letra-es) | Stidiek | — | Publicada en castellano junto a «Each Song For Each One». |
-| 53 | Sin título identificado · «¿Vives dentro de mis venas?» | — | — | Primer verso. Impresa en la misma hoja que «Las dos voces de mis dos botas» (nº 43). |
+| 53 | Sin título identificado · «¿Vives dentro de mis venas?» | — | — | El primer verso coincide con el [documento bilingüe de Rutina de un imposible](https://docs.google.com/document/d/1PQsh6b1bRuzzFG4PteSiP7uv105UVzPO/edit), entrada nº 16. Cotejar con el papel y confirmar la relación. |
 | 54 | [Nota para su pistola / Bizarre Note to Her Gun](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nota-para-su-pistola) | Stidiek | — | Publicada la versión castellana con pasajes en inglés; pendiente la versión inglesa completa. |
 | 55 | Rexur | — | — | Palabra inventada. Grafía confirmada por el autor, R E X U R. |
 | 56 | Simulador de sueños | — | — | El ejemplar incluye acordes. Conservar su posición y preparar letra sola y letra con acordes. |
@@ -135,7 +135,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 50 | ☐ | ☐ | ☐ | Warning · Confirmar título y signos. |
 | 51 | ☐ | ☐ | ☐ | Decisión |
 | 52 | [PDF](https://drive.google.com/file/d/1QV2L-IHmhhdHcG_im4wUOokVta4bQmvX/view) | — | — | Publicada en la ficha de «Each Song For Each One». |
-| 53 | ☐ | ☐ | Localizada | Misma hoja que la nº 43. Buscar por «vives dentro de mis venas». |
+| 53 | ☐ | ☐ | Localizada | Misma hoja que la nº 43. El primer verso coincide con el documento bilingüe de «Rutina de un imposible» (nº 16). Cotejar con el papel. |
 | 54 | ☐ | ☐ | ☐ | [Nota para su pistola / Bizarre Note to Her Gun](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nota-para-su-pistola). Publicada la versión castellana con pasajes en inglés; pendiente la versión inglesa completa. |
 | 55 | ☐ | ☐ | ☐ | Rexur |
 | 56 | ☐ | ☐ | ☐ | Copia con acordes localizada por el autor. |
