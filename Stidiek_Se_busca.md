@@ -183,10 +183,15 @@ Revisada la carpeta local `Music/recuperar docs` mediante coincidencias de texto
 
 Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotografía. Primera tanda: Fragile, Crisis y Canción para los malditos. Se han buscado títulos, variantes y adjuntos en Drive y correo. En el caso de Los malditos, un correo antiguo confirma que se propuso adaptar parte de la canción para el corto, y otros conservan una revisión de 2006. No se ha localizado la letra.
 
-## Letras y textos pendientes identificados en Last.fm
+## Seguimiento de letras y textos identificados en Last.fm
 
-- [Escribes en el aire tu voz](https://jiriartem.github.io/Stidiek_Music_Lyrics/#escribes-en-el-aire-tu-voz).
+- [Escribes en el aire tu voz](https://jiriartem.github.io/Stidiek_Music_Lyrics/#escribes-en-el-aire-tu-voz). Publicada la versión poema «Respirando», confirmada por Stidiek. Cotejar con la letra cantada.
 - [Habia hutsena hirian / La selva esmeralda se ha vuelto gris](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2018701), variantes de título confirmadas. Publicadas las versiones en euskera y castellano del documento «Habi hutsena hirian - Ciudad verde esmeralda».
 - [No quiero](https://jiriartem.github.io/Stidiek_Music_Lyrics/#no-quiero), letra de Nerea Aguado. El autor confirma que corresponde al archivo de indicaciones musicales [«Quiero»](https://drive.google.com/file/d/1Jli2FQJMIH6fDB08zx53-R3CTiR8zZR8/view). Falta localizar la letra.
 - [Princesa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#princesa-recitada), spoken word de Luisfe Pérez.
 - [Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender), véase nº 48.
+
+## Hallazgos en Dropbox
+
+- «Un planeta menos»: publicado el texto de la recopilación «La letra pequeña», que distingue un poema inicial y una sección de canción. Cotejar con la grabación.
+- «Escribes en el aire tu voz»: publicada la versión poema «Respirando», relación confirmada por Stidiek. Cotejar con la grabación.
