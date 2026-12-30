@@ -35,7 +35,7 @@
 | 28 | [Estos tres años](https://jiriartem.github.io/Stidiek_Music_Lyrics/#estos-tres-anos) | — | — | Publicada la letra localizada en X.HTM bajo el título Tres años. Título definitivo confirmado. |
 | 29 | It's One | — | — | Mal anotado. Según el dictado ya hay copia. Identificar dónde está o con qué título figura. No aparece con este nombre en la web. |
 | 30 | [Mi herida con forma de sonrisa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#mi-herida-con-forma-de-sonrisa) | — | — | Publicada la letra y su DOC original. Transcripción del documento original STIDI.DOC. Se conservan las palabras y la puntuación del texto recuperado. |
-| 31 | Canción para los malditos | — | — | Podría figurar con otro título. Conservar «para los malditos» como pista. El listado local «acercandome al Limbo.txt» confirma el título y menciona una versión de 2005. El autor aclara que el título hace referencia al cortometraje Los Malditos con Aitor Unzu, aunque la canción no se incluyó. En correo existe una revisión de 2006 denominada «Los malditos NAS 2006.mp3»; verificar si corresponde a la canción antes de unificar títulos. |
+| 31 | Canción para los malditos | — | — | Podría figurar con otro título. Conservar «para los malditos» como pista. El listado local «acercandome al Limbo.txt» confirma el título y menciona una versión de 2005. El autor aclara que el título hace referencia al cortometraje Los Malditos con Aitor Unzu, aunque la canción no se incluyó. En correo existe una revisión de 2006 denominada «Los malditos NAS 2006.mp3»; Stidiek identifica probablemente «Los malditos 2006» de Last.fm como la instrumental Sadness locked in a song, de la misma época. La letra de Canción para los malditos sigue pendiente. |
 | 32 | [Él](https://jiriartem.github.io/Stidiek_Music_Lyrics/#el) | Alberto Sánchez | Stidiek | Publicada la letra de Alberto Sánchez, música de Stidiek, acordes y créditos de interpretación. |
 | 33 | [Me quedé dormido mientras pensaba](https://jiriartem.github.io/Stidiek_Music_Lyrics/#me-quede-dormido) | — | — | Publicada la letra y su DOC original. |
 | 34 | Dressed in chains | — | — | Ya hay copia según el dictado. Posible coincidencia fonética con [Dressed in Chains](https://jiriartem.github.io/Stidiek_Music_Lyrics/#dressed-in-chains). Mantener separada hasta confirmación. |
@@ -52,7 +52,7 @@
 | 45 | Leaving | — | — | Hay una versión en castellano con letra totalmente distinta. Localizar y conservar ambos textos por separado. |
 | 46 | Crisis | — | — | Localizar la letra. Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. Se solicitará foto de la letra impresa. |
 | 47 | Nómada | — | — | Buscar también sin tilde. |
-| 48 | What We Must Overcome | — | — | Localizar la letra. |
+| 48 | [What We Must Overcome / Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender) | — | — | Last.fm identifica What We Must Overcome como versión temprana de Trascender. Stidiek confirma Trascender como canción con voz. Localizar y cotejar ambas letras. |
 | 49 | [Following You, Comet / Ideas desde las estrellas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#comet) | Stidiek | — | Publicada en inglés y castellano. Probable coincidencia con «Following your comet» del dictado. |
 | 50 | Warning #1 | — | — | Título provisional. Confirmar la grafía, los asteriscos y si son varias obras. Ver el dictado literal debajo. |
 | 51 | Decisión | — | — | Buscar la letra. |
@@ -182,3 +182,11 @@ Revisada la carpeta local `Music/recuperar docs` mediante coincidencias de texto
 ## Pendientes de escanear
 
 Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotografía. Primera tanda: Fragile, Crisis y Canción para los malditos. Se han buscado títulos, variantes y adjuntos en Drive y correo. En el caso de Los malditos, un correo antiguo confirma que se propuso adaptar parte de la canción para el corto, y otros conservan una revisión de 2006. No se ha localizado la letra.
+
+## Letras y textos pendientes identificados en Last.fm
+
+- [Escribes en el aire tu voz](https://jiriartem.github.io/Stidiek_Music_Lyrics/#escribes-en-el-aire-tu-voz).
+- [Habia hutsena hirian / La selva esmeralda se ha vuelto gris](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2018701), variantes de título confirmadas.
+- [No quiero](https://jiriartem.github.io/Stidiek_Music_Lyrics/#no-quiero), letra de Nerea Aguado.
+- [Princesa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#princesa-recitada), spoken word de Luisfe Pérez.
+- [Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender), véase nº 48.

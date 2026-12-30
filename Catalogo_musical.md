@@ -4,7 +4,7 @@
 
 - [Jamendo · Álbumes](https://www.jamendo.com/artist/2222/stidiek/albums) — fuente principal, indicada por Stidiek.
 - [Jamendo · Singles](https://www.jamendo.com/artist/2222/stidiek/singles) — fuente principal.
-- [Last.fm · Temas de todos los tiempos](https://www.last.fm/es/music/Stidiek/+tracks?date_preset=ALL) — fuente complementaria para títulos antiguos y variantes. La vista consultada tiene 50 temas por página y muestra enlaces hasta la página 7.
+- [Last.fm · Temas de todos los tiempos](https://www.last.fm/es/music/Stidiek/+tracks?date_preset=ALL) — fuente complementaria para títulos antiguos y variantes. Se recorrieron las siete páginas completas: 306 registros (50 por página en las seis primeras y 6 en la última), incluidos duplicados, errores de codificación, versiones y maquetas.
 
 ## Estado del inventario
 
@@ -206,3 +206,20 @@ El archivo también contiene grabaciones de otros artistas y trabajos de grabaci
 
 - Last.fm presenta [What we must overcome (Trascender early version)](https://www.last.fm/es/music/Stidiek/_/What+we+must+overcome+(Trascender+early+version)), que refuerza la pista de relación con Trascender; queda pendiente confirmar la letra.
 - Jamendo conserva [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos), [Código deontológico](https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde) e [Inventario](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023).
+
+## Cotejo de Last.fm
+
+Identificaciones confirmadas por Stidiek:
+
+| Título de Last.fm | Identificación |
+| --- | --- |
+| Escribes en el aire tu voz | Canción con voz; letra pendiente. |
+| Las selva esmeralda se ha vuelto gris | «La selva esmeralda se ha vuelto gris», corresponde a Habia hutsena hirian (también Habi hutsena hirian). |
+| No Quiero | Canción con voz; letra de Nerea Aguado. |
+| Princesa | Spoken word; texto de Luisfe Pérez. Existe versión instrumental en Feelms. |
+| Trascender | Canción con voz; «What we must overcome» figura como versión temprana en Last.fm. Pendiente cotejar las letras. |
+| Los malditos 2006 | Probablemente Sadness locked in a song, instrumental de la época de Canción para los malditos. |
+
+El tema principal de Los Malditos era un réquiem instrumental, utilizado también en un tráiler del primer cortometraje de Alejandra Viejo López de Roda. Esa colaboración dio origen a ESA. Pendiente confirmar el título exacto del réquiem.
+
+Otros títulos de la primera tanda pendientes de clasificación: 15-12-2001, Ángeles aleatorios, Azken Hitzak, Mis sentidos, tuyos, Nos acompañará siempre, Palabras en el parque de las palabras y Shame.
