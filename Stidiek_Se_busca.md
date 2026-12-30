@@ -34,7 +34,7 @@
 | 27 | [La última carta](https://jiriartem.github.io/Stidiek_Music_Lyrics/#ultima-carta) | Stidiek | — | Publicada con créditos de interpretación. |
 | 28 | [Estos tres años](https://jiriartem.github.io/Stidiek_Music_Lyrics/#estos-tres-anos) | — | — | Publicada la letra localizada en X.HTM bajo el título Tres años. Título definitivo confirmado. |
 | 29 | It's One | — | — | Mal anotado. Según el dictado ya hay copia. Identificar dónde está o con qué título figura. No aparece con este nombre en la web. |
-| 30 | Mi herida con forma de sonrisa | — | — | Buscar también por «conforma de sonrisa», tal como se transcribió. Letra localizada en `Music/recuperar docs/STIDI.DOC`, con encabezado exacto «Mi herida con forma de sonrisa». |
+| 30 | [Mi herida con forma de sonrisa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#mi-herida-con-forma-de-sonrisa) | — | — | Publicada la letra y su DOC original. Transcripción del documento original STIDI.DOC. Se conservan las palabras y la puntuación del texto recuperado. |
 | 31 | Canción para los malditos | — | — | Podría figurar con otro título. Conservar «para los malditos» como pista. El listado local «acercandome al Limbo.txt» confirma el título y menciona una versión de 2005. |
 | 32 | [Él](https://jiriartem.github.io/Stidiek_Music_Lyrics/#el) | Alberto Sánchez | Stidiek | Publicada la letra de Alberto Sánchez, música de Stidiek, acordes y créditos de interpretación. |
 | 33 | [Me quedé dormido mientras pensaba](https://jiriartem.github.io/Stidiek_Music_Lyrics/#me-quede-dormido) | — | — | Publicada la letra y su DOC original. |
@@ -47,7 +47,7 @@
 | 40 | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter) | — | — | Publicadas ambas letras, tablaturas y acordes. |
 | 41 | Silently | — | — | Pendiente de localizar. Se desconoce si hubo versión en castellano. |
 | 42 | Las horas y yo | — | — | Localizar la letra. Mantener separada de «Horas muertas» (nº 11). |
-| 43 | Las dos voces de mis dos botas | — | — | Título de la hoja impresa. También identificada como «Otras voces». Comparte hoja con la nº 53. En «Botas / Voces» ambas palabras aparecen entrelazadas. Transcripción exacta del dictado: `B V O O T C A E S`. Alternando las letras se leen BOTAS y VOCES, con la S final compartida. Texto localizado en `Music/recuperar docs/BVOTCAES.DOC`, con encabezado entrelazado `b V o O t C a E s S`. Revisar la composición original y el título definitivo. |
+| 43 | [Las dos voces de mis dos botas / Botas y Voces](https://jiriartem.github.io/Stidiek_Music_Lyrics/#botas-voces) | — | — | Publicada la letra y su DOC original. El encabezado original entrelaza las letras con la grafía «b V o O t C a E s S». También identificada como «Otras voces» en el listado de búsqueda. |
 | 44 | Nora joan dira | — | — | Grafía provisional en euskera. El dictado transcribió «Nora John dirá». Comparte música con «Horas muertas». Letra propia en euskera y contenido diferente. Ficha independiente. El listado «acercandome al Limbo.txt» confirma la grafía. Hay MP3 local con voz e instrumental; pendiente la letra. |
 | 45 | Leaving | — | — | Hay una versión en castellano con letra totalmente distinta. Localizar y conservar ambos textos por separado. |
 | 46 | Crisis | — | — | Localizar la letra. Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. |
@@ -112,7 +112,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 27 | [PDF](https://drive.google.com/file/d/1TKYFWa2XOl55xRzFpqSw6pRTdRxK2CFe/view) | — | — | Publicada. |
 | 28 | ☐ | ☐ | ☐ | [Estos tres años](https://jiriartem.github.io/Stidiek_Music_Lyrics/#estos-tres-anos). Publicada la letra localizada en X.HTM bajo el título Tres años. Título definitivo confirmado. |
 | 29 | ☐ | ☐ | ☐ | Copia disponible según el autor. Ubicación por confirmar. |
-| 30 | ☐ | ☐ | ☐ | Confirmar grafía. Letra localizada en `Music/recuperar docs/STIDI.DOC`, con encabezado exacto «Mi herida con forma de sonrisa». |
+| 30 | ☐ | ☐ | ☐ | Publicada la letra y su DOC original. Transcripción del documento original STIDI.DOC. Se conservan las palabras y la puntuación del texto recuperado. |
 | 31 | ☐ | ☐ | ☐ | PC: `Stidiek - Canción para los malditos.mp3` y varias mezclas WAV. Falta letra. El listado local «acercandome al Limbo.txt» confirma el título y menciona una versión de 2005. |
 | 32 | Posible copia | ☐ | ☐ | [Él](https://jiriartem.github.io/Stidiek_Music_Lyrics/#el). Publicada la letra de Alberto Sánchez, música de Stidiek, acordes y créditos de interpretación. |
 | 33 | Localizada | ☐ | ☐ | [Me quedé dormido mientras pensaba](https://jiriartem.github.io/Stidiek_Music_Lyrics/#me-quede-dormido). Publicada la letra y su DOC original. |
@@ -125,7 +125,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 40 | ☐ | ☐ | ☐ | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter). Publicadas ambas letras, tablaturas y acordes. |
 | 41 | ☐ | ☐ | ☐ | Confirmar idiomas. |
 | 42 | ☐ | ☐ | ☐ |  |
-| 43 | ☐ | ☐ | Localizada | PC: `BVOTCAES.DOC` contiene versos sobre botas/voces y encabezado entrelazado. La nº 53 sigue por localizar. Texto localizado en `Music/recuperar docs/BVOTCAES.DOC`, con encabezado entrelazado `b V o O t C a E s S`. Revisar la composición original y el título definitivo. |
+| 43 | ☐ | ☐ | Localizada | Publicada la letra y su DOC original. El encabezado original entrelaza las letras con la grafía «b V o O t C a E s S». También identificada como «Otras voces» en el listado de búsqueda. |
 | 44 | ☐ | ☐ | ☐ | PC: MP3 «Nora joan dira» y versión instrumental; grafía confirmada por archivos. Comparte música con «Horas muertas», con letra y contenido propios. El listado «acercandome al Limbo.txt» confirma la grafía. Hay MP3 local con voz e instrumental; pendiente la letra. |
 | 45 | ☐ | ☐ | ☐ | Inglés ☐ · Castellano ☐ · Letras distintas. |
 | 46 | ☐ | ☐ | ☐ | Crisis Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. |
