@@ -195,3 +195,5 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf�
 
 - «Un planeta menos»: publicado el texto de la recopilación «La letra pequeña», que distingue un poema inicial y una sección de canción. Cotejar con la grabación.
 - «Escribes en el aire tu voz»: publicada la versión poema «Respirando», relación confirmada por Stidiek. Cotejar con la grabación.
+
+- Publicadas «Doble vida» y «Pequeña llama» a partir de los documentos de 2006 localizados en Dropbox.
