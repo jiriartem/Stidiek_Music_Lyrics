@@ -197,3 +197,9 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf�
 - «Escribes en el aire tu voz»: publicada la versión poema «Respirando», relación confirmada por Stidiek. Cotejar con la grabación.
 
 - Publicadas «Doble vida» y «Pequeña llama» a partir de los documentos de 2006 localizados en Dropbox.
+
+## Nuevas incorporaciones de La letra pequeña
+
+- Publicados «Manifiesto de ombligos unidos» en sus dos formas y «Nos acompañará siempre».
+- Publicadas «Flor ruidosa» (documento «Las flores estrepitosas», relación confirmada) y «El bar», junto al poema «Nos vemos».
+- Añadidas las variantes de «Montañas de cristal», «Trascender» y «Ciudad - esmeralda - gris» como textos de la recopilación.
