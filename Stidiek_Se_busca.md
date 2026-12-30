@@ -49,7 +49,7 @@
 | 42 | Las horas y yo | — | — | Localizar la letra. Mantener separada de «Horas muertas» (nº 11). |
 | 43 | [Las dos voces de mis dos botas / Botas y Voces](https://jiriartem.github.io/Stidiek_Music_Lyrics/#botas-voces) | — | — | Publicada la letra y su DOC original. El encabezado original entrelaza las letras con la grafía «b V o O t C a E s S». También identificada como «Otras voces» en el listado de búsqueda. |
 | 44 | Nora joan dira | — | — | Grafía provisional en euskera. El dictado transcribió «Nora John dirá». Comparte música con «Horas muertas». Letra propia en euskera y contenido diferente. Ficha independiente. El listado «acercandome al Limbo.txt» confirma la grafía. Hay MP3 local con voz e instrumental; pendiente la letra. |
-| 45 | Leaving | — | — | Hay una versión en castellano con letra totalmente distinta. Localizar y conservar ambos textos por separado. |
+| 45 | [Leaving / Movimiento lunar](https://jiriartem.github.io/Stidiek_Music_Lyrics/#leaving) | — | — | El autor confirma «Movimiento lunar» como versión castellana paralela, con letra diferente. Publicada con acordes, pendientes de cotejo visual. Falta la letra inglesa. |
 | 46 | Crisis | — | — | Localizar la letra. Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. Se solicitará foto de la letra impresa. |
 | 47 | Nómada | — | — | Buscar también sin tilde. |
 | 48 | [What We Must Overcome / Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender) | — | — | Last.fm identifica What We Must Overcome como versión temprana de Trascender. Publicada la letra castellana de Trascender. Falta localizar y cotejar la inglesa. |
@@ -127,7 +127,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 42 | ☐ | ☐ | ☐ |  |
 | 43 | ☐ | ☐ | Localizada | Publicada la letra y su DOC original. El encabezado original entrelaza las letras con la grafía «b V o O t C a E s S». También identificada como «Otras voces» en el listado de búsqueda. |
 | 44 | ☐ | ☐ | ☐ | PC: MP3 «Nora joan dira» y versión instrumental; grafía confirmada por archivos. Comparte música con «Horas muertas», con letra y contenido propios. El listado «acercandome al Limbo.txt» confirma la grafía. Hay MP3 local con voz e instrumental; pendiente la letra. |
-| 45 | ☐ | ☐ | ☐ | Inglés ☐ · Castellano ☐ · Letras distintas. |
+| 45 | Movimiento lunar localizado | ☐ | ☐ | Castellano publicado con acordes, pendientes de cotejo visual. Inglés pendiente. |
 | 46 | ☐ | ☐ | ☐ | Crisis Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. Se solicitará foto de la letra impresa. |
 | 47 | ☐ | ☐ | ☐ | Nómada / Nomada |
 | 48 | [Trascender.txt](https://drive.google.com/file/d/1bM36DBoh9CGk9n5bwcJgQeSXsl38il4q/view) y [Trascender2.txt](https://drive.google.com/file/d/1P1x2cvSlVchMk1riknoRivpbDG7EKbNf/view) (ambas copias coinciden; letra castellana publicada) | ☐ | ☐ | PC: «What we must overcome» y «Trascender (WWMO)» MP3. Posible pareja de versiones. |
