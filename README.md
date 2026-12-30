@@ -17,3 +17,5 @@ Consulta las [normas completas de edición y búsqueda](AGENTS.md) y la [lista d
 El recuento actualizado de fichas está en la portada del cancionero. Se conserva el cancionero histórico D.I.C.E. (Destrucción interior para la creación exterior) y se incorporan las variantes cotejadas de la carpeta local The little bee eater.
 
 Las fuentes del inventario de grabaciones se documentan en [Catálogo musical](Catalogo_musical.md).
+
+El [inventario de equipo y herramientas](Equipo.md) documenta el instrumental histórico, el software musical localizado en el PC y las familias de presets conservadas en Drive. También está disponible en la [sección de equipo de la web](https://jiriartem.github.io/Stidiek_Music_Lyrics/#equipo).

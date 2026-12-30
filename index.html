@@ -64,6 +64,12 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 .album ol{margin:0;padding:0 22px 14px 40px}
 .album ol li{padding:5px 0}
 .catalog-summary{font-size:.92rem;color:var(--muted);line-height:1.55}
+.equipment-group{margin:12px 0}
+.equipment-list{margin:0;padding:0 18px 14px}
+.equipment-row{display:grid;grid-template-columns:minmax(9rem,1fr) minmax(0,2.4fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.equipment-row dt{font-weight:650;color:var(--text)}
+.equipment-row dd{margin:0;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:540px){.equipment-row{grid-template-columns:1fr;gap:4px}}
 </style>
 </head>
 <body>
@@ -72,7 +78,7 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 <p class="kicker">Archivo musical de Stidiek</p>
 <h1>Music Lyrics</h1>
 <p><span id="total-letras">—</span> fichas con letras de Stidiek en castellano (&gt;+20y), euskera (rara vez se podía) e inglés (-&lt;20y). El archivo incluye también <span id="total-grabaciones">—</span> grabaciones de Jamendo y <span id="total-albumes">—</span> álbumes. Elige un título para consultar la letra, escuchar la grabación o ver su estado.</p><p id="resumen-catalogo" class="catalog-summary"></p>
-<p class="header-links"><a href="#indice">Ir al índice ↓</a><a href="#albumes">Ver álbumes ↓</a></p>
+<p class="header-links"><a href="#indice">Ir al índice ↓</a><a href="#albumes">Ver álbumes ↓</a><a href="#equipo">Equipo y herramientas ↓</a></p>
 </header>
 <nav class="panel" id="indice" aria-label="Índice musical"><h2>Índice alfabético</h2><div class="index-controls"><label>Buscar por título <input type="search" id="buscar-indice" placeholder="Título de la canción"></label><label>Tipo <select id="filtrar-indice"><option value="todas">Todas</option><option value="letra">Letra disponible</option><option value="pendiente">Letra pendiente</option><option value="instrumental">Instrumental</option><option value="recitado">Recitado o spoken word</option><option value="verificar">Por verificar</option></select></label></div><p id="indice-resultado" class="index-result" aria-live="polite"></p><ul class="index"><li data-category="instrumental" data-title="(2)"><a href="#jamendo-2184717">(2)</a><small class="index-status">Instrumental</small></li>
 <li data-category="pendiente" data-title="8 horas"><a href="#jamendo-2232618">8 horas</a><small class="index-status">Letra pendiente</small></li>
@@ -5198,6 +5204,37 @@ EVERYTHING?</pre>
 <div class="versions"><a href="https://www.jamendo.com/track/91825/zig-zag">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
 <article id="jamendo-1767659" class="track"><details><summary><span>ZityZen</span><small>Instrumental</small></summary>
 <div class="versions"><a href="https://www.jamendo.com/track/1767659/zityzen">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 02:20 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+</section>
+<section class="panel" id="equipo" aria-labelledby="equipo-titulo">
+<h2 id="equipo-titulo">Equipo y herramientas del estudio</h2>
+<p class="catalog-description">Inventario en evolución de instrumentos, grabación, síntesis, software y bancos de sonidos. Revisión de diciembre de 2026.</p>
+<article class="equipment-group">
+<details open><summary><span>Instrumentos y equipo físico</span><small>12 referencias en Hispasonic</small></summary>
+<p class="credits">Equipamiento que figura en el <a href="https://www.hispasonic.com/usuarios/stidiek_hs/equipo">perfil público de Stidiek en Hispasonic</a>. Su vigencia y las fechas de uso están pendientes de actualizar.</p>
+<dl class="equipment-list"><div class="equipment-row"><dt>Interfaz de audio</dt><dd>Line 6 Toneport UX2</dd></div>
+<div class="equipment-row"><dt>Controladores MIDI</dt><dd>M-Audio Keystation Pro 88; Native Instruments Komplete Kontrol A49</dd></div>
+<div class="equipment-row"><dt>Teclados y sintetizadores</dt><dd>Casio CT-S1; Casio CTK-671; Casio VL-Tone VL-1</dd></div>
+<div class="equipment-row"><dt>Guitarras</dt><dd>Heart Art Pretty (eléctrica); MEMPHIS (electroacústica fina)</dd></div>
+<div class="equipment-row"><dt>Amplificación</dt><dd>ENGL Screamer 50 E-330</dd></div>
+<div class="equipment-row"><dt>Efectos de guitarra</dt><dd>Line 6 Floor Pod Plus; Zoom G3; Zoom MS-70CDR</dd></div></dl></details></article>
+<article class="equipment-group">
+<details open><summary><span>Software musical</span><small>PC de referencia</small></summary>
+<p class="credits">Accesos del escritorio y carpetas musicales con destino localizado, además de Spitfire Audio en el inventario de aplicaciones. La disponibilidad de cada biblioteca y su uso en grabaciones concretas se revisan por sesión.</p>
+<dl class="equipment-list"><div class="equipment-row"><dt>Grabación, edición y partituras</dt><dd>Cubase LE AI Elements 13; Cakewalk by BandLab; Audacity; WavePad Sound Editor; MuseScore Studio 4; Overture SE 3.5; iZotope Audiolens.</dd></div>
+<div class="equipment-row"><dt>Síntesis y control MIDI</dt><dd>Arturia Analog Lab V; Native Instruments Absynth 5, FM8, Pro-53, Massive, Reaktor 6, Komplete Kontrol, Maschine 2; Surge XT; IK Multimedia Syntronik 2; Controller Editor; Enigma.</dd></div>
+<div class="equipment-row"><dt>Muestreo y orquestación</dt><dd>Kontakt 7 y 8; SampleTank 4; Garritan Personal Orchestra y Personal Orchestra Studio; HALion Sonic; Samplelord; Plogue sforzando x64; Extreme Sample Converter 3.</dd></div>
+<div class="equipment-row"><dt>Bajo y batería</dt><dd>IK Multimedia MODO BASS 2 y MODO DRUM; Steinberg Groove Agent SE 5.</dd></div>
+<div class="equipment-row"><dt>Guitarra y modelado</dt><dd>POD Farm 2; AmpliTube 5; Guitar Rig 7; TONEX; ToneLib-Zoom; GT-10 Librarian; GT-10FxFloorBoard; Variax Workbench; You Rock Guitar App; Zoom Effect Manager 2; ZOOM Guitar Lab.</dd></div>
+<div class="equipment-row"><dt>Gestión de instrumentos y bibliotecas</dt><dd>Arturia Software Center; Native Access; IK Product Manager; Steinberg Activation Manager, Download Assistant y Library Manager; eLicenser Control Center; Heavyocity Portal; Line 6 Central, Monkey y Updater; Spitfire Audio.</dd></div></dl></details></article>
+<article class="equipment-group">
+<details><summary><span>Presets y configuraciones conservadas</span><small>Archivo de Drive</small></summary>
+<p class="credits">Carpetas encontradas en Google Drive, con bancos de fábrica, configuraciones y posibles presets de usuario. Se conserva aquí la referencia general de los recursos.</p>
+<dl class="equipment-list"><div class="equipment-row"><dt>Cubase y Cakewalk</dt><dd>Cubase LE AI Elements contiene User Presets (Pattern Arp) y MIDI Remote. Se localizaron además carpetas de Cakewalk by BandLab, presets de efectos, cadenas FX, ecualización y VST3.</dd></div>
+<div class="equipment-row"><dt>Native Instruments</dt><dd>Carpetas de Absynth 5 (Libraries, Controller Pages, Sounds), FM8, Reaktor 6 (Blocks, Ensembles, Library), Kontakt 7 y 8 y User Content (Raum). Kontakt 8 conserva carpetas de efectos, cadenas de efectos, filtros, moduladores y scripts.</dd></div>
+<div class="equipment-row"><dt>Guitarra y efectos</dt><dd>POD Farm 2 contiene bancos User, Guitar, Vocal, Bass, Songs, POD Farm 1+MIDI y POD Farm Free. Presets_Mar24_2025 incluye bancos Clean, Crunch, Heavy Guitar, Vocals, Bass, Gold Bundle y Xtra Tones. Hay carpetas de AmpliTube 5, Guitar Rig, ToneLib-TubeWarmthEx y TONEX (Backup, FactoryPresets, TONEX Pedal, ToneNET y Modeler).</dd></div>
+<div class="equipment-row"><dt>Muestreo y síntesis</dt><dd>SampleTank 4 contiene Sets, Multis, Effects Presets, Patterns, Arpeggios, Phraser, Strummer y Modulations. También se localizaron carpetas de Syntronik 2 y Arturia.</dd></div></dl>
+<p class="credits">Queda pendiente cotejar los presets personalizados, las copias repetidas y su relación con proyectos musicales concretos.</p></details></article>
+<p class="back"><a href="#indice">Volver al índice ↑</a><a href="https://github.com/jiriartem/Stidiek_Music_Lyrics/blob/main/Equipo.md">Inventario y fuentes</a></p>
 </section>
 <section class="panel">
 <h2>Poesía y textos</h2>

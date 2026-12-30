@@ -16,6 +16,8 @@ En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son ins
 
 El archivo también contiene grabaciones de otros artistas y trabajos de grabación, edición y otras colaboraciones de Stidiek. Esta faceta está documentada de forma parcial. Registrar la autoría de cada obra y, cuando se conozca, la participación técnica concreta de Stidiek. En InVerso Troupe, «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
 
+El contexto instrumental y técnico se reúne en [Equipo y herramientas del estudio](Equipo.md).
+
 ## Álbumes de Jamendo
 
 ### 8 Horas (2025)
