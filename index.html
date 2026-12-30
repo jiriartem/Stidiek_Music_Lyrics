@@ -50,6 +50,19 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 .note{color:#ffd99f}
 .back{display:flex;gap:8px;flex-wrap:wrap}
 @media(max-width:540px){summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px}summary small{grid-column:1;margin:0}summary::after{grid-column:2;grid-row:1/3}pre{padding:14px}.jump,.versions{padding-left:14px}}
+
+.header-links{display:flex;flex-wrap:wrap;gap:12px}
+.index-controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.index-controls label{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:.92rem;flex:1;min-width:190px}
+.index-controls input,.index-controls select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#141a26;color:var(--text);font:inherit}
+.index-controls input:focus-visible,.index-controls select:focus-visible{outline:2px solid #ffc857;outline-offset:2px}
+.index-result,.catalog-description{color:var(--muted)}
+.index-status{display:block;color:var(--muted);font-size:.78rem;line-height:1.35;padding-bottom:5px}
+.index li{padding:.35rem 0}
+.index li[hidden]{display:none}
+.album{margin:12px 0;scroll-margin-top:1rem}
+.album ol{margin:0;padding:0 22px 14px 40px}
+.album ol li{padding:5px 0}
 </style>
 </head>
 <body>
@@ -57,54 +70,184 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 <header>
 <p class="kicker">Archivo musical de Stidiek</p>
 <h1>Music Lyrics</h1>
-<p>42 canciones de Stidiek en castellano (>+20y), euskera (rara vez se podía) e inglés (-<20y). Elige un título para leer la letra o descargarla. Las versiones con acordes conservan la alineación al desplazarte en horizontal.</p>
-<p><a href="#indice">Ir al índice de canciones ↓</a></p>
+<p>42 fichas con letras de Stidiek en castellano (&gt;+20y), euskera (rara vez se podía) e inglés (-&lt;20y). El archivo incluye también 113 grabaciones de Jamendo y sus álbumes. Elige un título para consultar la letra, escuchar la grabación o ver su estado.</p>
+<p class="header-links"><a href="#indice">Ir al índice ↓</a><a href="#albumes">Ver álbumes ↓</a></p>
 </header>
-<nav class="panel" id="indice" aria-label="Índice de letras">
-<h2>Índice</h2>
-<ul class="index"><li><a href="#xmas">After Christmas / Villancico</a></li>
-<li><a href="#amigos-atras">Amigos atrás</a></li>
-<li><a href="#amor-de-vaca">Amor de vaca (Rogelia)</a></li>
-<li><a href="#ayuda-negada">Ayuda negada</a></li>
-<li><a href="#banan-banan">Banan-banan / Una a una / Whatever / Cualquier cosa</a></li>
-<li><a href="#bapatean">Bapatean</a></li>
-<li><a href="#blue-winter">Blue Winter / Triste invierno azul</a></li>
-<li><a href="#contando-hacia-atras">Contando hacia atrás</a></li>
-<li><a href="#dressed-in-chains">Dressed in Chains</a></li>
-<li><a href="#esfeo">Each Song For Each One / Distancias vacías</a></li>
-<li><a href="#el">Él</a></li>
-<li><a href="#el-mismo">El mismo / Berdina</a></li>
-<li><a href="#empatia">Empatía</a></li>
-<li><a href="#en-blanco">En blanco</a></li>
-<li><a href="#esperando-en-el-viento">Esperando en el viento</a></li>
-<li><a href="#estos-tres-anos">Estos tres años</a></li>
-<li><a href="#filopata">Filópata</a></li>
-<li><a href="#comet">Following You, Comet / Ideas desde las estrellas</a></li>
-<li><a href="#hitz-batzuk">Hitz batzuk</a></li>
-<li><a href="#hombre-gris">Hombre gris</a></li>
-<li><a href="#horas-muertas">Horas muertas</a></li>
-<li><a href="#cancion-equivocada">La canción equivocada / Wrong Song</a></li>
-<li><a href="#ultima-carta">La última carta</a></li>
-<li><a href="#botas-voces">Las dos voces de mis dos botas / Botas y Voces</a></li>
-<li><a href="#lemonade">Lemonade</a></li>
-<li><a href="#liquid-girl">Liquid Girl / Chica líquida</a></li>
-<li><a href="#lluvia">Lluvia</a></li>
-<li><a href="#marioneta">Marioneta</a></li>
-<li><a href="#me-quede-dormido">Me quedé dormido mientras pensaba</a></li>
-<li><a href="#mi-herida-con-forma-de-sonrisa">Mi herida con forma de sonrisa</a></li>
-<li><a href="#mio-jesuaitor">Mio Jesuaitor</a></li>
-<li><a href="#montanas-de-cristal">Montañas de cristal</a></li>
-<li><a href="#nacimiento-de-un-villano">Nacimiento de un villano</a></li>
-<li><a href="#advice">No Advice / No quiero consejos</a></li>
-<li><a href="#nota-para-su-pistola">Nota para su pistola / Bizarre Note to Her Gun</a></li>
-<li><a href="#pecados-verano">Pecados que trae el verano / Summer wind</a></li>
-<li><a href="#piel">Piel</a></li>
-<li><a href="#s">S</a></li>
-<li><a href="#tumbleweeds-revisada">Tumbleweeds</a></li>
-<li><a href="#dia-frio">Un día frío</a></li>
-<li><a href="#vivir-en-mi">Vivir en mí</a></li>
-<li><a href="#go-away">Zabaldika's mistake</a></li></ul></nav>
-<section aria-label="Letras de canciones">
+<nav class="panel" id="indice" aria-label="Índice musical"><h2>Índice alfabético</h2><div class="index-controls"><label>Buscar por título <input type="search" id="buscar-indice" placeholder="Título de la canción"></label><label>Tipo <select id="filtrar-indice"><option value="todas">Todas</option><option value="letra">Letra disponible</option><option value="pendiente">Letra pendiente</option><option value="instrumental">Instrumental</option><option value="recitado">Recitado o spoken word</option><option value="verificar">Por verificar</option></select></label></div><p id="indice-resultado" class="index-result" aria-live="polite">155 entradas</p><ul class="index"><li data-category="instrumental" data-title="(2)"><a href="#jamendo-2184717">(2)</a><small class="index-status">Instrumental</small></li>
+<li data-category="pendiente" data-title="8 horas"><a href="#jamendo-2232618">8 horas</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="8 horas - (Cityzen AI-SpliNremix)"><a href="#jamendo-2232617">8 horas - (Cityzen AI-SpliNremix)</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="A través de mi"><a href="#jamendo-2208592">A través de mi</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="After Christmas / Villancico"><a href="#xmas">After Christmas / Villancico</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Agoraphobia"><a href="#jamendo-862356">Agoraphobia</a><small class="index-status">Instrumental</small></li>
+<li data-category="pendiente" data-title="Aire en el sistema solar"><a href="#jamendo-2132311">Aire en el sistema solar</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="letra" data-title="Amigos atrás"><a href="#amigos-atras">Amigos atrás</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Amor de vaca (Rogelia)"><a href="#amor-de-vaca">Amor de vaca (Rogelia)</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Antigravitatearen Erreinua"><a href="#jamendo-1708553">Antigravitatearen Erreinua</a><small class="index-status">Instrumental</small></li>
+<li data-category="recitado" data-title="Árboles"><a href="#jamendo-81079">Árboles</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="instrumental" data-title="Arrotzak · 88 Keys Not To Write Words"><a href="#jamendo-1039738">Arrotzak · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Arrotzak · Arrotzak"><a href="#jamendo-242950">Arrotzak · Arrotzak</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Autoportrait Anonyme"><a href="#jamendo-1633314">Autoportrait Anonyme</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Ayuda negada"><a href="#ayuda-negada">Ayuda negada</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Bad City"><a href="#jamendo-81707">Bad City</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Banan-banan / Una a una / Whatever / Cualquier cosa"><a href="#banan-banan">Banan-banan / Una a una / Whatever / Cualquier cosa</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Bapatean"><a href="#bapatean">Bapatean</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="Basati baten jaiotza"><a href="#jamendo-2127768">Basati baten jaiotza</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="letra" data-title="Blue Winter / Triste invierno azul"><a href="#blue-winter">Blue Winter / Triste invierno azul</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Boxing for a job · 88 Keys Not To Write Words"><a href="#jamendo-1039745">Boxing for a job · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Boxing for a job · Feelms"><a href="#jamendo-91810">Boxing for a job · Feelms</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Breaking the harp"><a href="#jamendo-1039736">Breaking the harp</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Breaking The Harp Egg"><a href="#jamendo-862801">Breaking The Harp Egg</a><small class="index-status">Instrumental</small></li>
+<li data-category="pendiente" data-title="Canción para los malditos"><a href="#cancion-para-los-malditos">Canción para los malditos</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Ching Shih"><a href="#jamendo-1911343">Ching Shih</a><small class="index-status">Instrumental</small></li>
+<li data-category="recitado" data-title="Circunstancias"><a href="#jamendo-81078">Circunstancias</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="verificar" data-title="Código deontológico (de Isabel Hualde) · Código Deontológico (De Isabel Hualde) · Instrumental probable"><a href="#jamendo-2128845">Código deontológico (de Isabel Hualde) · Código Deontológico (De Isabel Hualde) · Instrumental probable</a><small class="index-status">Instrumental por verificar</small></li>
+<li data-category="recitado" data-title="Código deontológico (de Isabel Hualde) · Código Deontológico (De Isabel Hualde) · Recitado probable"><a href="#jamendo-2128844">Código deontológico (de Isabel Hualde) · Código Deontológico (De Isabel Hualde) · Recitado probable</a><small class="index-status">Recitado probable (etiqueta spokenword) · texto pendiente</small></li>
+<li data-category="recitado" data-title="Código deontológico (Del poemario de Isabel Hualde)"><a href="#jamendo-2056339">Código deontológico (Del poemario de Isabel Hualde)</a><small class="index-status">Recitado (etiqueta spokenword) · texto pendiente</small></li>
+<li data-category="recitado" data-title="Código deontológico (Recitado por la autora Isabel Hualde)"><a href="#jamendo-2128846">Código deontológico (Recitado por la autora Isabel Hualde)</a><small class="index-status">Recitado por la autora · texto pendiente</small></li>
+<li data-category="letra" data-title="Contando hacia atrás"><a href="#contando-hacia-atras">Contando hacia atrás</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="Crisis"><a href="#crisis">Crisis</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="pendiente" data-title="Cuando la sirena canta desde otro puerto"><a href="#jamendo-2184715">Cuando la sirena canta desde otro puerto</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Desberdinek Arteko Antolaketa"><a href="#jamendo-1708558">Desberdinek Arteko Antolaketa</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Desberdinek Arteko Antolaketa II"><a href="#jamendo-2061815">Desberdinek Arteko Antolaketa II</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Desberdinek Arteko Antolaketa II - BI (Clean Mix)"><a href="#jamendo-2128857">Desberdinek Arteko Antolaketa II - BI (Clean Mix)</a><small class="index-status">Instrumental</small></li>
+<li data-category="pendiente" data-title="Desenredarse"><a href="#jamendo-2223762">Desenredarse</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Dire Streets · 88 Keys Not To Write Words"><a href="#jamendo-1039739">Dire Streets · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Dire Streets · Bad City"><a href="#jamendo-81711">Dire Streets · Bad City</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Dressed in Chains"><a href="#dressed-in-chains">Dressed in Chains</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Each Song For Each One / Distancias vacías"><a href="#esfeo">Each Song For Each One / Distancias vacías</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Él"><a href="#el">Él</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="El mismo / Berdina"><a href="#el-mismo">El mismo / Berdina</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="El Pozo (Iosu Moracho Cortés)"><a href="#jamendo-2004387">El Pozo (Iosu Moracho Cortés)</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="El tercer lado del espejo"><a href="#jamendo-91820">El tercer lado del espejo</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Empatía"><a href="#empatia">Empatía</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="En blanco"><a href="#en-blanco">En blanco</a><small class="index-status">Letra disponible</small></li>
+<li data-category="recitado" data-title="En un bote de pintura"><a href="#jamendo-81082">En un bote de pintura</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="instrumental" data-title="Érase una vez el cuento de nunca acabar"><a href="#jamendo-81756">Érase una vez el cuento de nunca acabar</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Esperando en el viento"><a href="#esperando-en-el-viento">Esperando en el viento</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Estos tres años"><a href="#estos-tres-anos">Estos tres años</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="Excluido"><a href="#jamendo-2208588">Excluido</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="recitado" data-title="Exilio en la calle mayor"><a href="#jamendo-81074">Exilio en la calle mayor</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="instrumental" data-title="Feelms"><a href="#jamendo-91826">Feelms</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Femme Fatale"><a href="#jamendo-81708">Femme Fatale</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Filópata"><a href="#filopata">Filópata</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="Flor ruidosa"><a href="#jamendo-2128984">Flor ruidosa</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="letra" data-title="Following You, Comet / Ideas desde las estrellas"><a href="#comet">Following You, Comet / Ideas desde las estrellas</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="Fragile / Fragilidad"><a href="#fragile">Fragile / Fragilidad</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Galaxiaplanism"><a href="#jamendo-2361738">Galaxiaplanism</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Giotto"><a href="#jamendo-1890774">Giotto</a><small class="index-status">Instrumental</small></li>
+<li data-category="pendiente" data-title="Habia hutsena hirian"><a href="#jamendo-2018701">Habia hutsena hirian</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Harp in the beach · 88 Keys Not To Write Words"><a href="#jamendo-1039743">Harp in the beach · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Harp in the beach · Esa and other sea tracks"><a href="#jamendo-862838">Harp in the beach · Esa and other sea tracks</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Haunted house · 88 Keys Not To Write Words"><a href="#jamendo-1039737">Haunted house · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Haunted house · Esa and other sea tracks"><a href="#jamendo-860298">Haunted house · Esa and other sea tracks</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Hideaway"><a href="#jamendo-860262">Hideaway</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Hitz batzuk"><a href="#hitz-batzuk">Hitz batzuk</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Hombre gris"><a href="#hombre-gris">Hombre gris</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Horas muertas"><a href="#horas-muertas">Horas muertas</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="Hoy no voy a despertarme"><a href="#jamendo-2179739">Hoy no voy a despertarme</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Ilundura · 88 Keys Not To Write Words"><a href="#jamendo-1039741">Ilundura · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Ilundura · Arrotzak"><a href="#jamendo-242953">Ilundura · Arrotzak</a><small class="index-status">Instrumental</small></li>
+<li data-category="recitado" data-title="Inspiración"><a href="#jamendo-81084">Inspiración</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="instrumental" data-title="Intsektuak mundu mailako greba baten ametsetan"><a href="#jamendo-2332811">Intsektuak mundu mailako greba baten ametsetan</a><small class="index-status">Instrumental</small></li>
+<li data-category="pendiente" data-title="Inventario (A Nati Goñi Idoate) 2023"><a href="#jamendo-2038039">Inventario (A Nati Goñi Idoate) 2023</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="recitado" data-title="Isabel Hualde. Reconstrucciones. Campo de refugiados"><a href="#jamendo-1437733">Isabel Hualde. Reconstrucciones. Campo de refugiados</a><small class="index-status">Recitado sin música · texto pendiente</small></li>
+<li data-category="recitado" data-title="Isabel Hualde. Reconstrucciones. Caparazones"><a href="#jamendo-1437734">Isabel Hualde. Reconstrucciones. Caparazones</a><small class="index-status">Recitado sin música · texto pendiente</small></li>
+<li data-category="instrumental" data-title="Kale"><a href="#jamendo-242952">Kale</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="La canción equivocada / Wrong Song"><a href="#cancion-equivocada">La canción equivocada / Wrong Song</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="La estrella fugaz que me pedía deseos"><a href="#jamendo-2184716">La estrella fugaz que me pedía deseos</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="La última carta"><a href="#ultima-carta">La última carta</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Las dos voces de mis dos botas / Botas y Voces"><a href="#botas-voces">Las dos voces de mis dos botas / Botas y Voces</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Last shot ever echoes"><a href="#jamendo-91821">Last shot ever echoes</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Lemonade"><a href="#lemonade">Lemonade</a><small class="index-status">Letra disponible</small></li>
+<li data-category="recitado" data-title="Les mouchoirs"><a href="#jamendo-81080">Les mouchoirs</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="letra" data-title="Liquid Girl / Chica líquida"><a href="#liquid-girl">Liquid Girl / Chica líquida</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Little Umbrella"><a href="#jamendo-860401">Little Umbrella</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Lluvia"><a href="#lluvia">Lluvia</a><small class="index-status">Letra disponible</small></li>
+<li data-category="recitado" data-title="Louis"><a href="#jamendo-81081">Louis</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="recitado" data-title="Manifiesto de Ombligos Unidos"><a href="#jamendo-81083">Manifiesto de Ombligos Unidos</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="letra" data-title="Marioneta"><a href="#marioneta">Marioneta</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Me quedé dormido mientras pensaba"><a href="#me-quede-dormido">Me quedé dormido mientras pensaba</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Meditestrange"><a href="#jamendo-1626996">Meditestrange</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Melodía sobre armónicos"><a href="#jamendo-81757">Melodía sobre armónicos</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Mi herida con forma de sonrisa"><a href="#mi-herida-con-forma-de-sonrisa">Mi herida con forma de sonrisa</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Mio Jesuaitor"><a href="#mio-jesuaitor">Mio Jesuaitor</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Montañas de cristal"><a href="#montanas-de-cristal">Montañas de cristal</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Nacimiento de un villano"><a href="#nacimiento-de-un-villano">Nacimiento de un villano</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Náufragos Frío"><a href="#jamendo-81797">Náufragos Frío</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Náufragos Hoguera"><a href="#jamendo-81795">Náufragos Hoguera</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Náufragos I"><a href="#jamendo-81792">Náufragos I</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Náufragos II"><a href="#jamendo-81793">Náufragos II</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Náufragos Meditación"><a href="#jamendo-81794">Náufragos Meditación</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Náufragos Pesca"><a href="#jamendo-81796">Náufragos Pesca</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Náufragos Piedras"><a href="#jamendo-81798">Náufragos Piedras</a><small class="index-status">Instrumental</small></li>
+<li data-category="pendiente" data-title="Negro"><a href="#jamendo-2208583">Negro</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Ni pueblo, ni especie elegida"><a href="#jamendo-2140240">Ni pueblo, ni especie elegida</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="No"><a href="#jamendo-81712">No</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="No Advice / No quiero consejos"><a href="#advice">No Advice / No quiero consejos</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="No hay corazón"><a href="#jamendo-2234228">No hay corazón</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="pendiente" data-title="Nora joan dira"><a href="#nora-joan-dira">Nora joan dira</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="letra" data-title="Nota para su pistola / Bizarre Note to Her Gun"><a href="#nota-para-su-pistola">Nota para su pistola / Bizarre Note to Her Gun</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="Nubes - Live @ Corte Inglés"><a href="#jamendo-1760399">Nubes - Live @ Corte Inglés</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="pendiente" data-title="Nunca (de Teresa Ramos)"><a href="#jamendo-2066789">Nunca (de Teresa Ramos)</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Olagarro txikiena (Antiheroica)"><a href="#jamendo-2209180">Olagarro txikiena (Antiheroica)</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Pecados que trae el verano / Summer wind"><a href="#pecados-verano">Pecados que trae el verano / Summer wind</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Piel"><a href="#piel">Piel</a><small class="index-status">Letra disponible</small></li>
+<li data-category="recitado" data-title="Piojoxepadas I"><a href="#jamendo-81076">Piojoxepadas I</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="recitado" data-title="Piojoxepadas II"><a href="#jamendo-81077">Piojoxepadas II</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="recitado" data-title="Pixel"><a href="#jamendo-81075">Pixel</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="recitado" data-title="Poesías"><a href="#jamendo-2184714">Poesías</a><small class="index-status">Spoken word · texto pendiente</small></li>
+<li data-category="recitado" data-title="Premoniciones"><a href="#jamendo-81085">Premoniciones</a><small class="index-status">Recitado con música · texto pendiente</small></li>
+<li data-category="instrumental" data-title="Princesa (instrumental)"><a href="#jamendo-91822">Princesa (instrumental)</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Réquiem a los infinitos"><a href="#jamendo-2191739">Réquiem a los infinitos</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Retorno"><a href="#jamendo-81758">Retorno</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Retorno (Theremin mix)"><a href="#jamendo-2234294">Retorno (Theremin mix)</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="S"><a href="#s">S</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Sadness locked in a song"><a href="#jamendo-91824">Sadness locked in a song</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Sadness unlocked"><a href="#jamendo-2169132">Sadness unlocked</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Shooting star dandelion · 88 Keys Not To Write Words"><a href="#jamendo-1039744">Shooting star dandelion · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Shooting star dandelion · Feelms"><a href="#jamendo-91823">Shooting star dandelion · Feelms</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Shuffle Along"><a href="#jamendo-862369">Shuffle Along</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Sinking Sheeps"><a href="#jamendo-1039732">Sinking Sheeps</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Smokin Love"><a href="#jamendo-1039733">Smokin Love</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Smoking Love"><a href="#jamendo-81709">Smoking Love</a><small class="index-status">Instrumental</small></li>
+<li data-category="pendiente" data-title="Taxi"><a href="#jamendo-2208585">Taxi</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="The Bad Begins"><a href="#jamendo-81706">The Bad Begins</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="The end of the word · 88 Keys Not To Write Words"><a href="#jamendo-1039735">The end of the word · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="The end of the word · Esa and other sea tracks"><a href="#jamendo-862810">The end of the word · Esa and other sea tracks</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="The Smoke Can't Be Locked"><a href="#jamendo-81710">The Smoke Can't Be Locked</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Tumbleweeds"><a href="#tumbleweeds-revisada">Tumbleweeds</a><small class="index-status">Letra disponible</small></li>
+<li data-category="letra" data-title="Un día frío"><a href="#dia-frio">Un día frío</a><small class="index-status">Letra disponible</small></li>
+<li data-category="pendiente" data-title="Un planeta menos"><a href="#jamendo-81755">Un planeta menos</a><small class="index-status">Letra pendiente</small></li>
+<li data-category="instrumental" data-title="Urederra"><a href="#jamendo-1952592">Urederra</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Vivir en mí"><a href="#vivir-en-mi">Vivir en mí</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Wendy"><a href="#jamendo-81713">Wendy</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Words falling · 88 Keys Not To Write Words"><a href="#jamendo-1039742">Words falling · 88 Keys Not To Write Words</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Words falling · Esa and other sea tracks"><a href="#jamendo-862345">Words falling · Esa and other sea tracks</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="You've Made Your Bad (Now You'll Have To Lie In It)"><a href="#jamendo-81714">You've Made Your Bad (Now You'll Have To Lie In It)</a><small class="index-status">Instrumental</small></li>
+<li data-category="letra" data-title="Zabaldika's mistake"><a href="#go-away">Zabaldika's mistake</a><small class="index-status">Letra disponible</small></li>
+<li data-category="instrumental" data-title="Zerhotz"><a href="#jamendo-1763477">Zerhotz</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="Zig Zag"><a href="#jamendo-91825">Zig Zag</a><small class="index-status">Instrumental</small></li>
+<li data-category="instrumental" data-title="ZityZen"><a href="#jamendo-1767659">ZityZen</a><small class="index-status">Instrumental</small></li></ul></nav>
+<section class="panel" id="albumes" aria-label="Álbumes"><h2>Álbumes</h2><p class="catalog-description">11 álbumes publicados en Jamendo, con sus pistas y clasificación.</p><div class="album-list"><article id="album-593467" class="album"><details><summary><span>8 Horas</span><small>2025 · 2 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/593467/8-horas">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-2232618">8 horas</a><small class="index-status">Letra pendiente</small></li><li><a href="#jamendo-2232617">8 horas - (Cityzen AI-SpliNremix)</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-571993" class="album"><details><summary><span>(2)</span><small>2024 · 4 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/571993/2">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-2184717">(2)</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-2184715">Cuando la sirena canta desde otro puerto</a><small class="index-status">Letra pendiente</small></li><li><a href="#jamendo-2184714">Poesías</a><small class="index-status">Spoken word · texto pendiente</small></li><li><a href="#jamendo-2184716">La estrella fugaz que me pedía deseos</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-547113" class="album"><details><summary><span>Código Deontológico (De Isabel Hualde)</span><small>2023 · 3 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/547113/codigo-deontologico-de-isabel-hualde">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-2128846">Código deontológico (Recitado por la autora Isabel Hualde)</a><small class="index-status">Recitado por la autora · texto pendiente</small></li><li><a href="#jamendo-2128844">Código deontológico (de Isabel Hualde)</a><small class="index-status">Recitado probable (etiqueta spokenword) · texto pendiente</small></li><li><a href="#jamendo-2128845">Código deontológico (de Isabel Hualde)</a><small class="index-status">Instrumental por verificar</small></li></ol></details></article>
+<article id="album-122492" class="album"><details><summary><span>88 Keys Not To Write Words</span><small>2013 · 12 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/122492/88-keys-not-to-write-words">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-1039732">Sinking Sheeps</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039735">The end of the word</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039742">Words falling</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039736">Breaking the harp</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039743">Harp in the beach</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039737">Haunted house</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039738">Arrotzak</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039741">Ilundura</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039733">Smokin Love</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039739">Dire Streets</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039744">Shooting star dandelion</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039745">Boxing for a job</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-101043" class="album"><details><summary><span>Esa and other sea tracks</span><small>2011 · 9 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/101043/esa-and-other-sea-tracks">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-862801">Breaking The Harp Egg</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-862356">Agoraphobia</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-860262">Hideaway</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-860298">Haunted house</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-860401">Little Umbrella</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-862369">Shuffle Along</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-862838">Harp in the beach</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-862345">Words falling</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-862810">The end of the word</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-35246" class="album"><details><summary><span>Arrotzak</span><small>2008 · 3 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/35246/arrotzak">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-242952">Kale</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-242953">Ilundura</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-242950">Arrotzak</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-9025" class="album"><details><summary><span>Feelms</span><small>2007 · 8 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/9025/feelms">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-91820">El tercer lado del espejo</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-91810">Boxing for a job</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-91823">Shooting star dandelion</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-91825">Zig Zag</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-91821">Last shot ever echoes</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-91822">Princesa (instrumental)</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-91824">Sadness locked in a song</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-91826">Feelms</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-7510" class="album"><details><summary><span>Náufragos</span><small>2007 · 7 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/7510/naufragos">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-81792">Náufragos I</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81793">Náufragos II</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81794">Náufragos Meditación</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81795">Náufragos Hoguera</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81796">Náufragos Pesca</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81797">Náufragos Frío</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81798">Náufragos Piedras</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-7507" class="album"><details><summary><span>Un planeta menos</span><small>2007 · 4 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/7507/un-planeta-menos">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-81755">Un planeta menos</a><small class="index-status">Letra pendiente</small></li><li><a href="#jamendo-81756">Érase una vez el cuento de nunca acabar</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81757">Melodía sobre armónicos</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81758">Retorno</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-7500" class="album"><details><summary><span>Bad City</span><small>2007 · 9 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/7500/bad-city">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-81706">The Bad Begins</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81707">Bad City</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81708">Femme Fatale</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81709">Smoking Love</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81710">The Smoke Can't Be Locked</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81711">Dire Streets</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81712">No</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81713">Wendy</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-81714">You've Made Your Bad (Now You'll Have To Lie In It)</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<article id="album-7426" class="album"><details><summary><span>InVerso Troupe</span><small>2007 · 12 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/7426/inverso-troupe">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-81074">Exilio en la calle mayor</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81075">Pixel</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81076">Piojoxepadas I</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81077">Piojoxepadas II</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81078">Circunstancias</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81079">Árboles</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81080">Les mouchoirs</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81081">Louis</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81082">En un bote de pintura</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81083">Manifiesto de Ombligos Unidos</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81084">Inspiración</a><small class="index-status">Recitado con música · texto pendiente</small></li><li><a href="#jamendo-81085">Premoniciones</a><small class="index-status">Recitado con música · texto pendiente</small></li></ol></details></article></div><p class="back"><a href="#indice">Volver al índice ↑</a></p></section>
+<section aria-label="Fichas musicales">
+<article id="jamendo-2184717" class="track"><details><summary><span>(2)</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2184717/2">Escuchar en Jamendo</a><a href="#album-571993">Álbum · (2)</a></div><p class="credits">Instrumental · (2)</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-571993">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2232618" class="track"><details><summary><span>8 horas</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2232618/8-horas">Escuchar en Jamendo</a><a href="#album-593467">Álbum · 8 Horas</a></div><p class="credits">Con voz · 8 Horas</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-593467">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2232617" class="track"><details><summary><span>8 horas - (Cityzen AI-SpliNremix)</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2232617/8-horas-cityzen-ai-splinremix">Escuchar en Jamendo</a><a href="#album-593467">Álbum · 8 Horas</a></div><p class="credits">Instrumental · 8 Horas</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-593467">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2208592" class="track"><details><summary><span>A través de mi</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2208592/a-traves-de-mi">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 03:07 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="xmas" class="track"><details><summary><span>After Christmas / Villancico</span><small>EN · ES</small></summary>
 <div class="jump"><a href="#xmas-letra-en">Inglés</a><a href="#xmas-letra-es">Castellano</a><a href="#xmas-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/xmas-letra.txt" download>Descargar solo letra</a><a href="letras/xmas-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/ANTIXMAS.PPT" download>Original · ANTIXMAS.PPT</a><a href="originales/XMAS.HTM" download>Original · XMAS.HTM</a><a href="originales/VILLCICO.PPT" download>Original · VILLCICO.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a><a href="originales/INVIERNO.HTM" download>Original · INVIERNO.HTM</a></div><section class="version-block" id="xmas-letra"><h3>Solo letra</h3><h4 id="xmas-letra-en"><span lang="en">After Christmas</span><small>Inglés</small></h4><pre lang="en">It’s too soon
 to remind you again
@@ -224,6 +367,10 @@ SOL RE7 DO- SOL   AFTER CHRISTMAS)
                   (JUST KISS ME GOODBYE
                   AFTER CHRISTMAS)</pre>
 </section><p class="back"><a href="#xmas">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-862356" class="track"><details><summary><span>Agoraphobia</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/862356/agoraphobia">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2132311" class="track"><details><summary><span>Aire en el sistema solar</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2132311/aire-en-el-sistema-solar">Escuchar en Jamendo</a></div><p class="credits">Con voz · 02:11 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="amigos-atras" class="track"><details><summary><span>Amigos atrás</span><small>ES</small></summary>
 <div class="jump"><a href="#amigos-atras-extras">Ver letra con acordes y notas</a><a href="#amigos-atras-letra-dice">Versión D.I.C.E.</a></div><div class="versions"><a href="letras/amigos-atras-letra.txt" download>Descargar solo letra</a><a href="letras/amigos-atras-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/ATRAS.PPT" download>Original · ATRAS.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><section class="version-block" id="amigos-atras-letra"><h3>Solo letra</h3><pre lang="es">Los kilómetros son muy largos
 los recuerdos tan cercanos
@@ -380,6 +527,16 @@ Que estás haciéndome mugir una vez más,
 Cuerno fatal
 Que me impulsa a correr más y más,
 Y se va con el toro porque tiene más de eso.’</pre></section><p class="back"><a href="#amor-de-vaca">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1708553" class="track"><details><summary><span>Antigravitatearen Erreinua</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1708553/antigravitatearen-erreinua">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 05:28 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81079" class="track"><details><summary><span>Árboles</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81079/arboles">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1039738" class="track"><details><summary><span>Arrotzak · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039738/arrotzak">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-242950" class="track"><details><summary><span>Arrotzak · Arrotzak</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/242950/arrotzak">Escuchar en Jamendo</a><a href="#album-35246">Álbum · Arrotzak</a></div><p class="credits">Instrumental · Arrotzak</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-35246">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1633314" class="track"><details><summary><span>Autoportrait Anonyme</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1633314/autoportrait-anonyme">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 03:16 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="ayuda-negada" class="track"><details><summary><span>Ayuda negada</span><small>ES</small></summary>
 <div class="versions"><a href="letras/ayuda-negada-letra.txt" download>Descargar solo letra</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><section class="version-block" id="ayuda-negada-letra"><h3>Solo letra</h3><pre lang="es">No es nada fácil
 quedarse callado,
@@ -428,6 +585,8 @@ quizá la noche nos proteja,
 no sé... si creerlo...
 no sé... si creerlo...
 Ya no sé... que creer...</pre></section><p class="back"><a href="#ayuda-negada">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81707" class="track"><details><summary><span>Bad City</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81707/bad-city">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
 <article id="banan-banan" class="track"><details><summary><span>Banan-banan / Una a una / Whatever / Cualquier cosa</span><small>ES · EU</small></summary>
 <div class="jump"><a href="#banan-banan-letra-es">Castellano</a><a href="#banan-banan-letra-eu">Euskera</a><a href="#banan-banan-letra-cualquier-cosa">Cualquier cosa</a></div><div class="versions"><a href="letras/banan-banan-letra.txt" download>Descargar solo letra</a><a href="originales/Ven%20y%20di%20lo%20que%20quieras.doc" download>Original · Ven y di lo que quieras.doc</a><a href="originales/Whatever%20trad.txt" download>Original · Whatever trad.txt</a></div><p class="note">Stidiek confirma que estas letras comparten la misma música. La letra inglesa de Whatever está pendiente de localizar.</p><section class="version-block" id="banan-banan-letra"><h3>Solo letra</h3><h4 id="banan-banan-letra-es"><span lang="es">Una a una</span><small>Castellano</small></h4><pre lang="es">Ven y di lo que quieras
  ven y di lo que quieras decir
@@ -603,8 +762,10 @@ SOL FA#- MI
 LA MI SI- FA#-
 SOL FA#- MI</pre>
 </section><p class="back"><a href="#bapatean">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2127768" class="track"><details><summary><span>Basati baten jaiotza</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2127768/basati-baten-jaiotza">Escuchar en Jamendo</a></div><p class="credits">Con voz · 02:54 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="blue-winter" class="track"><details><summary><span>Blue Winter / Triste invierno azul</span><small>EN · ES</small></summary>
-<div class="jump"><a href="#blue-winter-letra-1">Blue Winter</a><a href="#blue-winter-letra-2">Triste invierno azul</a><a href="#blue-winter-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/blue-winter-letra.txt" download>Descargar solo letra</a><a href="letras/blue-winter-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/BLUEWIN.HTM" download>Original · BLUEWIN.HTM</a><a href="originales/TRISTINZ.HTM" download>Original · TRISTINZ.HTM</a><a href="originales/INVIERNO.HTM" download>Original · INVIERNO.HTM</a></div><section class="version-block" id="blue-winter-letra"><h3>Solo letra</h3><h4 id="blue-winter-letra-1"><span lang="en">Blue Winter</span><small>Inglés</small></h4><pre lang="en">While I try to find you every day
+<div class="jump"><a href="#blue-winter-letra-1">Blue Winter</a><a href="#blue-winter-letra-2">Triste invierno azul</a><a href="#blue-winter-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/blue-winter-letra.txt" download>Descargar solo letra</a><a href="letras/blue-winter-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/BLUEWIN.HTM" download>Original · BLUEWIN.HTM</a><a href="originales/TRISTINZ.HTM" download>Original · TRISTINZ.HTM</a><a href="originales/INVIERNO.HTM" download>Original · INVIERNO.HTM</a><a href="https://www.jamendo.com/track/2236445/blue-winter">Escuchar en Jamendo · Blue Winter</a></div><section class="version-block" id="blue-winter-letra"><h3>Solo letra</h3><h4 id="blue-winter-letra-1"><span lang="en">Blue Winter</span><small>Inglés</small></h4><pre lang="en">While I try to find you every day
 I wonder what I'm going to say
 To never see again the blue winter in your eyes
 
@@ -951,6 +1112,27 @@ Quizá ya sea demasiado tarde,
 Esta vez seré quien rompa el hielo
  voy a lanzar al fuego todos mis miedos
  y no volver a ver tu triste invierno azul.</pre></section><p class="back"><a href="#blue-winter">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1039745" class="track"><details><summary><span>Boxing for a job · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039745/boxing-for-a-job">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-91810" class="track"><details><summary><span>Boxing for a job · Feelms</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/91810/boxing-for-a-job">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1039736" class="track"><details><summary><span>Breaking the harp</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039736/breaking-the-harp">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-862801" class="track"><details><summary><span>Breaking The Harp Egg</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/862801/breaking-the-harp-egg">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
+<article id="cancion-para-los-malditos" class="track"><details><summary><span>Canción para los malditos</span><small>Letra pendiente</small></summary><p class="note">Grabación localizada. Título provisional vinculado al cortometraje Los Malditos con Aitor Unzu, en el que finalmente la canción no se incluyó. Letra pendiente de escanear.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="https://github.com/jiriartem/Stidiek_Music_Lyrics/blob/main/Stidiek_Se_busca.md">Seguimiento</a></p></details></article>
+<article id="jamendo-1911343" class="track"><details><summary><span>Ching Shih</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1911343/ching-shih">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 03:44 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81078" class="track"><details><summary><span>Circunstancias</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81078/circunstancias">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2128845" class="track"><details><summary><span>Código deontológico (de Isabel Hualde) · Código Deontológico (De Isabel Hualde) · Instrumental probable</span><small>Instrumental por verificar</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2128845/codigo-deontologico-de-isabel-hualde">Escuchar en Jamendo</a><a href="#album-547113">Álbum · Código Deontológico (De Isabel Hualde)</a></div><p class="credits">Instrumental probable (una instrumental confirmada; etiqueta filmscore) · Código Deontológico (De Isabel Hualde)</p><p class="note">El autor confirma que una de las pistas homónimas es instrumental. Esta identificación concreta queda pendiente de cotejo.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-547113">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2128844" class="track"><details><summary><span>Código deontológico (de Isabel Hualde) · Código Deontológico (De Isabel Hualde) · Recitado probable</span><small>Recitado probable (etiqueta spokenword) · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2128844/codigo-deontologico-de-isabel-hualde">Escuchar en Jamendo</a><a href="#album-547113">Álbum · Código Deontológico (De Isabel Hualde)</a></div><p class="credits">Recitado probable (etiqueta spokenword) · Código Deontológico (De Isabel Hualde)</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-547113">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2056339" class="track"><details><summary><span>Código deontológico (Del poemario de Isabel Hualde)</span><small>Recitado (etiqueta spokenword) · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde">Escuchar en Jamendo</a></div><p class="credits">Recitado (etiqueta spokenword) · 02:34 · Single</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2128846" class="track"><details><summary><span>Código deontológico (Recitado por la autora Isabel Hualde)</span><small>Recitado por la autora · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2128846/codigo-deontologico-recitado-por-la-autora-isabel-hualde">Escuchar en Jamendo</a><a href="#album-547113">Álbum · Código Deontológico (De Isabel Hualde)</a></div><p class="credits">Recitado por la autora · Código Deontológico (De Isabel Hualde)</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-547113">Volver al álbum ↑</a></p></details></article>
 <article id="contando-hacia-atras" class="track"><details><summary><span>Contando hacia atrás</span><small>ES</small></summary>
 <div class="versions"><a href="letras/contando-hacia-atras-letra.txt" download>Descargar solo letra</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><p class="note">El título consta en el cancionero original D.I.C.E.</p><section class="version-block" id="contando-hacia-atras-letra"><h3>Solo letra</h3><pre lang="es">1 , 2 , 3 , 4
 (una, dos tres y cuatro)
@@ -982,6 +1164,21 @@ Aumenta el ruido, pierdo el tacto, mientras caigo...
 
 (cuentos, tristeza, dolor, ninguna, cero)
 4 , 3 , 2 , 1 , 0</pre></section><p class="back"><a href="#contando-hacia-atras">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="crisis" class="track"><details><summary><span>Crisis</span><small>Letra pendiente</small></summary><p class="note">Grabación WAV localizada en el ordenador. Letra pendiente de escanear.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="https://github.com/jiriartem/Stidiek_Music_Lyrics/blob/main/Stidiek_Se_busca.md">Seguimiento</a></p></details></article>
+<article id="jamendo-2184715" class="track"><details><summary><span>Cuando la sirena canta desde otro puerto</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2184715/cuando-la-sirena-canta-desde-otro-puerto">Escuchar en Jamendo</a><a href="#album-571993">Álbum · (2)</a></div><p class="credits">Cantada · (2)</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-571993">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1708558" class="track"><details><summary><span>Desberdinek Arteko Antolaketa</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1708558/desberdinek-arteko-antolaketa">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 08:58 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2061815" class="track"><details><summary><span>Desberdinek Arteko Antolaketa II</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2061815/desberdinek-arteko-antolaketa-ii">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 01:11 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2128857" class="track"><details><summary><span>Desberdinek Arteko Antolaketa II - BI (Clean Mix)</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2128857/desberdinek-arteko-antolaketa-ii-bi-clean-mix">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 01:11 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2223762" class="track"><details><summary><span>Desenredarse</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2223762/desenredarse">Escuchar en Jamendo</a></div><p class="credits">Con voz · 02:29 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1039739" class="track"><details><summary><span>Dire Streets · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039739/dire-streets">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81711" class="track"><details><summary><span>Dire Streets · Bad City</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81711/dire-streets">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
 <article id="dressed-in-chains" class="track"><details><summary><span>Dressed in Chains</span><small>EN</small></summary>
 <div class="jump"><a href="#dressed-in-chains-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/dressed-in-chains-letra.txt" download>Descargar solo letra</a><a href="letras/dressed-in-chains-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/DINCHAIN.PPT" download>Original · DINCHAIN.PPT</a></div><section class="version-block" id="dressed-in-chains-letra"><h3>Solo letra</h3><pre lang="en">I saw a girl, dressed in glass
 staring at me, with a smile flying around
@@ -1491,7 +1688,7 @@ la si do
 re mi fa#
 (descenso)</pre></section><p class="back"><a href="#el">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="el-mismo" class="track"><details><summary><span>El mismo / Berdina</span><small>ES · EU</small></summary>
-<div class="jump"><a href="#el-mismo-letra-es">Castellano</a><a href="#el-mismo-letra-eu">Euskera</a><a href="#el-mismo-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/el-mismo-letra.txt" download>Descargar solo letra</a><a href="letras/el-mismo-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="el-mismo-letra"><h3>Solo letra</h3><h4 id="el-mismo-letra-es"><span lang="es">El mismo</span><small>Castellano</small></h4><pre lang="es">De todos los deseos
+<div class="jump"><a href="#el-mismo-letra-es">Castellano</a><a href="#el-mismo-letra-eu">Euskera</a><a href="#el-mismo-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/el-mismo-letra.txt" download>Descargar solo letra</a><a href="letras/el-mismo-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="https://www.jamendo.com/track/1378824/mismo">Escuchar en Jamendo · Mismo</a></div><section class="version-block" id="el-mismo-letra"><h3>Solo letra</h3><h4 id="el-mismo-letra-es"><span lang="es">El mismo</span><small>Castellano</small></h4><pre lang="es">De todos los deseos
  de todos los anhelos
  de todos los caminos
  de todos los destinos
@@ -1607,6 +1804,10 @@ beti
  abesti bat
  amesten dut</pre>
 </section><p class="back"><a href="#el-mismo">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2004387" class="track"><details><summary><span>El Pozo (Iosu Moracho Cortés)</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2004387/el-pozo-iosu-moracho-cortes">Escuchar en Jamendo</a></div><p class="credits">Con voz · 03:31 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-91820" class="track"><details><summary><span>El tercer lado del espejo</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/91820/el-tercer-lado-del-espejo">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
 <article id="empatia" class="track"><details><summary><span>Empatía</span><small>ES</small></summary>
 <div class="jump"><a href="#empatia-letra-1">Versión 2006</a><a href="#empatia-letra-2">Versión 2015</a><a href="#empatia-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/empatia-letra.txt" download>Descargar solo letra</a><a href="letras/empatia-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/Empat%C3%ADa%202006.doc" download>Original · Empatía 2006.doc</a><a href="originales/Empat%C3%ADa%202015.doc" download>Original · Empatía 2015.doc</a></div><p class="note">La versión de 2015 conserva el esquema musical y una disposición diferente de la letra.</p><section class="version-block" id="empatia-letra"><h3>Solo letra</h3><h4 id="empatia-letra-1"><span lang="es">Versión 2006</span><small>Castellano</small></h4><pre lang="es">No sé
 que decirte
@@ -1784,7 +1985,7 @@ C#  A G F# (2x o más…)
 
 B  G A F#</pre></section><p class="back"><a href="#empatia">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="en-blanco" class="track"><details><summary><span>En blanco</span><small>ES</small></summary>
-<div class="jump"><a href="#en-blanco-extras">Ver letra con acordes y notas</a><a href="#en-blanco-letra-dice">Versión D.I.C.E.</a></div><div class="versions"><a href="letras/en-blanco-letra.txt" download>Descargar solo letra</a><a href="letras/en-blanco-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/BLANCO.PPT" download>Original · BLANCO.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><section class="version-block" id="en-blanco-letra"><h3>Solo letra</h3><pre lang="es" class="poem" tabindex="0" role="region" aria-label="En blanco · Solo letra">...
+<div class="jump"><a href="#en-blanco-extras">Ver letra con acordes y notas</a><a href="#en-blanco-letra-dice">Versión D.I.C.E.</a></div><div class="versions"><a href="letras/en-blanco-letra.txt" download>Descargar solo letra</a><a href="letras/en-blanco-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/BLANCO.PPT" download>Original · BLANCO.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a><a href="https://www.jamendo.com/track/2208590/en-blanco">Escuchar en Jamendo · En blanco</a></div><section class="version-block" id="en-blanco-letra"><h3>Solo letra</h3><pre lang="es" class="poem" tabindex="0" role="region" aria-label="En blanco · Solo letra">...
 No sé
          porqué
                      no puedes ver
@@ -2010,6 +2211,10 @@ SI-7:
 FINAL:
 ¿ SOL RE LA DO... ?</pre>
 </section><p class="back"><a href="#en-blanco">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81082" class="track"><details><summary><span>En un bote de pintura</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81082/en-un-bote-de-pintura">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81756" class="track"><details><summary><span>Érase una vez el cuento de nunca acabar</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81756/erase-una-vez-el-cuento-de-nunca-acabar">Escuchar en Jamendo</a><a href="#album-7507">Álbum · Un planeta menos</a></div><p class="credits">Instrumental · Un planeta menos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7507">Volver al álbum ↑</a></p></details></article>
 <article id="esperando-en-el-viento" class="track"><details><summary><span>Esperando en el viento</span><small>ES</small></summary>
 <div class="jump"><a href="#esperando-en-el-viento-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/esperando-en-el-viento-letra.txt" download>Descargar solo letra</a><a href="letras/esperando-en-el-viento-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/X.HTM" download>Original · X.HTM</a><a href="originales/VIENTO.HTM" download>Original · VIENTO.HTM</a></div><p class="note">También figura el título inglés «Waiting in the wind»; falta localizar la letra inglesa. La tablatura se conserva aparte.</p><section class="version-block" id="esperando-en-el-viento-letra"><h3>Solo letra</h3><pre lang="es">Estaba bromeando
 Con algunos amigos
@@ -2226,6 +2431,14 @@ un lugar entre las nubes y el sol,
 y allí encontraré mi propio camino;
 porque yo necesito dejar atrás en el tiempo
 estos tres años que amenazan con ser más.</pre></section><p class="back"><a href="#estos-tres-anos">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2208588" class="track"><details><summary><span>Excluido</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2208588/excluido">Escuchar en Jamendo</a></div><p class="credits">Con voz · 03:36 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81074" class="track"><details><summary><span>Exilio en la calle mayor</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81074/exilio-en-la-calle-mayor">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-91826" class="track"><details><summary><span>Feelms</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/91826/feelms">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81708" class="track"><details><summary><span>Femme Fatale</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81708/femme-fatale">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
 <article id="filopata" class="track"><details><summary><span>Filópata</span><small>ES</small></summary>
 <div class="jump"><a href="#filopata-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/filopata-letra.txt" download>Descargar solo letra</a><a href="letras/filopata-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/FILOPATA.PPT" download>Original · FILOPATA.PPT</a></div><p class="note">Los acordes se conservan aparte. Falta confirmar su posición y localizar la posible versión inglesa. El último carácter de la extracción de acordes es dudoso; consultar el PPT original.</p><section class="version-block" id="filopata-letra"><h3>Solo letra</h3><pre lang="es">Tú ves las gotas caer,
 Empiezas a correr,
@@ -2358,6 +2571,8 @@ FA MI- SOL SI-
 LA- SOL MI- FA#-
 FINAL...
 LA- SI- FA MI- FA#-</pre></section><p class="back"><a href="#filopata">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2128984" class="track"><details><summary><span>Flor ruidosa</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2128984/flor-ruidosa">Escuchar en Jamendo</a></div><p class="credits">Con voz · 02:46 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="comet" class="track"><details><summary><span>Following You, Comet / Ideas desde las estrellas</span><small>EN · ES</small></summary>
 <div class="jump"><a href="#comet-letra-en">Inglés</a><a href="#comet-letra-es">Castellano</a><a href="#comet-extras">Ver letra con acordes y notas</a><a href="#comet-letra-dice">Versión D.I.C.E.</a></div><div class="versions"><a href="letras/comet-letra.txt" download>Descargar solo letra</a><a href="letras/comet-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/COMET.PPT" download>Original · COMET.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><section class="version-block" id="comet-letra"><h3>Solo letra</h3><h4 id="comet-letra-en"><span lang="en">Following You, Comet</span><small>Inglés</small></h4><pre lang="en">The time is mine,
 is time to waste my time.
@@ -2632,6 +2847,23 @@ Y NO QUIERO NADA MÁS... NADA MÁS (BIS)
 OIRÉ LAS ESTRELLAS DESDE CERCA
 HUIRÉ EN UN COMETA LEJOS DE LA TIERRA</pre>
 </section><p class="back"><a href="#comet">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="fragile" class="track"><details><summary><span>Fragile / Fragilidad</span><small>Letra pendiente</small></summary><p class="note">Letra castellana localizada. Pendiente completar la transcripción inglesa y los acordes con una fotografía legible.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="https://github.com/jiriartem/Stidiek_Music_Lyrics/blob/main/Stidiek_Se_busca.md">Seguimiento</a></p></details></article>
+<article id="jamendo-2361738" class="track"><details><summary><span>Galaxiaplanism</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2361738/galaxiaplanism">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 03:39 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1890774" class="track"><details><summary><span>Giotto</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1890774/giotto">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 02:00 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2018701" class="track"><details><summary><span>Habia hutsena hirian</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2018701/habia-hutsena-hirian">Escuchar en Jamendo</a></div><p class="credits">Con voz · 02:20 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1039743" class="track"><details><summary><span>Harp in the beach · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039743/harp-in-the-beach">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-862838" class="track"><details><summary><span>Harp in the beach · Esa and other sea tracks</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/862838/harp-in-the-beach">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1039737" class="track"><details><summary><span>Haunted house · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039737/haunted-house">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-860298" class="track"><details><summary><span>Haunted house · Esa and other sea tracks</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/860298/haunted-house">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-860262" class="track"><details><summary><span>Hideaway</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/860262/hideaway">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
 <article id="hitz-batzuk" class="track"><details><summary><span>Hitz batzuk</span><small>EU</small></summary>
 <div class="versions"><a href="letras/hitz-batzuk-letra.txt" download>Descargar solo letra</a><a href="letras/hitz-batzuk-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/Hitz%20batzuk.PPT" download>Original · Hitz batzuk.PPT</a><a href="originales/STRIBILU.PPT" download>Original · STRIBILU.PPT</a></div><p class="credits">Letra y música de Aitor Sánchez / José Luis Iriarte. Colaboración de Raúl Muñoz.</p><p class="note">Los acordes se conservan según los bloques extraídos. La colocación visual exacta queda pendiente de cotejo.</p><section class="version-block" id="hitz-batzuk-letra"><h3>Solo letra</h3><pre lang="eu">Paper batean hitz batzuk
 Agur esateko modu errazena
@@ -2862,6 +3094,24 @@ Que estoy aquí
 Por ti
 Estamos aquí, sin mi
 ¡Oh, sí! ¡nunca es así!</pre></section><p class="back"><a href="#horas-muertas">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2179739" class="track"><details><summary><span>Hoy no voy a despertarme</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2179739/hoy-no-voy-a-despertarme">Escuchar en Jamendo</a></div><p class="credits">Con voz · 03:43 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1039741" class="track"><details><summary><span>Ilundura · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039741/ilundura">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-242953" class="track"><details><summary><span>Ilundura · Arrotzak</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/242953/ilundura">Escuchar en Jamendo</a><a href="#album-35246">Álbum · Arrotzak</a></div><p class="credits">Instrumental · Arrotzak</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-35246">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81084" class="track"><details><summary><span>Inspiración</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81084/inspiracion">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2332811" class="track"><details><summary><span>Intsektuak mundu mailako greba baten ametsetan</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2332811/intsektuak-mundu-mailako-greba-baten-ametsetan">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 04:45 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2038039" class="track"><details><summary><span>Inventario (A Nati Goñi Idoate) 2023</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023">Escuchar en Jamendo</a></div><p class="credits">Con voz · 02:57 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1437733" class="track"><details><summary><span>Isabel Hualde. Reconstrucciones. Campo de refugiados</span><small>Recitado sin música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1437733/isabel-hualde-reconstrucciones-campo-de-refugiados">Escuchar en Jamendo</a></div><p class="credits">Recitado sin música · 01:01 · Single</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1437734" class="track"><details><summary><span>Isabel Hualde. Reconstrucciones. Caparazones</span><small>Recitado sin música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1437734/isabel-hualde-reconstrucciones-caparazones">Escuchar en Jamendo</a></div><p class="credits">Recitado sin música · 01:05 · Single</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-242952" class="track"><details><summary><span>Kale</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/242952/kale">Escuchar en Jamendo</a><a href="#album-35246">Álbum · Arrotzak</a></div><p class="credits">Instrumental · Arrotzak</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-35246">Volver al álbum ↑</a></p></details></article>
 <article id="cancion-equivocada" class="track"><details><summary><span>La canción equivocada / Wrong Song</span><small>ES</small></summary>
 <div class="jump"><a href="#cancion-equivocada-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/cancion-equivocada-letra.txt" download>Descargar solo letra</a><a href="letras/cancion-equivocada-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/XVOCADA.PPT" download>Original · XVOCADA.PPT</a></div><p class="note">Stidiek confirma que «Wrong Song» es su versión inglesa. Su letra está pendiente de localizar.</p><section class="version-block" id="cancion-equivocada-letra"><h3>Solo letra</h3><pre lang="es">Toda la noche buscando
 Palabras
@@ -2984,6 +3234,8 @@ DO
 Y EN MEDIO
 SI-                  MI-
 NO QUEDA NADA</pre></section><p class="back"><a href="#cancion-equivocada">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2184716" class="track"><details><summary><span>La estrella fugaz que me pedía deseos</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2184716/la-estrella-fugaz-que-me-pedia-deseos">Escuchar en Jamendo</a><a href="#album-571993">Álbum · (2)</a></div><p class="credits">Instrumental · (2)</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-571993">Volver al álbum ↑</a></p></details></article>
 <article id="ultima-carta" class="track"><details><summary><span>La última carta</span><small>ES</small></summary>
 <div class="jump"><a href="#ultima-carta-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/ultima-carta-letra.txt" download>Descargar solo letra</a><a href="letras/ultima-carta-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/CARTAUTO.PPT" download>Original · CARTAUTO.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><section class="version-block" id="ultima-carta-letra"><h3>Solo letra</h3><pre lang="es">Creo que es el momento
 de volver a escribirte
@@ -3176,6 +3428,8 @@ que llevan mis botas.
 (Siempre me dejo llevar,
 queda camino por hacer,
 y nuncas sé donde iré... a parar)</pre></section><p class="back"><a href="#botas-voces">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-91821" class="track"><details><summary><span>Last shot ever echoes</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/91821/last-shot-ever-echoes">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
 <article id="lemonade" class="track"><details><summary><span>Lemonade</span><small>EN</small></summary>
 <div class="versions"><a href="letras/lemonade-letra.txt" download>Descargar solo letra</a><a href="letras/lemonade-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/LEMONADE.PPT" download>Original · LEMONADE.PPT</a></div><p class="credits">Stidiek.</p><p class="note">Los bloques musicales se conservan según la extracción del PPT. La posición visual exacta queda pendiente de cotejo.</p><section class="version-block" id="lemonade-letra"><h3>Solo letra</h3><pre lang="en">He’s the clown of the town
 Dressed in red, blue and white
@@ -3344,6 +3598,8 @@ ESTRIBILLO.
 FA#-  SOL LA- (7)  DO
 (F#m5 G5 Am5 (7) C5)
 BAJO: FA# SOL LA DO/</pre></section><p class="back"><a href="#lemonade">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81080" class="track"><details><summary><span>Les mouchoirs</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81080/les-mouchoirs">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
 <article id="liquid-girl" class="track"><details><summary><span>Liquid Girl / Chica líquida</span><small>EN · ES</small></summary>
 <div class="jump"><a href="#liquid-girl-letra-1">Liquid Girl</a><a href="#liquid-girl-letra-2">Chica líquida</a><a href="#liquid-girl-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/liquid-girl-letra.txt" download>Descargar solo letra</a><a href="letras/liquid-girl-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/LIQUID%20GIRL.PPT" download>Original · LIQUID GIRL.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><p class="note">La versión con acordes corresponde al documento inglés.</p><section class="version-block" id="liquid-girl-letra"><h3>Solo letra</h3><h4 id="liquid-girl-letra-1"><span lang="en">Liquid Girl</span><small>Inglés</small></h4><pre lang="en">Hello, liquid girl !
 Flow forever around my head
@@ -3510,6 +3766,8 @@ SOL                             SI- (LA DO#-)
 I WANNA DROWN IN YOU... ,
 SOL                              SI- (LA DO#-)
 LIQUID GIRL !</pre></section><p class="back"><a href="#liquid-girl">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-860401" class="track"><details><summary><span>Little Umbrella</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/860401/little-umbrella">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
 <article id="lluvia" class="track"><details><summary><span>Lluvia</span><small>ES</small></summary>
 <div class="jump"><a href="#lluvia-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/lluvia-letra.txt" download>Descargar solo letra</a><a href="letras/lluvia-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/X.HTM" download>Original · X.HTM</a><a href="originales/LLUVIA.PPT" download>Original · LLUVIA.PPT</a></div><p class="note">Los acordes del PPT están agrupados por sección; no se ha atribuido una posición a cada sílaba.</p><section class="version-block" id="lluvia-letra"><h3>Solo letra</h3><pre lang="es">La lluvia ha venido, salgo a buscarla,
 pierdo el sentido, caigo del puente,
@@ -3618,6 +3876,10 @@ estribillos: do si- mi re sol mi
 cambio1: do#- re#- si la
                      si- do#- la sol
 cambio2: do mi do mi la</pre></section><p class="back"><a href="#lluvia">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81081" class="track"><details><summary><span>Louis</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81081/louis">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81083" class="track"><details><summary><span>Manifiesto de Ombligos Unidos</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81083/manifiesto-de-ombligos-unidos">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
 <article id="marioneta" class="track"><details><summary><span>Marioneta</span><small>ES</small></summary>
 <div class="versions"><a href="letras/marioneta-letra.txt" download>Descargar solo letra</a><a href="originales/MARION2.PPT" download>Original · MARION2.PPT</a></div><p class="credits">Stidiek.</p><section class="version-block" id="marioneta-letra"><h3>Solo letra</h3><pre lang="es">Estas cuerdas de las que
 pende mi cuerpo
@@ -3686,6 +3948,10 @@ Me quedaré dormido pensando
 que todo lo que hay que hacer es soñar
 vivir entre páginas en blanco
 tocar canciones equivocadas</pre></section><p class="back"><a href="#me-quede-dormido">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1626996" class="track"><details><summary><span>Meditestrange</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1626996/meditestrange">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 01:34 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81757" class="track"><details><summary><span>Melodía sobre armónicos</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81757/melodia-sobre-armonicos">Escuchar en Jamendo</a><a href="#album-7507">Álbum · Un planeta menos</a></div><p class="credits">Instrumental · Un planeta menos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7507">Volver al álbum ↑</a></p></details></article>
 <article id="mi-herida-con-forma-de-sonrisa" class="track"><details><summary><span>Mi herida con forma de sonrisa</span><small>ES</small></summary>
 <div class="versions"><a href="letras/mi-herida-con-forma-de-sonrisa-letra.txt" download>Descargar solo letra</a><a href="originales/STIDI.DOC" download>Original · STIDI.DOC</a></div><p class="note">Transcripción del documento original STIDI.DOC. Se conservan las palabras y la puntuación del texto recuperado.</p><section class="version-block" id="mi-herida-con-forma-de-sonrisa-letra"><h3>Solo letra</h3><pre lang="es">Mi herida con forma de sonrisa es sólo otra parte de mi gigante disfraz contra el miedo.
 Me hace esconderme tanto que a veces hasta me pierdo, y estoy tan acostumbrado a la oscuridad, que mis ojos ya no pueden ver, (ni quiero que vean mis ojos los otros).
@@ -3957,6 +4223,26 @@ Zenbat zabor zentzugabe!
 Daukagun denbora guztia
  alferrik galdutako denbora da.</pre>
 </section><p class="back"><a href="#nacimiento-de-un-villano">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81797" class="track"><details><summary><span>Náufragos Frío</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81797/naufragos-frio">Escuchar en Jamendo</a><a href="#album-7510">Álbum · Náufragos</a></div><p class="credits">Instrumental · Náufragos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7510">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81795" class="track"><details><summary><span>Náufragos Hoguera</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81795/naufragos-hoguera">Escuchar en Jamendo</a><a href="#album-7510">Álbum · Náufragos</a></div><p class="credits">Instrumental · Náufragos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7510">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81792" class="track"><details><summary><span>Náufragos I</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81792/naufragos-i">Escuchar en Jamendo</a><a href="#album-7510">Álbum · Náufragos</a></div><p class="credits">Instrumental · Náufragos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7510">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81793" class="track"><details><summary><span>Náufragos II</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81793/naufragos-ii">Escuchar en Jamendo</a><a href="#album-7510">Álbum · Náufragos</a></div><p class="credits">Instrumental · Náufragos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7510">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81794" class="track"><details><summary><span>Náufragos Meditación</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81794/naufragos-meditacion">Escuchar en Jamendo</a><a href="#album-7510">Álbum · Náufragos</a></div><p class="credits">Instrumental · Náufragos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7510">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81796" class="track"><details><summary><span>Náufragos Pesca</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81796/naufragos-pesca">Escuchar en Jamendo</a><a href="#album-7510">Álbum · Náufragos</a></div><p class="credits">Instrumental · Náufragos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7510">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81798" class="track"><details><summary><span>Náufragos Piedras</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81798/naufragos-piedras">Escuchar en Jamendo</a><a href="#album-7510">Álbum · Náufragos</a></div><p class="credits">Instrumental · Náufragos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7510">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2208583" class="track"><details><summary><span>Negro</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2208583/negro">Escuchar en Jamendo</a></div><p class="credits">Con voz · 08:08 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2140240" class="track"><details><summary><span>Ni pueblo, ni especie elegida</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2140240/ni-pueblo-ni-especie-elegida">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 01:46 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81712" class="track"><details><summary><span>No</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81712/no">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
 <article id="advice" class="track"><details><summary><span>No Advice / No quiero consejos</span><small>EN · ES</small></summary>
 <div class="jump"><a href="#advice-letra-en">Inglés</a><a href="#advice-letra-es">Castellano</a></div><div class="versions"><a href="letras/advice-letra.txt" download>Descargar solo letra</a><a href="originales/ADVICE.PPT" download>Original · ADVICE.PPT</a></div><section class="version-block" id="advice-letra"><h3>Solo letra</h3><h4 id="advice-letra-en"><span lang="en">No Advice</span><small>Inglés</small></h4><pre lang="en">I find it no easy
 I just find no reason
@@ -4024,6 +4310,9 @@ No me hables más, no quiero consejos.
 ¡Aléjate de mi, quiero verte lejos!
 ...Y todo lo que tengo son ideas girando...</pre>
 </section><p class="back"><a href="#advice">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2234228" class="track"><details><summary><span>No hay corazón</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2234228/no-hay-corazon">Escuchar en Jamendo</a></div><p class="credits">Con voz · 04:50 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="nora-joan-dira" class="track"><details><summary><span>Nora joan dira</span><small>Letra pendiente</small></summary><div class="versions"><a href="https://www.last.fm/es/music/Stidiek/_/Nora+joan+dira">Referencia en Last.fm</a></div><p class="note">Comparte música con «Horas muertas». Su letra en euskera tiene contenido independiente. Grabaciones vocal e instrumental localizadas. Letra pendiente.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="https://github.com/jiriartem/Stidiek_Music_Lyrics/blob/main/Stidiek_Se_busca.md">Seguimiento</a></p></details></article>
 <article id="nota-para-su-pistola" class="track"><details><summary><span>Nota para su pistola / Bizarre Note to Her Gun</span><small>ES</small></summary>
 <div class="versions"><a href="letras/nota-para-su-pistola-letra.txt" download>Descargar solo letra</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><p class="note">Versión castellana con pasajes en inglés. Stidiek confirma su relación con «Bizarre Note to Her Gun», cuya letra inglesa completa está pendiente de localizar. El original incluye una cita atribuida a Ray Bradbury.</p><section class="version-block" id="nota-para-su-pistola-letra"><h3>Solo letra</h3><pre lang="es">Aún no he comprendido
 porqué tuve que irme de allí.
@@ -4068,6 +4357,12 @@ ver desde el asiento de atrás.
 the only one I am reluctant to leave behind'
 
 'Why we all are here?'</pre></section><p class="back"><a href="#nota-para-su-pistola">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1760399" class="track"><details><summary><span>Nubes - Live @ Corte Inglés</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1760399/nubes-live-corte-ingles">Escuchar en Jamendo</a></div><p class="credits">Con voz · 04:15 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2066789" class="track"><details><summary><span>Nunca (de Teresa Ramos)</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos">Escuchar en Jamendo</a></div><p class="credits">Con voz · 02:58 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-2209180" class="track"><details><summary><span>Olagarro txikiena (Antiheroica)</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2209180/olagarro-txikiena-antiheroica">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 09:57 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="pecados-verano" class="track"><details><summary><span>Pecados que trae el verano / Summer wind</span><small>ES · EN</small></summary>
 <div class="versions"><a href="letras/pecados-verano-letra.txt" download>Descargar solo letra</a><a href="originales/X.HTM" download>Original · X.HTM</a><a href="originales/VERANO.HTM" download>Original · VERANO.HTM</a><a href="letras/pecados-verano-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/SW.PPT" download>Original · SW.PPT</a></div><p class="credits">Letra inglesa de Luisfe Pérez. Versiones de la misma canción confirmadas por Stidiek.</p><section class="version-block" id="pecados-verano-letra"><h3>Solo letra</h3><pre lang="es">Es la última vez
 que dejo a tu voz
@@ -4383,6 +4678,24 @@ Si Mi Fa Mi (2X)
 Fa Mi... 
 (mantener
  o virguerías k se ocurran)</pre></section><p class="back"><a href="#piel">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81076" class="track"><details><summary><span>Piojoxepadas I</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81076/piojoxepadas-i">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81077" class="track"><details><summary><span>Piojoxepadas II</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81077/piojoxepadas-ii">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81075" class="track"><details><summary><span>Pixel</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81075/pixel">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2184714" class="track"><details><summary><span>Poesías</span><small>Spoken word · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2184714/poesias">Escuchar en Jamendo</a><a href="#album-571993">Álbum · (2)</a></div><p class="credits">Spoken word · (2)</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-571993">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81085" class="track"><details><summary><span>Premoniciones</span><small>Recitado con música · texto pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81085/premoniciones">Escuchar en Jamendo</a><a href="#album-7426">Álbum · InVerso Troupe</a></div><p class="credits">Recitado con música · InVerso Troupe</p><p class="note">Texto recitado pendiente de recuperar para el cancionero.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7426">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-91822" class="track"><details><summary><span>Princesa (instrumental)</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/91822/princesa-instrumental">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2191739" class="track"><details><summary><span>Réquiem a los infinitos</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2191739/requiem-a-los-infinitos">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 03:57 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81758" class="track"><details><summary><span>Retorno</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81758/retorno">Escuchar en Jamendo</a><a href="#album-7507">Álbum · Un planeta menos</a></div><p class="credits">Instrumental · Un planeta menos</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7507">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2234294" class="track"><details><summary><span>Retorno (Theremin mix)</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2234294/retorno-theremin-mix">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 03:30 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="s" class="track"><details><summary><span>S</span><small>ES</small></summary>
 <div class="jump"><a href="#s-letra-1">Versión D.I.C.E.</a><a href="#s-letra-2">Versión S.PPT</a><a href="#s-letra-3">Versión SS.PPT</a></div><div class="versions"><a href="letras/s-letra.txt" download>Descargar solo letra</a><a href="originales/X.HTM" download>Original · X.HTM</a><a href="originales/S.PPT" download>Original · S.PPT</a><a href="originales/SS.PPT" download>Original · SS.PPT</a></div><p class="note">Las tres variantes de letra se conservan según confirmación de Stidiek.</p><section class="version-block" id="s-letra"><h3>Solo letra</h3><h4 id="s-letra-1"><span lang="es">Versión D.I.C.E.</span><small>Castellano</small></h4><pre lang="es">Quiero... poder decir
 que todo no es tan frío.
@@ -4516,6 +4829,32 @@ De invierno un viejo olvido
 Todo cubierto de hielo
 Espero, un tiempo,
 Espero un tiempo nuevo.</pre></section><p class="back"><a href="#s">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-91824" class="track"><details><summary><span>Sadness locked in a song</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/91824/sadness-locked-in-a-song">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2169132" class="track"><details><summary><span>Sadness unlocked</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2169132/sadness-unlocked">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 01:55 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1039744" class="track"><details><summary><span>Shooting star dandelion · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039744/shooting-star-dandelion">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-91823" class="track"><details><summary><span>Shooting star dandelion · Feelms</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/91823/shooting-star-dandelion">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-862369" class="track"><details><summary><span>Shuffle Along</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/862369/shuffle-along">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1039732" class="track"><details><summary><span>Sinking Sheeps</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039732/sinking-sheeps">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1039733" class="track"><details><summary><span>Smokin Love</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039733/smokin-love">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81709" class="track"><details><summary><span>Smoking Love</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81709/smoking-love">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-2208585" class="track"><details><summary><span>Taxi</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/2208585/taxi">Escuchar en Jamendo</a></div><p class="credits">Con voz · 04:31 · Single</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81706" class="track"><details><summary><span>The Bad Begins</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81706/the-bad-begins">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1039735" class="track"><details><summary><span>The end of the word · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039735/the-end-of-the-word">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-862810" class="track"><details><summary><span>The end of the word · Esa and other sea tracks</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/862810/the-end-of-the-word">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81710" class="track"><details><summary><span>The Smoke Can't Be Locked</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81710/the-smoke-can-t-be-locked">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
 <article id="tumbleweeds-revisada" class="track"><details><summary><span>Tumbleweeds</span><small>ES</small></summary>
 <div class="jump"><a href="#tumbleweeds-revisada-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/tumbleweeds-revisada-letra.txt" download>Descargar solo letra</a><a href="letras/tumbleweeds-revisada-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a></div><section class="version-block" id="tumbleweeds-revisada-letra"><h3>Solo letra</h3><pre lang="es">Éramos pequeñas ramas
  en los juegos de algún niño
@@ -4593,7 +4932,7 @@ Aquí tienes este pico,
 Puente (fuerte): C A (4x) bis</pre>
 </section><p class="back"><a href="#tumbleweeds-revisada">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="dia-frio" class="track"><details><summary><span>Un día frío</span><small>ES</small></summary>
-<div class="jump"><a href="#dia-frio-letra-dice">Versión D.I.C.E.</a></div><div class="versions"><a href="letras/dia-frio-letra.txt" download>Descargar solo letra</a><a href="originales/DIAFRIO.PPT" download>Original · DIAFRIO.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a></div><section class="version-block" id="dia-frio-letra"><h3>Solo letra</h3><pre lang="es">El frío me ha hecho acercarme a ti
+<div class="jump"><a href="#dia-frio-letra-dice">Versión D.I.C.E.</a></div><div class="versions"><a href="letras/dia-frio-letra.txt" download>Descargar solo letra</a><a href="originales/DIAFRIO.PPT" download>Original · DIAFRIO.PPT</a><a href="originales/X.HTM" download>Original · X.HTM</a><a href="https://www.jamendo.com/track/2236446/un-dia-frio">Escuchar en Jamendo · Un día frío</a></div><section class="version-block" id="dia-frio-letra"><h3>Solo letra</h3><pre lang="es">El frío me ha hecho acercarme a ti
 Tú sigues leyendo sin fijarte en mi
 Tu mano pasa una página
 cada vez que la mía
@@ -4652,6 +4991,10 @@ Como nieve, espero sin prisa la primera caricia que me haga recordar...
 
 ...que, una vez, nos abrazamos tan fuerte los dos
 que no supe decir cuál de nosotros era yo... y cuál eras tú...</pre></section><p class="back"><a href="#dia-frio">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81755" class="track"><details><summary><span>Un planeta menos</span><small>Letra pendiente</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81755/un-planeta-menos">Escuchar en Jamendo</a><a href="#album-7507">Álbum · Un planeta menos</a></div><p class="credits">Con voz · Un planeta menos</p><p class="note">Canción con voz. Letra pendiente de recuperar.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7507">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1952592" class="track"><details><summary><span>Urederra</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1952592/urederra">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 02:06 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 <article id="vivir-en-mi" class="track"><details><summary><span>Vivir en mí</span><small>ES</small></summary>
 <div class="jump"><a href="#vivir-en-mi-extras">Ver letra con acordes y notas</a></div><div class="versions"><a href="letras/vivir-en-mi-letra.txt" download>Descargar solo letra</a><a href="letras/vivir-en-mi-letra-con-acordes.txt" download>Descargar letra con acordes y notas</a><a href="originales/Vivir%20en%20ti%202006.DOC" download>Original · Vivir en ti 2006.DOC</a></div><p class="note">Stidiek confirma dos versiones similares que cambian de persona. El original disponible lleva «Vivir en mi» en su encabezado; falta localizar la letra de «Vivir en ti».</p><section class="version-block" id="vivir-en-mi-letra"><h3>Solo letra</h3><pre lang="es">Antes de que todo acabe
 deberías empezar
@@ -4731,6 +5074,14 @@ Tienes que olvidarte de todo / y acordarte de sentir /
   solo tienes que sentir /
 
  (la sol#- re#- re) (la do fa#- si re- sol fa#-)</pre></section><p class="back"><a href="#vivir-en-mi">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-81713" class="track"><details><summary><span>Wendy</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81713/wendy">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1039742" class="track"><details><summary><span>Words falling · 88 Keys Not To Write Words</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1039742/words-falling">Escuchar en Jamendo</a><a href="#album-122492">Álbum · 88 Keys Not To Write Words</a></div><p class="credits">Instrumental · 88 Keys Not To Write Words</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-122492">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-862345" class="track"><details><summary><span>Words falling · Esa and other sea tracks</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/862345/words-falling">Escuchar en Jamendo</a><a href="#album-101043">Álbum · Esa and other sea tracks</a></div><p class="credits">Instrumental · Esa and other sea tracks</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-101043">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-81714" class="track"><details><summary><span>You've Made Your Bad (Now You'll Have To Lie In It)</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/81714/you-ve-made-your-bad-now-you-ll-have-to-lie-in-it">Escuchar en Jamendo</a><a href="#album-7500">Álbum · Bad City</a></div><p class="credits">Instrumental · Bad City</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-7500">Volver al álbum ↑</a></p></details></article>
 <article id="go-away" class="track"><details><summary><span>Zabaldika's mistake</span><small>EN</small></summary>
 <div class="jump"><a href="#go-away-extras">Ver letra e indicaciones</a></div><div class="versions"><a href="letras/go-away-letra.txt" download>Descargar solo letra</a><a href="letras/go-away-letra-con-acordes.txt" download>Descargar letra e indicaciones</a><a href="originales/MISTAKE.PPT" download>Original · MISTAKE.PPT</a></div><section class="version-block" id="go-away-letra"><h3>Solo letra</h3><pre lang="en">If you don’t know me
 shut up
@@ -4828,6 +5179,12 @@ YOU
 MAYBE FUNNY
 EVERYTHING?</pre>
 </section><p class="back"><a href="#go-away">Inicio de la canción ↑</a><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-1763477" class="track"><details><summary><span>Zerhotz</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1763477/zerhotz">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 03:43 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
+<article id="jamendo-91825" class="track"><details><summary><span>Zig Zag</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/91825/zig-zag">Escuchar en Jamendo</a><a href="#album-9025">Álbum · Feelms</a></div><p class="credits">Instrumental · Feelms</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a><a href="#album-9025">Volver al álbum ↑</a></p></details></article>
+<article id="jamendo-1767659" class="track"><details><summary><span>ZityZen</span><small>Instrumental</small></summary>
+<div class="versions"><a href="https://www.jamendo.com/track/1767659/zityzen">Escuchar en Jamendo</a></div><p class="credits">Instrumental · 02:20 · Single</p><p class="note">Grabación instrumental confirmada por Stidiek.</p><p class="back"><a href="#indice">Volver al índice ↑</a></p></details></article>
 </section>
 <section class="panel">
 <h2>Poesía y textos</h2>
@@ -4838,7 +5195,7 @@ EVERYTHING?</pre>
 <script>
 function openTrack(hash) {
   const target = document.getElementById(hash.slice(1));
-  const article = target?.closest('article.track');
+  const article = target?.closest('article.track, article.album');
   if (!article) return;
   article.querySelector('details').open = true;
   target.scrollIntoView({block: 'start'});
@@ -4849,5 +5206,25 @@ document.addEventListener('click', event => {
   if (link && link.hash === location.hash) openTrack(link.hash);
 });
 openTrack(location.hash);
+const search = document.getElementById('buscar-indice');
+const filter = document.getElementById('filtrar-indice');
+const result = document.getElementById('indice-resultado');
+const indexItems = Array.from(document.querySelectorAll('#indice li[data-category]'));
+function normalizeTitle(value) {
+  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
+}
+function filterIndex() {
+  const query = normalizeTitle(search.value.trim());
+  let visible = 0;
+  for (const item of indexItems) {
+    const matchesTitle = normalizeTitle(item.dataset.title).includes(query);
+    const matchesCategory = filter.value === 'todas' || item.dataset.category === filter.value;
+    item.hidden = !(matchesTitle && matchesCategory);
+    if (!item.hidden) visible++;
+  }
+  result.textContent = visible + (visible === 1 ? ' entrada' : ' entradas') + ' de ' + indexItems.length;
+}
+search.addEventListener('input', filterIndex);
+filter.addEventListener('change', filterIndex);
 </script>
 </body></html>

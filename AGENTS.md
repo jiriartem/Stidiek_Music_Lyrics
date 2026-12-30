@@ -44,3 +44,5 @@ Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha 
 - «Hitz batzuk»: letra y música de Aitor Sánchez / José Luis Iriarte, con colaboración de Raúl Muñoz.
 - Los PowerPoint históricos empleaban bloques superpuestos para los acordes. Coteja su posición con una vista estática si es recuperable y conserva el original. Si solo se puede extraer el contenido, indica que la alineación queda pendiente.
 - «Horas muertas» y «Nora joan dira» comparten música, pero sus letras tienen contenido e idioma diferentes. Conserva dos fichas independientes y anota la relación musical en ambas.
+- El índice musical incluye las fichas con letra y las grabaciones identificadas, incluso si su letra o texto queda pendiente. Mantén identificadores de Jamendo distintos para las grabaciones que aparecen en varias publicaciones y enlaza las fichas existentes cuando corresponda a la misma obra.
+- Conserva las secciones de álbumes y la clasificación de instrumentales, voz, recitado y casos pendientes de verificar. Actualiza el índice, los enlaces de álbum y el catálogo musical al clasificar nuevas grabaciones.

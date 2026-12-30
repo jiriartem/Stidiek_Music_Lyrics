@@ -1,8 +1,8 @@
 # Stidiek Music Lyrics
 
-[Leer el cancionero](https://jiriartem.github.io/Stidiek_Music_Lyrics/) · 42 canciones en castellano, euskera e inglés.
+[Leer el cancionero](https://jiriartem.github.io/Stidiek_Music_Lyrics/) · 155 entradas: 42 fichas con letra, grabaciones de Jamendo y canciones pendientes de recuperar.
 
-La web se publica directamente desde la raíz de `main` con GitHub Pages. El HTML contiene las letras completas. Cada ficha permite descargar los textos de [letras](letras/) en UTF-8. Las fuentes recuperadas disponibles se pueden descargar desde [originales](originales/). Los identificadores y las rutas de descarga son estables aunque cambie el título.
+La web se publica directamente desde la raíz de `main` con GitHub Pages. El HTML contiene las letras recuperadas y un índice alfabético que incluye las grabaciones instrumentales, recitadas y con voz. Las fichas con texto pendiente indican su estado. Los álbumes enlazan a las fichas de sus pistas. Cada ficha permite descargar los textos de [letras](letras/) en UTF-8. Las fuentes recuperadas disponibles se pueden descargar desde [originales](originales/). Los identificadores y las rutas de descarga son estables aunque cambie el título.
 
 ## Criterios de edición
 
