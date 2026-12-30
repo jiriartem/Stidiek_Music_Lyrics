@@ -8,7 +8,7 @@
 
 ## Estado del inventario
 
-Se han recorrido los 11 álbumes y la lista de singles hasta el final. **113 grabaciones catalogadas** (73 pistas de álbumes y 40 singles); **69 instrumentales confirmadas por Stidiek**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. Las etiquetas de Jamendo aportan indicios; la clasificación probable queda marcada explícitamente.
+Se han recorrido los 11 álbumes y la lista de singles hasta el final. **113 grabaciones catalogadas** (73 pistas de álbumes y 40 singles); **73 instrumentales confirmadas por Stidiek**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. Consulta la [lista de instrumentales](Instrumentales.md).
 
 En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son instrumentales. Si aparece una versión cantada en francés vinculada al proyecto, su letra es de Stéphane Deprost. Las dos pistas de título idéntico «Código deontológico» conservan sus identificadores individuales: el autor confirma que una es instrumental y las etiquetas apuntan a 2128845, pendiente de verificar.
 
@@ -27,10 +27,10 @@ En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son ins
 
 | Pista | Clasificación |
 | --- | --- |
-| [(2)](https://www.jamendo.com/track/2184717/2) | Pendiente de confirmar |
+| [(2)](https://www.jamendo.com/track/2184717/2) | Instrumental |
 | [Cuando la sirena canta desde otro puerto](https://www.jamendo.com/track/2184715/cuando-la-sirena-canta-desde-otro-puerto) | Cantada |
-| [Poesías](https://www.jamendo.com/track/2184714/poesias) | Recitado probable (etiqueta spokenword) |
-| [La estrella fugaz que me pedía deseos](https://www.jamendo.com/track/2184716/la-estrella-fugaz-que-me-pedia-deseos) | Pendiente de confirmar |
+| [Poesías](https://www.jamendo.com/track/2184714/poesias) | Spoken word |
+| [La estrella fugaz que me pedía deseos](https://www.jamendo.com/track/2184716/la-estrella-fugaz-que-me-pedia-deseos) | Instrumental |
 
 ### Código Deontológico (De Isabel Hualde) (2023)
 [Ficha del álbum](https://www.jamendo.com/album/547113/codigo-deontologico-de-isabel-hualde)
@@ -159,44 +159,44 @@ En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son ins
 | --- | --- | --- |
 | [Galaxiaplanism](https://www.jamendo.com/track/2361738/galaxiaplanism) | 03:39 | Instrumental |
 | [Intsektuak mundu mailako greba baten ametsetan](https://www.jamendo.com/track/2332811/intsektuak-mundu-mailako-greba-baten-ametsetan) | 04:45 | Instrumental |
-| [Un día frío](https://www.jamendo.com/track/2236446/un-dia-frio) | 04:21 | Letra disponible en el cancionero; grabación por confirmar |
-| [Blue Winter](https://www.jamendo.com/track/2236445/blue-winter) | 03:30 | Letra disponible en el cancionero; grabación por confirmar |
+| [Un día frío](https://www.jamendo.com/track/2236446/un-dia-frio) | 04:21 | Con voz |
+| [Blue Winter](https://www.jamendo.com/track/2236445/blue-winter) | 03:30 | Con voz |
 | [Retorno (Theremin mix)](https://www.jamendo.com/track/2234294/retorno-theremin-mix) | 03:30 | Instrumental |
-| [No hay corazón](https://www.jamendo.com/track/2234228/no-hay-corazon) | 04:50 | Pendiente de confirmar |
-| [Desenredarse](https://www.jamendo.com/track/2223762/desenredarse) | 02:29 | Pendiente de confirmar |
+| [No hay corazón](https://www.jamendo.com/track/2234228/no-hay-corazon) | 04:50 | Con voz |
+| [Desenredarse](https://www.jamendo.com/track/2223762/desenredarse) | 02:29 | Con voz |
 | [Olagarro txikiena (Antiheroica)](https://www.jamendo.com/track/2209180/olagarro-txikiena-antiheroica) | 09:57 | Instrumental |
-| [A través de mi](https://www.jamendo.com/track/2208592/a-traves-de-mi) | 03:07 | Pendiente de confirmar |
-| [En blanco](https://www.jamendo.com/track/2208590/en-blanco) | 03:15 | Letra disponible en el cancionero; grabación por confirmar |
-| [Excluido](https://www.jamendo.com/track/2208588/excluido) | 03:36 | Pendiente de confirmar |
-| [Taxi](https://www.jamendo.com/track/2208585/taxi) | 04:31 | Pendiente de confirmar |
-| [Negro](https://www.jamendo.com/track/2208583/negro) | 08:08 | Pendiente de confirmar |
+| [A través de mi](https://www.jamendo.com/track/2208592/a-traves-de-mi) | 03:07 | Instrumental |
+| [En blanco](https://www.jamendo.com/track/2208590/en-blanco) | 03:15 | Con voz |
+| [Excluido](https://www.jamendo.com/track/2208588/excluido) | 03:36 | Con voz |
+| [Taxi](https://www.jamendo.com/track/2208585/taxi) | 04:31 | Con voz |
+| [Negro](https://www.jamendo.com/track/2208583/negro) | 08:08 | Con voz |
 | [Réquiem a los infinitos](https://www.jamendo.com/track/2191739/requiem-a-los-infinitos) | 03:57 | Instrumental |
-| [Hoy no voy a despertarme](https://www.jamendo.com/track/2179739/hoy-no-voy-a-despertarme) | 03:43 | Pendiente de confirmar |
+| [Hoy no voy a despertarme](https://www.jamendo.com/track/2179739/hoy-no-voy-a-despertarme) | 03:43 | Con voz |
 | [Sadness unlocked](https://www.jamendo.com/track/2169132/sadness-unlocked) | 01:55 | Instrumental |
-| [Ni pueblo, ni especie elegida](https://www.jamendo.com/track/2140240/ni-pueblo-ni-especie-elegida) | 01:46 | Pendiente de confirmar |
-| [Aire en el sistema solar](https://www.jamendo.com/track/2132311/aire-en-el-sistema-solar) | 02:11 | Pendiente de confirmar |
-| [Flor ruidosa](https://www.jamendo.com/track/2128984/flor-ruidosa) | 02:46 | Pendiente de confirmar |
+| [Ni pueblo, ni especie elegida](https://www.jamendo.com/track/2140240/ni-pueblo-ni-especie-elegida) | 01:46 | Instrumental |
+| [Aire en el sistema solar](https://www.jamendo.com/track/2132311/aire-en-el-sistema-solar) | 02:11 | Con voz |
+| [Flor ruidosa](https://www.jamendo.com/track/2128984/flor-ruidosa) | 02:46 | Con voz |
 | [Desberdinek Arteko Antolaketa II - BI (Clean Mix)](https://www.jamendo.com/track/2128857/desberdinek-arteko-antolaketa-ii-bi-clean-mix) | 01:11 | Instrumental |
-| [Basati baten jaiotza](https://www.jamendo.com/track/2127768/basati-baten-jaiotza) | 02:54 | Pendiente de confirmar |
-| [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos) | 02:58 | Obra con letra de Teresa Ramos; grabación por confirmar |
+| [Basati baten jaiotza](https://www.jamendo.com/track/2127768/basati-baten-jaiotza) | 02:54 | Con voz |
+| [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos) | 02:58 | Con voz |
 | [Desberdinek Arteko Antolaketa II](https://www.jamendo.com/track/2061815/desberdinek-arteko-antolaketa-ii) | 01:11 | Instrumental |
 | [Código deontológico (Del poemario de Isabel Hualde)](https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde) | 02:34 | Recitado (etiqueta spokenword) |
-| [Inventario (A Nati Goñi Idoate) 2023](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023) | 02:57 | Obra con letra de Socorro Latasa; grabación por confirmar |
-| [Habia hutsena hirian](https://www.jamendo.com/track/2018701/habia-hutsena-hirian) | 02:20 | Pendiente de confirmar |
-| [El Pozo (Iosu Moracho Cortés)](https://www.jamendo.com/track/2004387/el-pozo-iosu-moracho-cortes) | 03:31 | Obra con letra de Iosu Moracho; grabación por confirmar |
+| [Inventario (A Nati Goñi Idoate) 2023](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023) | 02:57 | Con voz |
+| [Habia hutsena hirian](https://www.jamendo.com/track/2018701/habia-hutsena-hirian) | 02:20 | Con voz |
+| [El Pozo (Iosu Moracho Cortés)](https://www.jamendo.com/track/2004387/el-pozo-iosu-moracho-cortes) | 03:31 | Con voz |
 | [Urederra](https://www.jamendo.com/track/1952592/urederra) | 02:06 | Instrumental |
 | [Ching Shih](https://www.jamendo.com/track/1911343/ching-shih) | 03:44 | Instrumental |
 | [Giotto](https://www.jamendo.com/track/1890774/giotto) | 02:00 | Instrumental |
 | [ZityZen](https://www.jamendo.com/track/1767659/zityzen) | 02:20 | Instrumental |
 | [Zerhotz](https://www.jamendo.com/track/1763477/zerhotz) | 03:43 | Instrumental |
-| [Nubes - Live @ Corte Inglés](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) | 04:15 | Pendiente de confirmar |
+| [Nubes - Live @ Corte Inglés](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) | 04:15 | Con voz |
 | [Desberdinek Arteko Antolaketa](https://www.jamendo.com/track/1708558/desberdinek-arteko-antolaketa) | 08:58 | Instrumental |
 | [Antigravitatearen Erreinua](https://www.jamendo.com/track/1708553/antigravitatearen-erreinua) | 05:28 | Instrumental |
 | [Autoportrait Anonyme](https://www.jamendo.com/track/1633314/autoportrait-anonyme) | 03:16 | Instrumental |
 | [Meditestrange](https://www.jamendo.com/track/1626996/meditestrange) | 01:34 | Instrumental |
-| [Isabel Hualde. Reconstrucciones. Campo de refugiados](https://www.jamendo.com/track/1437733/isabel-hualde-reconstrucciones-campo-de-refugiados) | 01:01 | Recitado (etiqueta spokenword) |
-| [Isabel Hualde. Reconstrucciones. Caparazones](https://www.jamendo.com/track/1437734/isabel-hualde-reconstrucciones-caparazones) | 01:05 | Recitado (etiqueta spokenword) |
-| [Mismo](https://www.jamendo.com/track/1378824/mismo) | 02:39 | Pendiente de confirmar |
+| [Isabel Hualde. Reconstrucciones. Campo de refugiados](https://www.jamendo.com/track/1437733/isabel-hualde-reconstrucciones-campo-de-refugiados) | 01:01 | Recitado sin música |
+| [Isabel Hualde. Reconstrucciones. Caparazones](https://www.jamendo.com/track/1437734/isabel-hualde-reconstrucciones-caparazones) | 01:05 | Recitado sin música |
+| [Mismo](https://www.jamendo.com/track/1378824/mismo) | 02:39 | Con voz |
 
 ## Pistas útiles para el cancionero
 
