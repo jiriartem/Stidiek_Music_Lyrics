@@ -163,3 +163,10 @@ La búsqueda inicial por título en Drive y correo se ha complementado con la re
 El archivo original `X.HTM` contiene 18 entradas. Se incorporaron a fichas nuevas o existentes las letras correspondientes, incluidas las versiones D.I.C.E. de «Amigos atrás», «En blanco», «Ideas desde las estrellas» y «Un día frío». El autor confirma que «Villancico» es la versión castellana de «After Christmas». Se conserva el original en el repositorio y se enlaza desde las fichas.
 
 El archivo local `RUPERTC.PPT` confirma títulos de repertorio: «El simulador de sueño», «Las horas y yo», «Mi herida con forma de sonrisa», «Decisión», «Fuera» y «Reflejos». También contiene «Recus» y «En silencio», posibles pistas de «Rexur» y «Silently» pendientes de confirmación. El repertorio es una lista de títulos; las letras quedan pendientes donde no existen ya en otras fuentes.
+
+## Decisiones sobre los PowerPoint históricos
+
+- «Summer wind» es la versión inglesa de «Pecados que trae el verano». La letra inglesa tiene crédito de Luisfe Pérez. El archivo `SW.PPT` conserva acordes y alineación original.
+- «Hitz batzuk» tiene letra de Aitor Sánchez y José Luis Iriarte. La música corresponde a ambos, con Raúl Muñoz como colaborador.
+- `IRELAND.PPT` contiene «Ireland’s songs» y el fragmento «To send a tear». La autoría de la letra queda pendiente de confirmar, posiblemente Raúl Muñoz.
+- Los PowerPoint antiguos usan bloques superpuestos para colocar acordes sobre el texto. Para las próximas fichas se conservará una versión limpia y otra monoespaciada, y se consultará el original visual cuando la posición sea relevante.
