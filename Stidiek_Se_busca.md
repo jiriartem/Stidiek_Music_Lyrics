@@ -52,7 +52,7 @@
 | 45 | Leaving | — | — | Hay una versión en castellano con letra totalmente distinta. Localizar y conservar ambos textos por separado. |
 | 46 | Crisis | — | — | Localizar la letra. Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. Se solicitará foto de la letra impresa. |
 | 47 | Nómada | — | — | Buscar también sin tilde. |
-| 48 | [What We Must Overcome / Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender) | — | — | Last.fm identifica What We Must Overcome como versión temprana de Trascender. Stidiek confirma Trascender como canción con voz. Localizar y cotejar ambas letras. |
+| 48 | [What We Must Overcome / Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender) | — | — | Last.fm identifica What We Must Overcome como versión temprana de Trascender. Publicada la letra castellana de Trascender. Falta localizar y cotejar la inglesa. |
 | 49 | [Following You, Comet / Ideas desde las estrellas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#comet) | Stidiek | — | Publicada en inglés y castellano. Probable coincidencia con «Following your comet» del dictado. |
 | 50 | Warning #1 | — | — | Título provisional. Confirmar la grafía, los asteriscos y si son varias obras. Ver el dictado literal debajo. |
 | 51 | Decisión | — | — | Buscar la letra. |
@@ -130,7 +130,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 45 | ☐ | ☐ | ☐ | Inglés ☐ · Castellano ☐ · Letras distintas. |
 | 46 | ☐ | ☐ | ☐ | Crisis Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. Se solicitará foto de la letra impresa. |
 | 47 | ☐ | ☐ | ☐ | Nómada / Nomada |
-| 48 | [Trascender.txt](https://drive.google.com/file/d/1bM36DBoh9CGk9n5bwcJgQeSXsl38il4q/view) y [Trascender2.txt](https://drive.google.com/file/d/1P1x2cvSlVchMk1riknoRivpbDG7EKbNf/view) (por cotejar) | ☐ | ☐ | PC: «What we must overcome» y «Trascender (WWMO)» MP3. Posible pareja de versiones. |
+| 48 | [Trascender.txt](https://drive.google.com/file/d/1bM36DBoh9CGk9n5bwcJgQeSXsl38il4q/view) y [Trascender2.txt](https://drive.google.com/file/d/1P1x2cvSlVchMk1riknoRivpbDG7EKbNf/view) (ambas copias coinciden; letra castellana publicada) | ☐ | ☐ | PC: «What we must overcome» y «Trascender (WWMO)» MP3. Posible pareja de versiones. |
 | 49 | [PDF](https://drive.google.com/file/d/1zAXGVmPja5oD_8GCqDHtotWLk9xL-Prf/view) | — | — | Ambas versiones en la web. |
 | 50 | ☐ | ☐ | ☐ | Warning · Confirmar título y signos. |
 | 51 | ☐ | ☐ | ☐ | Decisión |
@@ -186,7 +186,7 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf�
 ## Letras y textos pendientes identificados en Last.fm
 
 - [Escribes en el aire tu voz](https://jiriartem.github.io/Stidiek_Music_Lyrics/#escribes-en-el-aire-tu-voz).
-- [Habia hutsena hirian / La selva esmeralda se ha vuelto gris](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2018701), variantes de título confirmadas.
+- [Habia hutsena hirian / La selva esmeralda se ha vuelto gris](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2018701), variantes de título confirmadas. Publicadas las versiones en euskera y castellano del documento «Habi hutsena hirian - Ciudad verde esmeralda».
 - [No quiero](https://jiriartem.github.io/Stidiek_Music_Lyrics/#no-quiero), letra de Nerea Aguado. El autor confirma que corresponde al archivo de indicaciones musicales [«Quiero»](https://drive.google.com/file/d/1Jli2FQJMIH6fDB08zx53-R3CTiR8zZR8/view). Falta localizar la letra.
 - [Princesa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#princesa-recitada), spoken word de Luisfe Pérez.
 - [Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender), véase nº 48.
