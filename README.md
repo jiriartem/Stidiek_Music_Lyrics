@@ -14,4 +14,4 @@ Consulta las [normas completas de edición y búsqueda](AGENTS.md) y la [lista d
 - Cotejar cada línea con el documento original, incluidos los márgenes y columnas de los PDF. Palabras como «si», «la» y «do» también pueden ser parte del verso.
 - Conservar espacios y saltos de las tablaturas en letra monoespaciada. Cuando la posición sea dudosa, presentar los acordes por separado. En «Bapatean» falta confirmar su posición exacta.
 
-Esta edición cubre 40 fichas publicadas. Se conserva el cancionero histórico D.I.C.E. y se incorporan las variantes cotejadas de la carpeta local The little bee eater.
+Esta edición cubre 40 fichas publicadas. Se conserva el cancionero histórico D.I.C.E. (Destrucción interior para la creación exterior) y se incorporan las variantes cotejadas de la carpeta local The little bee eater.
