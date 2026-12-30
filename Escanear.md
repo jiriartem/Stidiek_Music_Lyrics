@@ -12,4 +12,4 @@ Cuando una hoja esté recuperada, marcar su casilla y registrar la fuente en Se 
 
 ## Siguiente tarea
 
-Catalogar las piezas instrumentales de Stidiek a partir de su archivo de Jamendo. Queda pendiente como una fase posterior, con contraste de títulos y versiones respecto al cancionero.
+Catalogar las piezas instrumentales de Stidiek a partir de su archivo de Jamendo. Fuentes y álbumes iniciales registrados en [Catálogo musical](Catalogo_musical.md); queda pendiente el contraste de títulos y versiones respecto al cancionero.

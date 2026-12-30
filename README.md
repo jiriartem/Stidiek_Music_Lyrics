@@ -15,3 +15,5 @@ Consulta las [normas completas de edición y búsqueda](AGENTS.md) y la [lista d
 - Conservar espacios y saltos de las tablaturas en letra monoespaciada. Cuando la posición sea dudosa, presentar los acordes por separado. En «Bapatean» falta confirmar su posición exacta.
 
 Esta edición cubre 42 fichas publicadas. Se conserva el cancionero histórico D.I.C.E. (Destrucción interior para la creación exterior) y se incorporan las variantes cotejadas de la carpeta local The little bee eater.
+
+Las fuentes del inventario de grabaciones se documentan en [Catálogo musical](Catalogo_musical.md).
