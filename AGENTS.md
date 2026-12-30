@@ -43,3 +43,4 @@ Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha 
 - «Summer wind» y «Pecados que trae el verano» comparten ficha. La letra inglesa es de Luisfe Pérez.
 - «Hitz batzuk»: letra y música de Aitor Sánchez / José Luis Iriarte, con colaboración de Raúl Muñoz.
 - Los PowerPoint históricos empleaban bloques superpuestos para los acordes. Coteja su posición con una vista estática si es recuperable y conserva el original. Si solo se puede extraer el contenido, indica que la alineación queda pendiente.
+- «Horas muertas» y «Nora joan dira» comparten música, pero sus letras tienen contenido e idioma diferentes. Conserva dos fichas independientes y anota la relación musical en ambas.

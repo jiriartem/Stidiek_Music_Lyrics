@@ -15,7 +15,7 @@
 | 08 | [Empatía](https://jiriartem.github.io/Stidiek_Music_Lyrics/#empatia) | Por confirmar | Por confirmar | Publicadas versiones de 2006 y 2015, con acordes y originales. |
 | 09 | Inventario | Socorro Latasa | Stidiek | Homenaje a Nati Goñi Idoate. Letra, partituras y grabación localizadas. Conservar la dedicatoria. |
 | 10 | Las cosas pequeñas | Puede ser instrumental | Por confirmar | Copia impresa localizada. Comprobar si contiene letra o solo música. |
-| 11 | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas) | — | — | Publicadas las dos versiones confirmadas por el autor. |
+| 11 | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas) | — | — | Publicadas las dos versiones confirmadas por el autor. Comparte música con «Nora joan dira». Son canciones independientes con letras de distinto contenido e idioma. |
 | 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Ya publicada. Posibles copias en papel y ordenador. Contar una sola vez. |
 | 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
 | 14 | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel) | — | — | Publicada con indicaciones musicales y DOC original. |
@@ -48,7 +48,7 @@
 | 41 | Silently | — | — | Pendiente de localizar. Se desconoce si hubo versión en castellano. |
 | 42 | Las horas y yo | — | — | Localizar la letra. Mantener separada de «Horas muertas» (nº 11). |
 | 43 | Las dos voces de mis dos botas | — | — | Título de la hoja impresa. También identificada como «Otras voces». Comparte hoja con la nº 53. En «Botas / Voces» ambas palabras aparecen entrelazadas. Transcripción exacta del dictado: `B V O O T C A E S`. Alternando las letras se leen BOTAS y VOCES, con la S final compartida. |
-| 44 | Nora joan dira | — | — | Grafía provisional en euskera. El dictado transcribió «Nora John dirá». Posible versión en castellano. |
+| 44 | Nora joan dira | — | — | Grafía provisional en euskera. El dictado transcribió «Nora John dirá». Comparte música con «Horas muertas». Letra propia en euskera y contenido diferente. Ficha independiente. |
 | 45 | Leaving | — | — | Hay una versión en castellano con letra totalmente distinta. Localizar y conservar ambos textos por separado. |
 | 46 | Crisis | — | — | Localizar la letra. |
 | 47 | Nómada | — | — | Buscar también sin tilde. |
@@ -93,7 +93,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 08 | Dos copias | ☐ | ☐ | [Empatía](https://jiriartem.github.io/Stidiek_Music_Lyrics/#empatia). Publicadas versiones de 2006 y 2015, con acordes y originales. |
 | 09 | [MP3](https://drive.google.com/file/d/1Llkxl21qEvwn0LtZC8jImNgrigANbUmv/view) y WAV | DOCX, TXT, partituras y MP3 localizados | ☐ | Correo «Poema: Inventario»; el poema es de Socorro Latasa y está dedicado a Nati Goñi Idoate. Créditos confirmados. |
 | 10 | ☐ | ☐ | Localizada | Posible instrumental |
-| 11 | ☐ | ☐ | Por confirmar | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas). Publicadas las dos versiones confirmadas por el autor. |
+| 11 | ☐ | ☐ | Por confirmar | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas). Publicadas las dos versiones confirmadas por el autor. Comparte música con «Nora joan dira». Son canciones independientes con letras de distinto contenido e idioma. |
 | 12 | [PDF](https://drive.google.com/file/d/1YfTVUG3v8neNkdvsjVUb9XjpGzEVdxVQ/view) | ☐ | Por confirmar | Aijó · Comprobar ordenador. |
 | 13 | ☐ | ☐ | ☐ | Identificar título. |
 | 14 | Localizada | ☐ | ☐ | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel). Publicada con indicaciones musicales y DOC original. |
@@ -126,7 +126,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 41 | ☐ | ☐ | ☐ | Confirmar idiomas. |
 | 42 | ☐ | ☐ | ☐ |  |
 | 43 | ☐ | ☐ | Localizada | PC: `BVOTCAES.DOC` contiene versos sobre botas/voces y encabezado entrelazado. La nº 53 sigue por localizar. |
-| 44 | ☐ | ☐ | ☐ | PC: MP3 «Nora joan dira» y versión instrumental; grafía confirmada por archivos. |
+| 44 | ☐ | ☐ | ☐ | PC: MP3 «Nora joan dira» y versión instrumental; grafía confirmada por archivos. Comparte música con «Horas muertas», con letra y contenido propios. |
 | 45 | ☐ | ☐ | ☐ | Inglés ☐ · Castellano ☐ · Letras distintas. |
 | 46 | ☐ | ☐ | ☐ | Crisis |
 | 47 | ☐ | ☐ | ☐ | Nómada / Nomada |
