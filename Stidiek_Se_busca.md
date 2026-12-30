@@ -10,7 +10,7 @@
 | 03 | El pozo | Iosu Moracho | Stidiek | Buscar también por el nombre del letrista. |
 | 04 | Día de trabajo | Stidiek | Stidiek | Localizar la letra. |
 | 05 | Poema sin título identificado | Por confirmar | Por confirmar | Buscar por «Siento cientos de manos urdiendo en mi cabeza». Es un fragmento, no un título. Probar también «manos urdiendo en mi cabeza» |
-| 06 | Fragile / Frágil | Por confirmar | Por confirmar | Copia impresa localizada. Comprobar el título en papel y digitalizar. |
+| 06 | Fragile / Frágil | Por confirmar | Por confirmar | Copia impresa localizada. Comprobar el título en papel y digitalizar. La recopilación local «Stidiek, algunas letras.doc» incluye «Fragilidad»; comparar con «Frágil», citado también en el listado «acercandome al Limbo.txt». |
 | 07 | [Whatever / Cualquier cosa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan) | Por confirmar | Por confirmar | Comparte música con Banan-banan / Una a una según el autor. Publicada Cualquier cosa; pendiente de letra inglesa. |
 | 08 | [Empatía](https://jiriartem.github.io/Stidiek_Music_Lyrics/#empatia) | Por confirmar | Por confirmar | Publicadas versiones de 2006 y 2015, con acordes y originales. |
 | 09 | Inventario | Socorro Latasa | Stidiek | Homenaje a Nati Goñi Idoate. Letra, partituras y grabación localizadas. Conservar la dedicatoria. |
@@ -34,8 +34,8 @@
 | 27 | [La última carta](https://jiriartem.github.io/Stidiek_Music_Lyrics/#ultima-carta) | Stidiek | — | Publicada con créditos de interpretación. |
 | 28 | [Estos tres años](https://jiriartem.github.io/Stidiek_Music_Lyrics/#estos-tres-anos) | — | — | Publicada la letra localizada en X.HTM bajo el título Tres años. Título definitivo confirmado. |
 | 29 | It's One | — | — | Mal anotado. Según el dictado ya hay copia. Identificar dónde está o con qué título figura. No aparece con este nombre en la web. |
-| 30 | Mi herida con forma de sonrisa | — | — | Buscar también por «conforma de sonrisa», tal como se transcribió. |
-| 31 | Canción para los malditos | — | — | Podría figurar con otro título. Conservar «para los malditos» como pista. |
+| 30 | Mi herida con forma de sonrisa | — | — | Buscar también por «conforma de sonrisa», tal como se transcribió. Letra localizada en `Music/recuperar docs/STIDI.DOC`, con encabezado exacto «Mi herida con forma de sonrisa». |
+| 31 | Canción para los malditos | — | — | Podría figurar con otro título. Conservar «para los malditos» como pista. El listado local «acercandome al Limbo.txt» confirma el título y menciona una versión de 2005. |
 | 32 | [Él](https://jiriartem.github.io/Stidiek_Music_Lyrics/#el) | Alberto Sánchez | Stidiek | Publicada la letra de Alberto Sánchez, música de Stidiek, acordes y créditos de interpretación. |
 | 33 | [Me quedé dormido mientras pensaba](https://jiriartem.github.io/Stidiek_Music_Lyrics/#me-quede-dormido) | — | — | Publicada la letra y su DOC original. |
 | 34 | Dressed in chains | — | — | Ya hay copia según el dictado. Posible coincidencia fonética con [Dressed in Chains](https://jiriartem.github.io/Stidiek_Music_Lyrics/#dressed-in-chains). Mantener separada hasta confirmación. |
@@ -47,10 +47,10 @@
 | 40 | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter) | — | — | Publicadas ambas letras, tablaturas y acordes. |
 | 41 | Silently | — | — | Pendiente de localizar. Se desconoce si hubo versión en castellano. |
 | 42 | Las horas y yo | — | — | Localizar la letra. Mantener separada de «Horas muertas» (nº 11). |
-| 43 | Las dos voces de mis dos botas | — | — | Título de la hoja impresa. También identificada como «Otras voces». Comparte hoja con la nº 53. En «Botas / Voces» ambas palabras aparecen entrelazadas. Transcripción exacta del dictado: `B V O O T C A E S`. Alternando las letras se leen BOTAS y VOCES, con la S final compartida. |
-| 44 | Nora joan dira | — | — | Grafía provisional en euskera. El dictado transcribió «Nora John dirá». Comparte música con «Horas muertas». Letra propia en euskera y contenido diferente. Ficha independiente. |
+| 43 | Las dos voces de mis dos botas | — | — | Título de la hoja impresa. También identificada como «Otras voces». Comparte hoja con la nº 53. En «Botas / Voces» ambas palabras aparecen entrelazadas. Transcripción exacta del dictado: `B V O O T C A E S`. Alternando las letras se leen BOTAS y VOCES, con la S final compartida. Texto localizado en `Music/recuperar docs/BVOTCAES.DOC`, con encabezado entrelazado `b V o O t C a E s S`. Revisar la composición original y el título definitivo. |
+| 44 | Nora joan dira | — | — | Grafía provisional en euskera. El dictado transcribió «Nora John dirá». Comparte música con «Horas muertas». Letra propia en euskera y contenido diferente. Ficha independiente. El listado «acercandome al Limbo.txt» confirma la grafía. Hay MP3 local con voz e instrumental; pendiente la letra. |
 | 45 | Leaving | — | — | Hay una versión en castellano con letra totalmente distinta. Localizar y conservar ambos textos por separado. |
-| 46 | Crisis | — | — | Localizar la letra. |
+| 46 | Crisis | — | — | Localizar la letra. Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. |
 | 47 | Nómada | — | — | Buscar también sin tilde. |
 | 48 | What We Must Overcome | — | — | Localizar la letra. |
 | 49 | [Following You, Comet / Ideas desde las estrellas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#comet) | Stidiek | — | Publicada en inglés y castellano. Probable coincidencia con «Following your comet» del dictado. |
@@ -88,7 +88,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 03 | [MP3](https://drive.google.com/file/d/1yt8Qu2cPKvA8At-uOGmCkDeFRErGTfSX/view) y WAV | MP3 localizado | ☐ | Grabación de 2023 y recitado de Iosu Moracho Cortés. Falta texto. |
 | 04 | ☐ | ☐ | ☐ | |
 | 05 | ☐ | ☐ | ☐ | Fragmento sin título |
-| 06 | ☐ | Dos fotos localizadas | Localizada | Correo «Frágiles acordes» con dos JPG; posible texto «Fragilidad» en recopilación local, cotejar. |
+| 06 | ☐ | Dos fotos localizadas | Localizada | Correo «Frágiles acordes» con dos JPG; posible texto «Fragilidad» en recopilación local, cotejar. La recopilación local «Stidiek, algunas letras.doc» incluye «Fragilidad»; comparar con «Frágil», citado también en el listado «acercandome al Limbo.txt». |
 | 07 | ☐ | ☐ | Localizada | [Whatever / Cualquier cosa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan). Comparte música con Banan-banan / Una a una según el autor. Publicada Cualquier cosa; pendiente de letra inglesa. |
 | 08 | Dos copias | ☐ | ☐ | [Empatía](https://jiriartem.github.io/Stidiek_Music_Lyrics/#empatia). Publicadas versiones de 2006 y 2015, con acordes y originales. |
 | 09 | [MP3](https://drive.google.com/file/d/1Llkxl21qEvwn0LtZC8jImNgrigANbUmv/view) y WAV | DOCX, TXT, partituras y MP3 localizados | ☐ | Correo «Poema: Inventario»; el poema es de Socorro Latasa y está dedicado a Nati Goñi Idoate. Créditos confirmados. |
@@ -112,8 +112,8 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 27 | [PDF](https://drive.google.com/file/d/1TKYFWa2XOl55xRzFpqSw6pRTdRxK2CFe/view) | — | — | Publicada. |
 | 28 | ☐ | ☐ | ☐ | [Estos tres años](https://jiriartem.github.io/Stidiek_Music_Lyrics/#estos-tres-anos). Publicada la letra localizada en X.HTM bajo el título Tres años. Título definitivo confirmado. |
 | 29 | ☐ | ☐ | ☐ | Copia disponible según el autor. Ubicación por confirmar. |
-| 30 | ☐ | ☐ | ☐ | Confirmar grafía. |
-| 31 | ☐ | ☐ | ☐ | PC: `Stidiek - Canción para los malditos.mp3` y varias mezclas WAV. Falta letra. |
+| 30 | ☐ | ☐ | ☐ | Confirmar grafía. Letra localizada en `Music/recuperar docs/STIDI.DOC`, con encabezado exacto «Mi herida con forma de sonrisa». |
+| 31 | ☐ | ☐ | ☐ | PC: `Stidiek - Canción para los malditos.mp3` y varias mezclas WAV. Falta letra. El listado local «acercandome al Limbo.txt» confirma el título y menciona una versión de 2005. |
 | 32 | Posible copia | ☐ | ☐ | [Él](https://jiriartem.github.io/Stidiek_Music_Lyrics/#el). Publicada la letra de Alberto Sánchez, música de Stidiek, acordes y créditos de interpretación. |
 | 33 | Localizada | ☐ | ☐ | [Me quedé dormido mientras pensaba](https://jiriartem.github.io/Stidiek_Music_Lyrics/#me-quede-dormido). Publicada la letra y su DOC original. |
 | 34 | [PDF](https://drive.google.com/file/d/1d_P9skrNS3roMaGnctmtuinSIBCHgIPm/view) | ☐ | ☐ | Cotejar con ficha publicada. |
@@ -125,10 +125,10 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 40 | ☐ | ☐ | ☐ | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter). Publicadas ambas letras, tablaturas y acordes. |
 | 41 | ☐ | ☐ | ☐ | Confirmar idiomas. |
 | 42 | ☐ | ☐ | ☐ |  |
-| 43 | ☐ | ☐ | Localizada | PC: `BVOTCAES.DOC` contiene versos sobre botas/voces y encabezado entrelazado. La nº 53 sigue por localizar. |
-| 44 | ☐ | ☐ | ☐ | PC: MP3 «Nora joan dira» y versión instrumental; grafía confirmada por archivos. Comparte música con «Horas muertas», con letra y contenido propios. |
+| 43 | ☐ | ☐ | Localizada | PC: `BVOTCAES.DOC` contiene versos sobre botas/voces y encabezado entrelazado. La nº 53 sigue por localizar. Texto localizado en `Music/recuperar docs/BVOTCAES.DOC`, con encabezado entrelazado `b V o O t C a E s S`. Revisar la composición original y el título definitivo. |
+| 44 | ☐ | ☐ | ☐ | PC: MP3 «Nora joan dira» y versión instrumental; grafía confirmada por archivos. Comparte música con «Horas muertas», con letra y contenido propios. El listado «acercandome al Limbo.txt» confirma la grafía. Hay MP3 local con voz e instrumental; pendiente la letra. |
 | 45 | ☐ | ☐ | ☐ | Inglés ☐ · Castellano ☐ · Letras distintas. |
-| 46 | ☐ | ☐ | ☐ | Crisis |
+| 46 | ☐ | ☐ | ☐ | Crisis Título confirmado en el listado «acercandome al Limbo.txt» y grabación localizada en `Music/Jamendo/Crisis.wav`. Falta el texto. |
 | 47 | ☐ | ☐ | ☐ | Nómada / Nomada |
 | 48 | [Trascender.txt](https://drive.google.com/file/d/1bM36DBoh9CGk9n5bwcJgQeSXsl38il4q/view) y [Trascender2.txt](https://drive.google.com/file/d/1P1x2cvSlVchMk1riknoRivpbDG7EKbNf/view) (por cotejar) | ☐ | ☐ | PC: «What we must overcome» y «Trascender (WWMO)» MP3. Posible pareja de versiones. |
 | 49 | [PDF](https://drive.google.com/file/d/1zAXGVmPja5oD_8GCqDHtotWLk9xL-Prf/view) | — | — | Ambas versiones en la web. |
@@ -174,3 +174,7 @@ El archivo local `RUPERTC.PPT` confirma títulos de repertorio: «El simulador d
 ### Segunda tanda de originales PPT
 
 Publicadas seis fichas nuevas: Hombre gris, Marioneta, Lemonade, Hitz batzuk, Mio Jesuaitor y Amor de vaca (Rogelia). Incorporada la versión inglesa Summer wind, con letra de Luisfe Pérez, a Pecados que trae el verano. Aitor Sánchez / José Luis Iriarte comparten autoría de las dos obras de Aijó. Hitz batzuk conserva la colaboración de Raúl Muñoz. Ireland’s songs continúa pendiente de autoría y delimitación del texto.
+
+### Nueva revisión de documentos recuperados y Drive
+
+Revisada la carpeta local `Music/recuperar docs` mediante coincidencias de texto y nombres de archivo. Se localizaron dos letras con título o pista coincidente, una posible variante de «Frágil» y una grabación de «Crisis». Las búsquedas de títulos correspondientes en Drive no devolvieron copias relevantes adicionales. Se conserva la numeración de la lista.
