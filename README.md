@@ -1,6 +1,6 @@
 # Stidiek Music Lyrics
 
-[Leer el cancionero](https://jiriartem.github.io/Stidiek_Music_Lyrics/) · 155 entradas: 42 fichas con letra, grabaciones de Jamendo y canciones pendientes de recuperar.
+[Leer el cancionero](https://jiriartem.github.io/Stidiek_Music_Lyrics/) · Índice musical con recuento automático de fichas y grabaciones.
 
 La web se publica directamente desde la raíz de `main` con GitHub Pages. El HTML contiene las letras recuperadas y un índice alfabético que incluye las grabaciones instrumentales, recitadas y con voz. Las fichas con texto pendiente indican su estado. Los álbumes enlazan a las fichas de sus pistas. Cada ficha permite descargar los textos de [letras](letras/) en UTF-8. Las fuentes recuperadas disponibles se pueden descargar desde [originales](originales/). Los identificadores y las rutas de descarga son estables aunque cambie el título.
 
@@ -14,6 +14,6 @@ Consulta las [normas completas de edición y búsqueda](AGENTS.md) y la [lista d
 - Cotejar cada línea con el documento original, incluidos los márgenes y columnas de los PDF. Palabras como «si», «la» y «do» también pueden ser parte del verso.
 - Conservar espacios y saltos de las tablaturas en letra monoespaciada. Cuando la posición sea dudosa, presentar los acordes por separado. En «Bapatean» falta confirmar su posición exacta.
 
-Esta edición cubre 42 fichas publicadas. Se conserva el cancionero histórico D.I.C.E. (Destrucción interior para la creación exterior) y se incorporan las variantes cotejadas de la carpeta local The little bee eater.
+El recuento actualizado de fichas está en la portada del cancionero. Se conserva el cancionero histórico D.I.C.E. (Destrucción interior para la creación exterior) y se incorporan las variantes cotejadas de la carpeta local The little bee eater.
 
 Las fuentes del inventario de grabaciones se documentan en [Catálogo musical](Catalogo_musical.md).

@@ -63,6 +63,7 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 .album{margin:12px 0;scroll-margin-top:1rem}
 .album ol{margin:0;padding:0 22px 14px 40px}
 .album ol li{padding:5px 0}
+.catalog-summary{font-size:.92rem;color:var(--muted);line-height:1.55}
 </style>
 </head>
 <body>
@@ -70,10 +71,10 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 <header>
 <p class="kicker">Archivo musical de Stidiek</p>
 <h1>Music Lyrics</h1>
-<p>42 fichas con letras de Stidiek en castellano (&gt;+20y), euskera (rara vez se podía) e inglés (-&lt;20y). El archivo incluye también 113 grabaciones de Jamendo y sus álbumes. Elige un título para consultar la letra, escuchar la grabación o ver su estado.</p>
+<p><span id="total-letras">—</span> fichas con letras de Stidiek en castellano (&gt;+20y), euskera (rara vez se podía) e inglés (-&lt;20y). El archivo incluye también <span id="total-grabaciones">—</span> grabaciones de Jamendo y <span id="total-albumes">—</span> álbumes. Elige un título para consultar la letra, escuchar la grabación o ver su estado.</p><p id="resumen-catalogo" class="catalog-summary"></p>
 <p class="header-links"><a href="#indice">Ir al índice ↓</a><a href="#albumes">Ver álbumes ↓</a></p>
 </header>
-<nav class="panel" id="indice" aria-label="Índice musical"><h2>Índice alfabético</h2><div class="index-controls"><label>Buscar por título <input type="search" id="buscar-indice" placeholder="Título de la canción"></label><label>Tipo <select id="filtrar-indice"><option value="todas">Todas</option><option value="letra">Letra disponible</option><option value="pendiente">Letra pendiente</option><option value="instrumental">Instrumental</option><option value="recitado">Recitado o spoken word</option><option value="verificar">Por verificar</option></select></label></div><p id="indice-resultado" class="index-result" aria-live="polite">155 entradas</p><ul class="index"><li data-category="instrumental" data-title="(2)"><a href="#jamendo-2184717">(2)</a><small class="index-status">Instrumental</small></li>
+<nav class="panel" id="indice" aria-label="Índice musical"><h2>Índice alfabético</h2><div class="index-controls"><label>Buscar por título <input type="search" id="buscar-indice" placeholder="Título de la canción"></label><label>Tipo <select id="filtrar-indice"><option value="todas">Todas</option><option value="letra">Letra disponible</option><option value="pendiente">Letra pendiente</option><option value="instrumental">Instrumental</option><option value="recitado">Recitado o spoken word</option><option value="verificar">Por verificar</option></select></label></div><p id="indice-resultado" class="index-result" aria-live="polite"></p><ul class="index"><li data-category="instrumental" data-title="(2)"><a href="#jamendo-2184717">(2)</a><small class="index-status">Instrumental</small></li>
 <li data-category="pendiente" data-title="8 horas"><a href="#jamendo-2232618">8 horas</a><small class="index-status">Letra pendiente</small></li>
 <li data-category="instrumental" data-title="8 horas - (Cityzen AI-SpliNremix)"><a href="#jamendo-2232617">8 horas - (Cityzen AI-SpliNremix)</a><small class="index-status">Instrumental</small></li>
 <li data-category="instrumental" data-title="A través de mi"><a href="#jamendo-2208592">A través de mi</a><small class="index-status">Instrumental</small></li>
@@ -228,7 +229,7 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 <li data-category="instrumental" data-title="Zerhotz"><a href="#jamendo-1763477">Zerhotz</a><small class="index-status">Instrumental</small></li>
 <li data-category="instrumental" data-title="Zig Zag"><a href="#jamendo-91825">Zig Zag</a><small class="index-status">Instrumental</small></li>
 <li data-category="instrumental" data-title="ZityZen"><a href="#jamendo-1767659">ZityZen</a><small class="index-status">Instrumental</small></li></ul></nav>
-<section class="panel" id="albumes" aria-label="Álbumes"><h2>Álbumes</h2><p class="catalog-description">11 álbumes publicados en Jamendo, con sus pistas y clasificación.</p><div class="album-list"><article id="album-593467" class="album"><details><summary><span>8 Horas</span><small>2025 · 2 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/593467/8-horas">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-2232618">8 horas</a><small class="index-status">Letra pendiente</small></li><li><a href="#jamendo-2232617">8 horas - (Cityzen AI-SpliNremix)</a><small class="index-status">Instrumental</small></li></ol></details></article>
+<section class="panel" id="albumes" aria-label="Álbumes"><h2>Álbumes</h2><p class="catalog-description"><span id="albumes-cuenta">—</span> álbumes publicados en Jamendo, con sus pistas y clasificación.</p><div class="album-list"><article id="album-593467" class="album"><details><summary><span>8 Horas</span><small>2025 · 2 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/593467/8-horas">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-2232618">8 horas</a><small class="index-status">Letra pendiente</small></li><li><a href="#jamendo-2232617">8 horas - (Cityzen AI-SpliNremix)</a><small class="index-status">Instrumental</small></li></ol></details></article>
 <article id="album-571993" class="album"><details><summary><span>(2)</span><small>2024 · 4 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/571993/2">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-2184717">(2)</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-2184715">Cuando la sirena canta desde otro puerto</a><small class="index-status">Letra pendiente</small></li><li><a href="#jamendo-2184714">Poesías</a><small class="index-status">Spoken word · texto pendiente</small></li><li><a href="#jamendo-2184716">La estrella fugaz que me pedía deseos</a><small class="index-status">Instrumental</small></li></ol></details></article>
 <article id="album-547113" class="album"><details><summary><span>Código Deontológico (De Isabel Hualde)</span><small>2023 · 3 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/547113/codigo-deontologico-de-isabel-hualde">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-2128846">Código deontológico (Recitado por la autora Isabel Hualde)</a><small class="index-status">Recitado por la autora · texto pendiente</small></li><li><a href="#jamendo-2128844">Código deontológico (de Isabel Hualde)</a><small class="index-status">Recitado probable (etiqueta spokenword) · texto pendiente</small></li><li><a href="#jamendo-2128845">Código deontológico (de Isabel Hualde)</a><small class="index-status">Instrumental por verificar</small></li></ol></details></article>
 <article id="album-122492" class="album"><details><summary><span>88 Keys Not To Write Words</span><small>2013 · 12 pistas</small></summary><div class="versions"><a href="https://www.jamendo.com/album/122492/88-keys-not-to-write-words">Escuchar álbum en Jamendo</a></div><ol><li><a href="#jamendo-1039732">Sinking Sheeps</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039735">The end of the word</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039742">Words falling</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039736">Breaking the harp</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039743">Harp in the beach</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039737">Haunted house</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039738">Arrotzak</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039741">Ilundura</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039733">Smokin Love</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039739">Dire Streets</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039744">Shooting star dandelion</a><small class="index-status">Instrumental</small></li><li><a href="#jamendo-1039745">Boxing for a job</a><small class="index-status">Instrumental</small></li></ol></details></article>
@@ -5210,6 +5211,35 @@ const search = document.getElementById('buscar-indice');
 const filter = document.getElementById('filtrar-indice');
 const result = document.getElementById('indice-resultado');
 const indexItems = Array.from(document.querySelectorAll('#indice li[data-category]'));
+const categoryCounts = Object.fromEntries(
+  Array.from(filter.options, option => [option.value, 0])
+);
+for (const item of indexItems) {
+  const category = item.dataset.category;
+  categoryCounts[category] = (categoryCounts[category] || 0) + 1;
+}
+categoryCounts.todas = indexItems.length;
+
+const jamendoRecordings = new Set(
+  Array.from(document.querySelectorAll('article.track a[href*="jamendo.com/track/"]'), link => {
+    const path = new URL(link.href).pathname;
+    return path.split('/')[2];
+  })
+);
+const albumCount = document.querySelectorAll('article.album').length;
+document.getElementById('total-letras').textContent = categoryCounts.letra;
+document.getElementById('total-grabaciones').textContent = jamendoRecordings.size;
+document.getElementById('total-albumes').textContent = albumCount;
+document.getElementById('albumes-cuenta').textContent = albumCount;
+document.getElementById('resumen-catalogo').textContent =
+  categoryCounts.todas + ' entradas · ' +
+  categoryCounts.instrumental + ' instrumentales · ' +
+  categoryCounts.pendiente + ' letras pendientes · ' +
+  categoryCounts.recitado + ' recitados · ' +
+  categoryCounts.verificar + ' por verificar';
+for (const option of filter.options) {
+  option.textContent += ' (' + categoryCounts[option.value] + ')';
+}
 function normalizeTitle(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
 }
@@ -5226,5 +5256,6 @@ function filterIndex() {
 }
 search.addEventListener('input', filterIndex);
 filter.addEventListener('change', filterIndex);
+filterIndex();
 </script>
 </body></html>
