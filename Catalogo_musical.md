@@ -218,8 +218,8 @@ Identificaciones confirmadas por Stidiek:
 | No Quiero | Canción con voz; letra de Nerea Aguado. |
 | Princesa | Spoken word; texto de Luisfe Pérez. Existe versión instrumental en Feelms. |
 | Trascender | Canción con voz; «What we must overcome» figura como versión temprana en Last.fm. Pendiente cotejar las letras. |
-| Los malditos 2006 | Probablemente Sadness locked in a song, instrumental de la época de Canción para los malditos. |
+| Los malditos 2006 | Sadness locked in a song / Los Malditos, réquiem instrumental de la época de Canción para los malditos. Varias versiones con evolución de la instrumentación. |
 
-El tema principal de Los Malditos era un réquiem instrumental, utilizado también en un tráiler del primer cortometraje de Alejandra Viejo López de Roda. Esa colaboración dio origen a ESA. Pendiente confirmar el título exacto del réquiem.
+Sadness locked in a song / Los Malditos es el réquiem instrumental y tema principal de Los Malditos. Existen varias versiones, las primeras con recursos sonoros más modestos y las posteriores con instrumentos sampleados. Se utilizó también en un tráiler del primer cortometraje de Alejandra Viejo López de Roda. Esa colaboración dio origen a ESA.
 
 Otros títulos de la primera tanda pendientes de clasificación: 15-12-2001, Ángeles aleatorios, Azken Hitzak, Mis sentidos, tuyos, Nos acompañará siempre, Palabras en el parque de las palabras y Shame.

@@ -57,7 +57,7 @@
 | [Réquiem a los infinitos](https://www.jamendo.com/track/2191739/requiem-a-los-infinitos) | Single |
 | [Retorno](https://www.jamendo.com/track/81758/retorno) | Un planeta menos |
 | [Retorno (Theremin mix)](https://www.jamendo.com/track/2234294/retorno-theremin-mix) | Single |
-| [Sadness locked in a song](https://www.jamendo.com/track/91824/sadness-locked-in-a-song) | Feelms |
+| [Sadness locked in a song / Los Malditos](https://www.jamendo.com/track/91824/sadness-locked-in-a-song) | Feelms |
 | [Sadness unlocked](https://www.jamendo.com/track/2169132/sadness-unlocked) | Single |
 | [Shooting star dandelion](https://www.jamendo.com/track/1039744/shooting-star-dandelion) | 88 Keys Not To Write Words |
 | [Shooting star dandelion](https://www.jamendo.com/track/91823/shooting-star-dandelion) | Feelms |
