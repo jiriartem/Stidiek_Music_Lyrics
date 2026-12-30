@@ -12,6 +12,10 @@ Se han recorrido los 11 álbumes y la lista de singles hasta el final. **113 gra
 
 En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son instrumentales. Si aparece una versión cantada en francés vinculada al proyecto, su letra es de Stéphane Deprost. Las dos pistas de título idéntico «Código deontológico» conservan sus identificadores individuales: el autor confirma que una es instrumental y las etiquetas apuntan a 2128845, pendiente de verificar.
 
+## Otras facetas de la actividad musical
+
+El archivo también contiene grabaciones de otros artistas y trabajos de grabación, edición y otras colaboraciones de Stidiek. Esta faceta está documentada de forma parcial. Registrar la autoría de cada obra y, cuando se conozca, la participación técnica concreta de Stidiek. En InVerso Troupe, «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
+
 ## Álbumes de Jamendo
 
 ### 8 Horas (2025)
@@ -146,8 +150,8 @@ En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son ins
 | [Piojoxepadas II](https://www.jamendo.com/track/81077/piojoxepadas-ii) | Recitado con música |
 | [Circunstancias](https://www.jamendo.com/track/81078/circunstancias) | Recitado con música |
 | [Árboles](https://www.jamendo.com/track/81079/arboles) | Recitado con música |
-| [Les mouchoirs](https://www.jamendo.com/track/81080/les-mouchoirs) | Recitado con música |
-| [Louis](https://www.jamendo.com/track/81081/louis) | Recitado con música |
+| [Les mouchoirs](https://www.jamendo.com/track/81080/les-mouchoirs) | Cantada · Stephan Deprost |
+| [Louis](https://www.jamendo.com/track/81081/louis) | Cantada · Stephan Deprost |
 | [En un bote de pintura](https://www.jamendo.com/track/81082/en-un-bote-de-pintura) | Recitado con música |
 | [Manifiesto de Ombligos Unidos](https://www.jamendo.com/track/81083/manifiesto-de-ombligos-unidos) | Recitado con música |
 | [Inspiración](https://www.jamendo.com/track/81084/inspiracion) | Recitado con música |
