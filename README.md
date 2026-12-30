@@ -6,7 +6,7 @@ La web se publica directamente desde la raíz de `main` con GitHub Pages. El HTM
 
 ## Criterios de edición
 
-Consulta las [normas completas de edición y búsqueda](AGENTS.md) y la [lista de letras «Se busca»](Stidiek_Se_busca.md).
+Consulta las [normas completas de edición y búsqueda](AGENTS.md) y la [lista de letras «Se busca»](Stidiek_Se_busca.md). Las hojas impresas por recuperar figuran en [Escanear](Escanear.md).
 
 - Publicar canciones de Stidiek. Confirmar con el autor cualquier duda sobre la letra, también en repertorios compartidos. Revisar cada título por separado.
 - Conservar los créditos de interpretación y distinguirlos de la autoría. Respetar las palabras originales en cada idioma.

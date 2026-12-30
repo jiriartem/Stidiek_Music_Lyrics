@@ -178,3 +178,7 @@ Publicadas seis fichas nuevas: Hombre gris, Marioneta, Lemonade, Hitz batzuk, Mi
 ### Nueva revisión de documentos recuperados y Drive
 
 Revisada la carpeta local `Music/recuperar docs` mediante coincidencias de texto y nombres de archivo. Se localizaron dos letras con título o pista coincidente, una posible variante de «Frágil» y una grabación de «Crisis». Las búsquedas de títulos correspondientes en Drive no devolvieron copias relevantes adicionales. Se conserva la numeración de la lista.
+
+## Pendientes de escanear
+
+Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotografía. Primera tanda: Fragile, Crisis y Canción para los malditos. Se han buscado títulos, variantes y adjuntos en Drive y correo. En el caso de Los malditos, un correo antiguo confirma que se propuso adaptar parte de la canción para el corto, y otros conservan una revisión de 2006. No se ha localizado la letra.
