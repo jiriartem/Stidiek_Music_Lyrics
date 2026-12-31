@@ -70,6 +70,7 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 .equipment-row dt{font-weight:650;color:var(--text)}
 .equipment-row dd{margin:0;color:var(--muted);overflow-wrap:anywhere}
 @media(max-width:540px){.equipment-row{grid-template-columns:1fr;gap:4px}}
+.ser-entries{padding-left:1.4rem}.ser-entries li{padding:.35rem 0}.ser-entries a{text-underline-offset:3px}
 .album-covers{display:flex;align-items:flex-start;gap:.65rem;padding:0 18px 14px}.cover-link{display:inline-flex;flex-direction:column;align-items:center;gap:.2rem;color:var(--muted);font-size:.78rem;text-decoration:none}.cover-link img{display:block;width:clamp(72px,15vw,120px);aspect-ratio:1;object-fit:cover;border:1px solid var(--line);border-radius:8px}.cover-link:focus-visible img,.cover-link:hover img{outline:2px solid var(--accent);outline-offset:2px}</style>
 </head>
 <body>
@@ -78,8 +79,25 @@ pre:focus-visible{outline:2px solid #ffc857;outline-offset:-3px}
 <p class="kicker">Archivo musical de Stidiek</p>
 <h1>Music Lyrics</h1>
 <p><span id="total-letras">—</span> fichas con letras de Stidiek en castellano (&gt;+20y), euskera (rara vez se podía) e inglés (-&lt;20y). El archivo incluye también <span id="total-grabaciones">—</span> grabaciones de Jamendo y <span id="total-spotify">—</span> de Spotify; además de <span id="total-albumes">—</span> álbumes. Elige un título para consultar la letra, escuchar la grabación o ver su estado.</p><p id="resumen-catalogo" class="catalog-summary"></p>
-<p class="header-links"><a href="https://open.spotify.com/artist/4jS418Q0XSH2ISuWlOqAbm?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=2413ad39-a46c-452d-838a-1c179ca12392">Perfil de Stidiek en Spotify</a><a href="#indice">Ir al índice ↓</a><a href="#albumes">Ver álbumes ↓</a><a href="#equipo">Equipo y herramientas ↓</a></p>
+<p class="header-links"><a href="https://open.spotify.com/artist/4jS418Q0XSH2ISuWlOqAbm?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=2413ad39-a46c-452d-838a-1c179ca12392">Perfil de Stidiek en Spotify</a><a href="#indice">Ir al índice ↓</a><a href="#albumes">Ver álbumes ↓</a><a href="#radio">La SER ↓</a><a href="#equipo">Equipo y herramientas ↓</a></p>
 </header>
+<section class="panel" id="radio" aria-labelledby="radio-titulo">
+<h2 id="radio-titulo">Con la música a otra parte · Cadena SER</h2>
+<p class="catalog-description">Registro de la participación de Stidiek en la sección de <em>A Vivir Navarra</em>. Las fichas públicas de la SER permiten confirmar estas fechas y los artistas tratados; el archivo continúa abierto para añadir más entregas y precisar los temas interpretados.</p>
+<ul class="ser-entries">
+<li><a href="https://cadenaser.com/audio/1476534531_561088/" target="_blank" rel="noopener">15/10/2016 · A Vivir Navarra</a> — La SER menciona la sección «Con la música a otra parte» con Raquel González y Joselu Iriarte; la ficha no identifica el repertorio.</li>
+<li><a href="https://cadenaser.com/audio/1491658233_453826/" target="_blank" rel="noopener">08/04/2017 · Oasis</a> — La ficha dice que Raquel González y Joselu Iriarte versionan a Oasis.</li>
+<li><a href="https://cadenaser.com/audio/1492864770_231430/" target="_blank" rel="noopener">22/04/2017 · Cindy Lauper</a> — La ficha atribuye a Raquel González y Joselu Iriarte el espacio «cuentan y cantan» sobre Cindy Lauper.</li>
+<li><a href="https://cadenaser.com/audio/1494679687_424726/" target="_blank" rel="noopener">13/05/2017 · The Doors</a> — La ficha dice que Raquel González, Joselu Iriarte y Carlos Rodríguez cantan y cuentan sobre The Doors.</li>
+<li><a href="https://cadenaser.com/audio/1496490767_414254/" target="_blank" rel="noopener">03/06/2017 · David Bowie</a> — Entrega de «Con la música a otra parte» con Raquel González y Joselu Iriarte.</li>
+<li><a href="https://cadenaser.com/audio/1497704127_863033/" target="_blank" rel="noopener">17/06/2017 · Muse</a> — La ficha confirma versiones de Muse con Raquel González, Joselu Iriarte y Carlos Rodríguez.</li>
+<li><a href="https://cadenaser.com/audio/1507381037_710128/" target="_blank" rel="noopener">07/10/2017 · Michael Jackson</a> — La ficha nombra a Raquel González, Joselu Iriarte y Carlos Rodríguez.</li>
+<li><a href="https://cadenaser.com/audio/1513432791_308065/" target="_blank" rel="noopener">16/12/2017 · Red Hot Chili Peppers</a> — Entrega de «Con la Música a Otra Parte» con Raquel González, Joselu Iriarte y Carlos Rodríguez.</li>
+<li><a href="https://cadenaser.com/audio/1516455836_318158/" target="_blank" rel="noopener">20/01/2018 · Radiohead</a> — La ficha confirma versiones de Radiohead con Raquel González y Joselu Iriarte.</li>
+</ul>
+<p class="note"><strong>«Hit the Road Jack»</strong> — tema que Stidiek recuerda haber interpretado en la sección; falta localizar la ficha de emisión correspondiente.</p>
+<p class="credits">Las descripciones públicas no siempre detallan cada canción. Se enlaza al audio oficial de la SER para escuchar el programa completo.</p>
+</section>
 <nav class="panel" id="indice" aria-label="Índice musical"><h2>Índice alfabético</h2><div class="index-controls"><label>Buscar por título <input type="search" id="buscar-indice" placeholder="Título de la canción"></label><label>Tipo <select id="filtrar-indice"><option value="todas">Todas</option><option value="letra">Letra disponible</option><option value="pendiente">Letra pendiente</option><option value="instrumental">Instrumental</option><option value="recitado">Recitado o spoken word</option><option value="verificar">Por verificar</option></select></label></div><p id="indice-resultado" class="index-result" aria-live="polite"></p><ul class="index"><li data-category="instrumental" data-title="(2)"><a href="#jamendo-2184717">(2)</a><small class="index-status">Instrumental</small></li>
 <li data-category="pendiente" data-title="8 horas"><a href="#jamendo-2232618">8 horas</a><small class="index-status">Letra pendiente</small></li>
 <li data-category="instrumental" data-title="8 horas - (Cityzen AI-SpliNremix)"><a href="#jamendo-2232617">8 horas - (Cityzen AI-SpliNremix)</a><small class="index-status">Instrumental</small></li>
