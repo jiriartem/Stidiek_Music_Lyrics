@@ -234,4 +234,4 @@ Stidiek confirma que «Smokin Love» es una errata de «Smoking Love»: ambas pu
 
 El enlace de Spotify a Haunted House se ha corregido por cotejo de catálogo; Crystal Mountains mantiene su ficha junto a Montañas de cristal.
 
-- **High and Slow** — pieza instrumental confirmada por Stidiek. Recuerda un vídeo con InVerso Troupe en Onki Xin, pendiente de localizar. El título también figura en el [listado de Feelms en Spinn Radio](https://spinnradio.com/artist/feelms), sin que ello confirme una edición independiente. Su posible uso en Celofan sigue pendiente de aclarar.
+- **High and Slow** — pieza instrumental confirmada por Stidiek. Recuerda un vídeo con InVerso Troupe en Onki Xin, pendiente de localizar. Su posible uso en Celofan sigue pendiente de aclarar.
