@@ -18,9 +18,13 @@ const indexItems = Array.from(document.querySelectorAll('#indice li[data-categor
 const categoryCounts = Object.fromEntries(
   Array.from(filter.options, option => [option.value, 0])
 );
+function categoriesFor(item) {
+  return (item.dataset.categories || item.dataset.category).split(/\s+/);
+}
 for (const item of indexItems) {
-  const category = item.dataset.category;
-  categoryCounts[category] = (categoryCounts[category] || 0) + 1;
+  for (const category of new Set(categoriesFor(item))) {
+    categoryCounts[category] = (categoryCounts[category] || 0) + 1;
+  }
 }
 categoryCounts.todas = indexItems.length;
 
@@ -38,11 +42,11 @@ document.getElementById('total-spotify').textContent = spotifyRecordings.size;
 document.getElementById('total-albumes').textContent = albumCount;
 document.getElementById('albumes-cuenta').textContent = albumCount;
 document.getElementById('resumen-catalogo').textContent =
-  categoryCounts.todas + ' entradas · ' +
-  categoryCounts.instrumental + ' instrumentales · ' +
+  categoryCounts.todas + ' obras y fichas · ' +
+  categoryCounts.instrumental + ' con versión instrumental · ' +
   categoryCounts.pendiente + ' letras pendientes · ' +
-  categoryCounts.recitado + ' recitados · ' +
-  categoryCounts.verificar + ' por verificar';
+  categoryCounts.recitado + ' con versión recitada · ' +
+  categoryCounts.verificar + ' por verificar (una obra puede tener varias categorías)';
 for (const option of filter.options) {
   option.textContent += ' (' + categoryCounts[option.value] + ')';
 }
@@ -53,12 +57,12 @@ function filterIndex() {
   const query = normalizeTitle(search.value.trim());
   let visible = 0;
   for (const item of indexItems) {
-    const matchesTitle = normalizeTitle(item.dataset.title).includes(query);
-    const matchesCategory = filter.value === 'todas' || item.dataset.category === filter.value;
+    const matchesTitle = normalizeTitle([item.dataset.title, item.dataset.aliases || ''].join(' ')).includes(query);
+    const matchesCategory = filter.value === 'todas' || categoriesFor(item).includes(filter.value);
     item.hidden = !(matchesTitle && matchesCategory);
     if (!item.hidden) visible++;
   }
-  result.textContent = visible + (visible === 1 ? ' entrada' : ' entradas') + ' de ' + indexItems.length;
+  result.textContent = visible + (visible === 1 ? ' ficha' : ' fichas') + ' de ' + indexItems.length;
 }
 search.addEventListener('input', filterIndex);
 filter.addEventListener('change', filterIndex);
