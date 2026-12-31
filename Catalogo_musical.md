@@ -233,3 +233,5 @@ En la web se reúnen las publicaciones homónimas de Arrotzak, Boxing for a job,
 Stidiek confirma que «Smokin Love» es una errata de «Smoking Love»: ambas publicaciones se reúnen en una ficha. «Sadness unlocked» es una obra independiente de «Sadness locked in a song» y continúa su título; ambas fichas se enlazan entre sí.
 
 El enlace de Spotify a Haunted House se ha corregido por cotejo de catálogo; Crystal Mountains mantiene su ficha junto a Montañas de cristal.
+
+- **High and Slow** — pieza instrumental confirmada por Stidiek. Recuerda un vídeo con InVerso Troupe en Onki Xin, pendiente de localizar. El título también figura en el [listado de Feelms en Spinn Radio](https://spinnradio.com/artist/feelms), sin que ello confirme una edición independiente. Su posible uso en Celofan sigue pendiente de aclarar.
