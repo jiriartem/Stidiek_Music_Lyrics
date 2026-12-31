@@ -230,6 +230,6 @@ Otros títulos de la primera tanda pendientes de clasificación: 15-12-2001, Án
 
 En la web se reúnen las publicaciones homónimas de Arrotzak, Boxing for a job, Dire Streets, Harp in the beach, Haunted house, Ilundura, Shooting star dandelion, The end of the word y Words falling. También se reúnen las mezclas de 8 horas, Desberdinek Arteko Antolaketa II y Retorno, las cuatro grabaciones de Código deontológico, y las versiones recitada e instrumental de Princesa. Stidiek ha confirmado que Breaking the harp y Breaking The Harp Egg son una sola composición.
 
-Pendiente de confirmación: relación de Smokin Love con Smoking Love y de Sadness unlocked con Sadness locked in a song.
+Stidiek confirma que «Smokin Love» es una errata de «Smoking Love»: ambas publicaciones se reúnen en una ficha. «Sadness unlocked» es una obra independiente de «Sadness locked in a song» y continúa su título; ambas fichas se enlazan entre sí.
 
 El enlace de Spotify a Haunted House se ha corregido por cotejo de catálogo; Crystal Mountains mantiene su ficha junto a Montañas de cristal.
