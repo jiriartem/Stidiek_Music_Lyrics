@@ -2,7 +2,7 @@
 
 [Leer el cancionero](https://jiriartem.github.io/Stidiek_Music_Lyrics/) · Índice musical con recuento automático de fichas y grabaciones.
 
-La web se publica directamente desde la raíz de `main` con GitHub Pages. El HTML contiene las letras recuperadas y un índice alfabético que incluye las grabaciones instrumentales, recitadas y con voz. Las fichas con texto pendiente indican su estado. Los álbumes enlazan a las fichas de sus pistas. Cada ficha permite descargar los textos de [letras](letras/) en UTF-8. Las fuentes recuperadas disponibles se pueden descargar desde [originales](originales/). Los identificadores y las rutas de descarga son estables aunque cambie el título.
+La web se publica directamente desde la raíz de `main` con GitHub Pages. El HTML contiene las letras recuperadas y un índice alfabético de obras, con una ficha por composición y sus versiones instrumentales, recitadas y con voz. Las fichas con texto pendiente indican su estado. Una misma composición puede conservar varias mezclas o publicaciones; cada álbum mantiene sus propias pistas, que enlazan a la ficha correspondiente. Los estilos están en `styles.css` y el comportamiento del índice en `app.js`. Cada ficha permite descargar los textos de [letras](letras/) en UTF-8. Las fuentes recuperadas disponibles se pueden descargar desde [originales](originales/). Los identificadores y las rutas de descarga son estables aunque cambie el título.
 
 ## Criterios de edición
 
