@@ -57,3 +57,5 @@ Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha 
 
 - «Smoking Love» y «Smokin Love» son una sola obra; el segundo título es una errata. Usa «Smoking Love» como título visible y conserva los enlaces de ambas publicaciones.
 - «Sadness unlocked» es una obra distinta de «Sadness locked in a song». Relaciónalas mediante enlaces recíprocos como continuación a nivel de título, sin reunir sus grabaciones en una misma ficha.
+
+- «Feelms»: otro grupo adoptó posteriormente este nombre. No uses catálogos de artistas homónimos como fuente para identificar obras de Stidiek. Conserva el álbum original de Stidiek y verifica la identidad del artista antes de incorporar referencias.
