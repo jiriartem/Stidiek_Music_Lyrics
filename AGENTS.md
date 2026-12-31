@@ -54,3 +54,6 @@ Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha 
 - Cotejo de Last.fm: «La selva esmeralda se ha vuelto gris» corresponde a «Habia hutsena hirian» (Habi hutsena hirian). «No quiero» lleva letra de Nerea Aguado. «Princesa» es spoken word con texto de Luisfe Pérez y tiene versión instrumental. «Trascender» es cantada; Last.fm registra «What we must overcome» como versión temprana. «Los malditos 2006» y «Sadness locked in a song» son títulos del mismo réquiem instrumental, tema principal de Los Malditos. Se conocen varias versiones, primero con recursos sonoros más modestos y después con instrumentos sampleados. Conservar «Canción para los malditos» como canción con letra independiente. El réquiem se utilizó en un tráiler del primer cortometraje de Alejandra Viejo López de Roda y dio origen a la colaboración para ESA.
 
 - «Breaking the harp» y «Breaking The Harp Egg» son la misma composición, confirmado por Stidiek; conservar ambas publicaciones en una sola ficha.
+
+- «Smoking Love» y «Smokin Love» son una sola obra; el segundo título es una errata. Usa «Smoking Love» como título visible y conserva los enlaces de ambas publicaciones.
+- «Sadness unlocked» es una obra distinta de «Sadness locked in a song». Relaciónalas mediante enlaces recíprocos como continuación a nivel de título, sin reunir sus grabaciones en una misma ficha.
