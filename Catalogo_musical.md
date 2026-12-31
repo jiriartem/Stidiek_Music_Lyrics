@@ -8,7 +8,7 @@
 
 ## Estado del inventario
 
-Se han recorrido los 11 álbumes y la lista de singles hasta el final. **113 grabaciones catalogadas** (73 pistas de álbumes y 40 singles); **73 instrumentales confirmadas por Stidiek**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. Consulta la [lista de instrumentales](Instrumentales.md).
+Se han recorrido los 11 álbumes y la lista de singles hasta el final. **113 grabaciones catalogadas** (73 pistas de álbumes y 40 singles); **73 instrumentales confirmadas por Stidiek**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. En el índice web se presenta una sola ficha por obra; las pistas y los enlaces de cada álbum permanecen separados dentro de esa ficha. Las categorías pueden solaparse cuando hay versiones de distinto tipo. Consulta la [lista de instrumentales](Instrumentales.md).
 
 En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son instrumentales. Si aparece una versión cantada en francés vinculada al proyecto, su letra es de Stéphane Deprost. Las dos pistas de título idéntico «Código deontológico» conservan sus identificadores individuales: el autor confirma que una es instrumental y las etiquetas apuntan a 2128845, pendiente de verificar.
 
@@ -225,3 +225,11 @@ Identificaciones confirmadas por Stidiek:
 Sadness locked in a song / Los Malditos es el réquiem instrumental y tema principal de Los Malditos. Existen varias versiones, las primeras con recursos sonoros más modestos y las posteriores con instrumentos sampleados. Se utilizó también en un tráiler del primer cortometraje de Alejandra Viejo López de Roda. Esa colaboración dio origen a ESA.
 
 Otros títulos de la primera tanda pendientes de clasificación: 15-12-2001, Ángeles aleatorios, Azken Hitzak, Mis sentidos, tuyos, Nos acompañará siempre, Palabras en el parque de las palabras y Shame.
+
+## Revisión de obras y versiones
+
+En la web se reúnen las publicaciones homónimas de Arrotzak, Boxing for a job, Dire Streets, Harp in the beach, Haunted house, Ilundura, Shooting star dandelion, The end of the word y Words falling. También se reúnen las mezclas de 8 horas, Desberdinek Arteko Antolaketa II y Retorno, las cuatro grabaciones de Código deontológico, y las versiones recitada e instrumental de Princesa. Stidiek ha confirmado que Breaking the harp y Breaking The Harp Egg son una sola composición.
+
+Pendiente de confirmación: relación de Smokin Love con Smoking Love y de Sadness unlocked con Sadness locked in a song.
+
+El enlace de Spotify a Haunted House se ha corregido por cotejo de catálogo; Crystal Mountains mantiene su ficha junto a Montañas de cristal.
