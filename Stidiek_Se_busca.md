@@ -14,7 +14,7 @@
 | 07 | [Whatever / Cualquier cosa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan) | Por confirmar | Por confirmar | Comparte música con Banan-banan / Una a una según el autor. Publicada Cualquier cosa; pendiente de letra inglesa. |
 | 08 | [Empatía](https://jiriartem.github.io/Stidiek_Music_Lyrics/#empatia) | Por confirmar | Por confirmar | Publicadas versiones de 2006 y 2015, con acordes y originales. |
 | 09 | Inventario | Socorro Latasa | Stidiek | Homenaje a Nati Goñi Idoate. Letra, partituras y grabación localizadas. Conservar la dedicatoria. |
-| 10 | Las cosas pequeñas | Puede ser instrumental | Por confirmar | Copia impresa localizada. Comprobar si contiene letra o solo música. |
+| 10 | Las cosas pequeñas | Instrumental | Stidiek | Confirmadas tres páginas de tablatura para dos guitarras, partes P1–P5, con chorus, eco, distorsión y slides. Sin letra. |
 | 11 | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas) | — | — | Publicadas las dos versiones confirmadas por el autor. Comparte música con «Nora joan dira». Son canciones independientes con letras de distinto contenido e idioma. |
 | 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Cotejada con copia impresa: acordes y punteo coinciden con la transcripción publicada. También localizada una copia manuscrita repetida con anotaciones musicales; se conserva como fuente, sin duplicar la letra. Grupo Aijó. |
 | 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
