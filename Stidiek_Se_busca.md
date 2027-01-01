@@ -8,7 +8,7 @@
 | 01 | Código deontológico | Isabel Hualde | Stidiek | Localizar el texto o la grabación. |
 | 02 | Nunca | Teresa Ramos | Stidiek | Primera foto transcrita parcialmente. Acordes amarillos visibles: C, Bb, D#, F y F#; ubicación orientativa. Faltan revisar palabras dudosas y posible continuación. |
 | 03 | El pozo | Iosu Moracho | Stidiek | Buscar también por el nombre del letrista. |
-| 04 | Día de trabajo | Stidiek | Stidiek | Localizar la letra. |
+| 04 | [Día de trabajo / 8 horas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2232618) | Stidiek | Stidiek | Letra publicada como «8 horas», versión con voz; «Día de trabajo» es título alternativo. También existe un remix instrumental. |
 | 05 | Poema sin título identificado | Transcripción cotejada | Clasificación pendiente | Foto localizada y transcripción confirmada como correcta por Stidiek. Comienza «Siento cientos de manos urdiendo en mi cabeza». Se conserva sin título; falta confirmar si corresponde a una canción o a un poema antes de incorporarlo al cancionero. |
 | 06 | Fragile / Frágil | Inglés transcrito; castellano localizado | Acordes orientativos transcritos | La foto actual permite leer la letra inglesa y los acordes como notas orientativas, sin posición exacta. La recopilación «Stidiek, algunas letras.doc» contiene «Fragilidad» en castellano; queda cotejar e incorporar esa versión. |
 | 07 | [Whatever / Cualquier cosa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan) | Por confirmar | Por confirmar | Comparte música con Banan-banan / Una a una según el autor. Publicada Cualquier cosa; pendiente de letra inglesa. |
@@ -87,7 +87,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 01 | [MP3](https://drive.google.com/file/d/10EZmMdLEW0CfQiJjLuSYne-IJzTnnHAs/view) y WAV | Grabaciones localizadas | ☐ | También MP3 en PC; existen versiones recitadas. Falta texto. |
 | 02 | ☐ | MP3 localizado | ☐ | `Nunca_1.0.mp3` en el PC; correo «Nunca. Teresa Ramos». Falta texto. |
 | 03 | [MP3](https://drive.google.com/file/d/1yt8Qu2cPKvA8At-uOGmCkDeFRErGTfSX/view) y WAV | MP3 localizado | ☐ | Grabación de 2023 y recitado de Iosu Moracho Cortés. Falta texto. |
-| 04 | ☐ | ☐ | ☐ | |
+| 04 | Ficha y letra publicadas en Jamendo / web | — | — | «Día de trabajo» figura como «8 horas»; la letra de la versión con voz está publicada. Hay además un remix instrumental. |
 | 05 | ☐ | ☐ | ☐ | Fragmento sin título |
 | 06 | ☐ | Dos fotos localizadas | Localizada | Correo «Frágiles acordes» con dos JPG; posible texto «Fragilidad» en recopilación local, cotejar. La recopilación local «Stidiek, algunas letras.doc» incluye «Fragilidad»; comparar con «Frágil», citado también en el listado «acercandome al Limbo.txt». Confirmada la traducción por cotejo de las primeras estrofas: «Fragilidad» (castellano) en la recopilación DOC y «Fragile» (inglés), encabezado de dos fotografías con acordes en Descargas (`1000084306.jpg`, `1000084307.jpg`). Hay reflejos que dificultan parte de la lectura; solicitar foto completa sin reflejo. |
 | 07 | ☐ | ☐ | Localizada | [Whatever / Cualquier cosa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan). Comparte música con Banan-banan / Una a una según el autor. Publicada Cualquier cosa; pendiente de letra inglesa. |
