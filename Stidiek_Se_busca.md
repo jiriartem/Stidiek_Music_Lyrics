@@ -31,7 +31,7 @@
 | 24 | Sin título · «Tú lo dijiste» | — | — | Primeras palabras. Identificar el título.  La letra es reflexión generacional|
 | 25 | Cero | — | — | [Contando hacia atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#contando-hacia-atras). Posible coincidencia; el autor aún no confirma que sea Cero. |
 | 26 | [No quiero consejos / No Advice](https://jiriartem.github.io/Stidiek_Music_Lyrics/#advice) | Stidiek | — | Publicada en castellano e inglés en la misma ficha. En la novena tanda apareció otra copia de «No Advice». |
-| 27 | [La última carta](https://jiriartem.github.io/Stidiek_Music_Lyrics/#ultima-carta) | Stidiek | — | Publicada con créditos de interpretación. |
+| 27 | [La última carta](https://jiriartem.github.io/Stidiek_Music_Lyrics/#ultima-carta) | Stidiek | — | Publicada con acordes y créditos de interpretación. Añadidos apuntes manuscritos de esta copia, con lecturas parciales y correcciones de letra no resueltas. |
 | 28 | [Estos tres años](https://jiriartem.github.io/Stidiek_Music_Lyrics/#estos-tres-anos) | — | — | Publicada la letra localizada en X.HTM bajo el título Tres años. Título definitivo confirmado. |
 | 29 | It's One | — | — | Mal anotado. Según el dictado ya hay copia. Identificar dónde está o con qué título figura. No aparece con este nombre en la web. |
 | 30 | [Mi herida con forma de sonrisa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#mi-herida-con-forma-de-sonrisa) | — | — | Publicada la letra y su DOC original. Transcripción del documento original STIDI.DOC. Se conservan las palabras y la puntuación del texto recuperado. |
