@@ -16,7 +16,7 @@
 | 09 | Inventario | Socorro Latasa | Stidiek | Homenaje a Nati Goñi Idoate. Letra, partituras y grabación localizadas. Conservar la dedicatoria. |
 | 10 | Las cosas pequeñas | Puede ser instrumental | Por confirmar | Copia impresa localizada. Comprobar si contiene letra o solo música. |
 | 11 | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas) | — | — | Publicadas las dos versiones confirmadas por el autor. Comparte música con «Nora joan dira». Son canciones independientes con letras de distinto contenido e idioma. |
-| 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Ya publicada. Posibles copias en papel y ordenador. Contar una sola vez. |
+| 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Cotejada con esta copia impresa: acordes y punteo coinciden con la transcripción publicada. Grupo Aijó. |
 | 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
 | 14 | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel) | — | — | Publicada con indicaciones musicales y DOC original. |
 | 15 | Picking Rain | — | — | Conservar la grafía del dictado hasta cotejarla. |
