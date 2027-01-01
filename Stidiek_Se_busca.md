@@ -40,7 +40,7 @@
 | 33 | [Me quedé dormido mientras pensaba](https://jiriartem.github.io/Stidiek_Music_Lyrics/#me-quede-dormido) | — | — | Publicada la letra y su DOC original. |
 | 34 | Dressed in chains | — | — | Ya hay copia según el dictado. Posible coincidencia fonética con [Dressed in Chains](https://jiriartem.github.io/Stidiek_Music_Lyrics/#dressed-in-chains). Mantener separada hasta confirmación. |
 | 35 | Whispers | — | — | Letra en inglés. |
-| 36 | Fuera | — | — | Título confirmado. Es una canción independiente. Aparece junto a «Chica Líquida» (nº 22). |
+| 36 | [Fuera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#fuera) | — | — | Publicada transcripción parcial de la sección titulada «¡Fuera!» en la foto. Se mantienen los versos borrosos marcados como dudosos. Es independiente de «Chica líquida» (nº 22). |
 | 37 | Not For You | — | — | Mencionada dos veces en esta tanda. Posible copia ya disponible. También se mencionó «Reflejos» (nº 19). |
 | 38 | Vivir en ti | — | — | El autor confirma dos versiones similares que cambian de persona. Falta localizar Vivir en ti. El documento que lleva ti en su nombre contiene Vivir en mí. |
 | 39 | Simpatético | — | — | Localizar la letra.  Es una palabra inventada |
@@ -48,8 +48,8 @@
 | 41 | Silently | — | — | Pendiente de localizar. Se desconoce si hubo versión en castellano. |
 | 42 | Las horas y yo | — | — | Localizar la letra. Mantener separada de «Horas muertas» (nº 11). |
 | 43 | [Las dos voces de mis dos botas / Botas y Voces](https://jiriartem.github.io/Stidiek_Music_Lyrics/#botas-voces) | — | — | Publicada la letra y su DOC original. El encabezado original entrelaza las letras con la grafía «b V o O t C a E s S». También identificada como «Otras voces» en el listado de búsqueda. |
-| 44 | Nora joan dira | — | — | Grafía provisional en euskera. El dictado transcribió «Nora John dirá». Comparte música con «Horas muertas». Letra propia en euskera y contenido diferente. Ficha independiente. El listado «acercandome al Limbo.txt» confirma la grafía. Hay MP3 local con voz e instrumental; pendiente la letra. |
-| 45 | [Leaving / Movimiento lunar](https://jiriartem.github.io/Stidiek_Music_Lyrics/#leaving) | — | — | El autor confirma «Movimiento lunar» como versión castellana paralela, con letra diferente. Publicada con acordes, pendientes de cotejo visual. Falta la letra inglesa. |
+| 44 | [Nora joan dira?](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nora-joan-dira) | Aitor Sánchez (crédito impreso) | — | Publicadas la letra en euskera y las indicaciones de acordes. Comparte música con «Horas muertas»; conserva su letra propia y ficha independiente. |
+| 45 | [Leaving / Movimiento lunar](https://jiriartem.github.io/Stidiek_Music_Lyrics/#leaving) | — | — | Publicadas las dos letras. «Movimiento lunar» es la versión castellana paralela y tiene acordes pendientes de cotejo visual. |
 | 46 | [Crisis](https://jiriartem.github.io/Stidiek_Music_Lyrics/#crisis) | — | — | Publicada la letra y las indicaciones de guitarra, bajo y batería. Se incorpora la corrección manuscrita «otras mentiras y la verdad»; el impreso parece decir «las». |
 | 47 | [Nómada / Ni pueblo, ni especie elegida](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2140240) | — | — | Publicada la letra de «Nómada», versión cantada de la composición publicada en Jamendo como instrumental «Ni pueblo, ni especie elegida». |
 | 48 | [What We Must Overcome / Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender) | — | — | Publicadas las letras castellana e inglesa. La versión inglesa se transcribió de la foto; se conserva «I seat and watch the flight» tal como está impreso. |
