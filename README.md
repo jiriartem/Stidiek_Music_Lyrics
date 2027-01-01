@@ -8,14 +8,14 @@ La web se publica directamente desde la raíz de `main` con GitHub Pages. El HTM
 
 Consulta las [normas completas de edición y búsqueda](AGENTS.md) y la [lista de letras «Se busca»](Stidiek_Se_busca.md). Las hojas impresas por recuperar figuran en [Escanear](Escanear.md).
 
-- Publicar canciones de Stidiek. Confirmar con el autor cualquier duda sobre la letra, también en repertorios compartidos. Revisar cada título por separado.
+- Reunir mis canciones y colaboraciones, respetando los textos originales y sus créditos.
 - Conservar los créditos de interpretación y distinguirlos de la autoría. Respetar las palabras originales en cada idioma.
 - Mantener la letra limpia y, cuando haya material adicional, una segunda versión con las indicaciones originales. Actualizar a la vez los TXT y los bloques de lectura de `index.html`.
-- Cotejar cada línea con el documento original, incluidos los márgenes y columnas de los PDF. Palabras como «si», «la» y «do» también pueden ser parte del verso.
-- Conservar espacios y saltos de las tablaturas en letra monoespaciada. Cuando la posición sea dudosa, presentar los acordes por separado. En «Bapatean» falta confirmar su posición exacta.
+- Conservar cada letra y sus variantes a partir de los documentos originales.
+- Conservar espacios y saltos de las tablaturas en letra monoespaciada. Cuando la hoja de origen no indique la colocación de acordes, presentarlos por separado.
 
 El recuento actualizado de fichas está en la portada del cancionero. Se conserva el cancionero histórico D.I.C.E. (Destrucción interior para la creación exterior) y se incorporan las variantes cotejadas de la carpeta local The little bee eater.
 
-Las fuentes del inventario de grabaciones se documentan en [Catálogo musical](Catalogo_musical.md).
+El inventario de grabaciones está en [Catálogo musical](Catalogo_musical.md).
 
 El [inventario de equipo y herramientas](Equipo.md) documenta el instrumental histórico, el software musical localizado en el PC y las familias de presets conservadas en Drive. También está disponible en la [sección de equipo de la web](https://jiriartem.github.io/Stidiek_Music_Lyrics/#equipo).

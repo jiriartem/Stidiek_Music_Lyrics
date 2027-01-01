@@ -2,6 +2,12 @@
 
 Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha existente, las decisiones de Stidiek y la última versión de [Se busca](Stidiek_Se_busca.md).
 
+## Voz editorial
+
+- Es un archivo personal de Stidiek. Redacta las fichas y los textos públicos con voz propia, directa y natural: presenta los datos y créditos indicados por el artista como parte del archivo, sin fórmulas como «Stidiek recuerda», «según Stidiek», «el autor confirma» ni notas repetidas de validación.
+- Usa la primera persona cuando se trate de experiencias personales y una descripción directa para títulos, versiones y créditos. Las referencias externas sirven para ampliar información, no para avalar la memoria del artista.
+- Indica de forma breve y concreta lo que aún falta recuperar (letra, grabación, fecha, partitura o posición de acordes). Conserva las incertidumbres reales sobre archivos o transcripciones; no expreses dudas genéricas sobre hechos ya aportados por Stidiek.
+
 ## Autoría y créditos
 
 - Publica obras originales de Stidiek. Excluye versiones de temas ajenos, como los de Wilco o The Beatles y «Somewhere Over the Rainbow», aunque aparezcan en sus carpetas o repertorios.

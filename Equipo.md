@@ -1,10 +1,10 @@
 # Equipo y herramientas del estudio de Stidiek
 
-Inventario en evolución. Consulta inicial en diciembre de 2026. La presencia de un equipo en fuentes históricas o de software y presets en archivos actuales permite recuperar herramientas de trabajo, con fechas de uso y vigencia pendientes de confirmar.
+Instrumentos, programas y configuraciones de distintas etapas de mi estudio.
 
 ## Instrumentos y equipo físico
 
-Fuente: [perfil público de Stidiek en Hispasonic](https://www.hispasonic.com/usuarios/stidiek_hs/equipo), con 12 referencias.
+También en [mi perfil de Hispasonic](https://www.hispasonic.com/usuarios/stidiek_hs/equipo), con 12 referencias.
 
 | Categoría | Equipo |
 | --- | --- |
@@ -17,7 +17,7 @@ Fuente: [perfil público de Stidiek en Hispasonic](https://www.hispasonic.com/us
 
 ## Software musical
 
-Fuente: accesos del escritorio de Windows (incluidas las carpetas Synths, Guitarra y AudioServices). Se verificó la existencia de sus destinos; Spitfire Audio figura en el inventario de aplicaciones. Conviene verificar funcionamiento y bibliotecas al recuperar una sesión.
+Fuente: accesos del escritorio de Windows (incluidas las carpetas Synths, Guitarra y AudioServices). Spitfire Audio también forma parte del inventario de aplicaciones.
 
 | Área | Herramientas |
 | --- | --- |
@@ -30,15 +30,15 @@ Fuente: accesos del escritorio de Windows (incluidas las carpetas Synths, Guitar
 
 ## Presets y configuraciones
 
-Fuente: búsquedas y revisión de carpetas en Google Drive. Se han identificado bancos, configuraciones y directorios de contenido de usuario y de fábrica.
+Bancos, configuraciones y carpetas de contenido de usuario y de fábrica conservados en Drive.
 
-| Familia | Evidencia |
+| Familia | Recursos |
 | --- | --- |
 | Cubase y Cakewalk | Cubase LE AI Elements contiene User Presets (Pattern Arp) y MIDI Remote. Se localizaron además carpetas de Cakewalk by BandLab, presets de efectos, cadenas FX, ecualización y VST3. |
 | Native Instruments | Carpetas de Absynth 5 (Libraries, Controller Pages, Sounds), FM8, Reaktor 6 (Blocks, Ensembles, Library), Kontakt 7 y 8 y User Content (Raum). Kontakt 8 conserva carpetas de efectos, cadenas de efectos, filtros, moduladores y scripts. |
 | Guitarra y efectos | POD Farm 2 contiene bancos User, Guitar, Vocal, Bass, Songs, POD Farm 1+MIDI y POD Farm Free. Presets_Mar24_2025 incluye bancos Clean, Crunch, Heavy Guitar, Vocals, Bass, Gold Bundle y Xtra Tones. Hay carpetas de AmpliTube 5, Guitar Rig, ToneLib-TubeWarmthEx y TONEX (Backup, FactoryPresets, TONEX Pedal, ToneNET y Modeler). |
 | Muestreo y síntesis | SampleTank 4 contiene Sets, Multis, Effects Presets, Patterns, Arpeggios, Phraser, Strummer y Modulations. También se localizaron carpetas de Syntronik 2 y Arturia. |
 
-Queda pendiente cotejar los presets personalizados, las copias repetidas, las versiones de las bibliotecas y el equipo utilizado en etapas históricas o en grabaciones específicas.
+El inventario irá incorporando presets personalizados y detalles de las distintas sesiones de trabajo.
 
 [Volver al archivo musical](https://jiriartem.github.io/Stidiek_Music_Lyrics/#equipo)

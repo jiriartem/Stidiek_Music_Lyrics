@@ -2,26 +2,26 @@
 
 ## Fuentes de referencia
 
-- [Jamendo · Álbumes](https://www.jamendo.com/artist/2222/stidiek/albums) — fuente principal, indicada por Stidiek.
+- [Jamendo · Álbumes](https://www.jamendo.com/artist/2222/stidiek/albums) — catálogo principal.
 - [Jamendo · Singles](https://www.jamendo.com/artist/2222/stidiek/singles) — fuente principal.
 - [Last.fm · Temas de todos los tiempos](https://www.last.fm/es/music/Stidiek/+tracks?date_preset=ALL) — fuente complementaria para títulos antiguos y variantes. Se recorrieron las siete páginas completas: 306 registros (50 por página en las seis primeras y 6 en la última), incluidos duplicados, errores de codificación, versiones y maquetas.
 
 ## Estado del inventario
 
-Se han recorrido los 11 álbumes y la lista de singles hasta el final. **113 grabaciones catalogadas** (73 pistas de álbumes y 40 singles); **73 instrumentales confirmadas por Stidiek**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. En el índice web se presenta una sola ficha por obra; las pistas y los enlaces de cada álbum permanecen separados dentro de esa ficha. Las categorías pueden solaparse cuando hay versiones de distinto tipo. Consulta la [lista de instrumentales](Instrumentales.md).
+El inventario reúne los 11 álbumes y sus singles. **113 grabaciones catalogadas** (73 pistas de álbumes y 40 singles); **73 grabaciones instrumentales**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. En el índice web se presenta una sola ficha por obra; las pistas y los enlaces de cada álbum permanecen separados dentro de esa ficha. Las categorías pueden solaparse cuando hay versiones de distinto tipo. Consulta la [lista de instrumentales](Instrumentales.md).
 
-En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son instrumentales. Si aparece una versión cantada en francés vinculada al proyecto, su letra es de Stéphane Deprost. Las dos pistas de título idéntico «Código deontológico» conservan sus identificadores individuales: el autor confirma que una es instrumental y las etiquetas apuntan a 2128845, pendiente de verificar.
+Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en francés, si se incorpora: letra de Stéphane Deprost. Las dos pistas de título idéntico «Código deontológico» conservan sus identificadores individuales: una de ellas es instrumental; la etiqueta filmscore corresponde a la pista 2128845.
 
 ## Otras facetas de la actividad musical
 
-El archivo también contiene grabaciones de otros artistas y trabajos de grabación, edición y otras colaboraciones de Stidiek. Esta faceta está documentada de forma parcial. Registrar la autoría de cada obra y, cuando se conozca, la participación técnica concreta de Stidiek. En InVerso Troupe, «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
+El archivo reúne también grabaciones de otros artistas, trabajos de grabación y edición, otras colaboraciones y sus créditos de autoría y participación técnica. En InVerso Troupe, «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
 
 ## Conciertos y actuaciones
 
 Sección complementaria al catálogo de obras propias, para documentar actuaciones y participaciones en radio.
 
-- **Reciclarte** — concierto significativo. El repertorio está recogido en un PowerPoint; la lista completa queda pendiente de cotejar. Entre las piezas identificadas figura «God Only Knows», versión de The Beach Boys incluida en *Pet Sounds*, interpretada como homenaje a Brian Wilson. También consta su interpretación en la librería Clarín. Se registra como actuación y versión, no como obra original de Stidiek.
-- **SER Navarra** — participaciones radiofónicas en «Música a otra parte», documentadas como actividad complementaria.
+- **Reciclarte** — concierto significativo. El repertorio se conserva en un PowerPoint. Entre las piezas identificadas figura «God Only Knows», versión de The Beach Boys incluida en *Pet Sounds*, interpretada como homenaje a Brian Wilson. También consta su interpretación en la librería Clarín. Actuación y versión de The Beach Boys.
+- **SER Navarra** — participaciones radiofónicas en «Música a otra parte», enlaces a las grabaciones del programa.
 
 El contexto instrumental y técnico se reúne en [Equipo y herramientas del estudio](Equipo.md).
 
@@ -51,8 +51,8 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | Pista | Clasificación |
 | --- | --- |
 | [Código deontológico (Recitado por la autora Isabel Hualde)](https://www.jamendo.com/track/2128846/codigo-deontologico-recitado-por-la-autora-isabel-hualde) | Recitado por la autora |
-| [Código deontológico (de Isabel Hualde)](https://www.jamendo.com/track/2128844/codigo-deontologico-de-isabel-hualde) | Recitado probable (etiqueta spokenword) |
-| [Código deontológico (de Isabel Hualde)](https://www.jamendo.com/track/2128845/codigo-deontologico-de-isabel-hualde) | Instrumental probable (una instrumental confirmada; etiqueta filmscore) |
+| [Código deontológico (de Isabel Hualde)](https://www.jamendo.com/track/2128844/codigo-deontologico-de-isabel-hualde) | Recitado · etiqueta spokenword |
+| [Código deontológico (de Isabel Hualde)](https://www.jamendo.com/track/2128845/codigo-deontologico-de-isabel-hualde) | Etiqueta filmscore · pista instrumental por asignar |
 
 ### 88 Keys Not To Write Words (2013)
 [Ficha del álbum](https://www.jamendo.com/album/122492/88-keys-not-to-write-words)
@@ -213,12 +213,12 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 
 ## Pistas útiles para el cancionero
 
-- Last.fm presenta [What we must overcome (Trascender early version)](https://www.last.fm/es/music/Stidiek/_/What+we+must+overcome+(Trascender+early+version)), que refuerza la pista de relación con Trascender; queda pendiente confirmar la letra.
+- Last.fm presenta [What we must overcome (Trascender early version)](https://www.last.fm/es/music/Stidiek/_/What+we+must+overcome+(Trascender+early+version)), la versión inglesa temprana de Trascender.
 - Jamendo conserva [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos), [Código deontológico](https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde) e [Inventario](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023).
 
 ## Cotejo de Last.fm
 
-Identificaciones confirmadas por Stidiek:
+Títulos, versiones y relaciones entre obras:
 
 | Título de Last.fm | Identificación |
 | --- | --- |
@@ -233,12 +233,12 @@ Sadness locked in a song / Los Malditos es el réquiem instrumental y tema princ
 
 Otros títulos de la primera tanda pendientes de clasificación: 15-12-2001, Ángeles aleatorios, Azken Hitzak, Mis sentidos, tuyos, Nos acompañará siempre, Palabras en el parque de las palabras y Shame.
 
-## Revisión de obras y versiones
+## Obras y versiones
 
-En la web se reúnen las publicaciones homónimas de Arrotzak, Boxing for a job, Dire Streets, Harp in the beach, Haunted house, Ilundura, Shooting star dandelion, The end of the word y Words falling. También se reúnen las mezclas de 8 horas, Desberdinek Arteko Antolaketa II y Retorno, las cuatro grabaciones de Código deontológico, y las versiones recitada e instrumental de Princesa. Stidiek ha confirmado que Breaking the harp y Breaking The Harp Egg son una sola composición.
+En la web se reúnen las publicaciones homónimas de Arrotzak, Boxing for a job, Dire Streets, Harp in the beach, Haunted house, Ilundura, Shooting star dandelion, The end of the word y Words falling. También se reúnen las mezclas de 8 horas, Desberdinek Arteko Antolaketa II y Retorno, las cuatro grabaciones de Código deontológico, y las versiones recitada e instrumental de Princesa. Breaking the harp y Breaking The Harp Egg son una sola composición.
 
-Stidiek confirma que «Smokin Love» es una errata de «Smoking Love»: ambas publicaciones se reúnen en una ficha. «Sadness unlocked» es una obra independiente de «Sadness locked in a song» y continúa su título; ambas fichas se enlazan entre sí.
+«Smokin Love» es una errata de «Smoking Love»: ambas publicaciones se reúnen en una ficha. «Sadness unlocked» es una obra independiente de «Sadness locked in a song» y continúa su título; ambas fichas se enlazan entre sí.
 
 El enlace de Spotify a Haunted House se ha corregido por cotejo de catálogo; Crystal Mountains mantiene su ficha junto a Montañas de cristal.
 
-- **High and Slow** — pieza instrumental confirmada por Stidiek. Recuerda un vídeo con InVerso Troupe en Onki Xin, pendiente de localizar. Su posible uso en Celofan sigue pendiente de aclarar.
+- **High and Slow** — pieza instrumental. Grabación en vídeo con InVerso Troupe en Onki Xin, por recuperar. El archivo también contiene una referencia a Celofan.

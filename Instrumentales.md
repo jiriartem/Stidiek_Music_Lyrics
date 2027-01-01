@@ -1,6 +1,6 @@
 # Instrumentales de Stidiek
 
-73 grabaciones confirmadas por el autor en Jamendo. La misma composición puede aparecer en distintas grabaciones o publicaciones. Consulta el [catálogo musical completo](Catalogo_musical.md) para el contexto de cada álbum.
+73 grabaciones instrumentales en Jamendo. La misma composición puede aparecer en distintas grabaciones o publicaciones. Consulta el [catálogo musical completo](Catalogo_musical.md) para el contexto de cada álbum.
 
 | Título | Publicación |
 | --- | --- |
@@ -78,6 +78,6 @@
 | [Zig Zag](https://www.jamendo.com/track/91825/zig-zag) | Feelms |
 | [ZityZen](https://www.jamendo.com/track/1767659/zityzen) | Single |
 
-## Identificación pendiente
+## Otra versión instrumental
 
-- [Código deontológico (de Isabel Hualde), pista 2128845](https://www.jamendo.com/track/2128845/codigo-deontologico-de-isabel-hualde). El autor confirma que una de las dos pistas homónimas es instrumental y las etiquetas sugieren esta identificación.
+- [Código deontológico (de Isabel Hualde), pista 2128845](https://www.jamendo.com/track/2128845/codigo-deontologico-de-isabel-hualde). Una de las dos pistas homónimas es instrumental. Esta pista lleva la etiqueta filmscore; falta asignar la grabación a su enlace.

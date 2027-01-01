@@ -44,9 +44,9 @@ document.getElementById('albumes-cuenta').textContent = albumCount;
 document.getElementById('resumen-catalogo').textContent =
   categoryCounts.todas + ' obras y fichas · ' +
   categoryCounts.instrumental + ' con versión instrumental · ' +
-  categoryCounts.pendiente + ' letras pendientes · ' +
+  categoryCounts.pendiente + ' letras por recuperar · ' +
   categoryCounts.recitado + ' con versión recitada · ' +
-  categoryCounts.verificar + ' por verificar (una obra puede tener varias categorías)';
+  categoryCounts.verificar + ' grabaciones por clasificar (una obra puede tener varias categorías)';
 for (const option of filter.options) {
   option.textContent += ' (' + categoryCounts[option.value] + ')';
 }
