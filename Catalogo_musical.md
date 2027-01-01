@@ -190,7 +190,7 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [Aire en el sistema solar](https://www.jamendo.com/track/2132311/aire-en-el-sistema-solar) | 02:11 | Título alternativo de Whatever · [ficha de la obra](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan) |
 | [Flor ruidosa](https://www.jamendo.com/track/2128984/flor-ruidosa) | 02:46 | Con voz |
 | [Desberdinek Arteko Antolaketa II - BI (Clean Mix)](https://www.jamendo.com/track/2128857/desberdinek-arteko-antolaketa-ii-bi-clean-mix) | 01:11 | Instrumental |
-| [Basati baten jaiotza](https://www.jamendo.com/track/2127768/basati-baten-jaiotza) | 02:54 | Con voz |
+| [Basati baten jaiotza](https://www.jamendo.com/track/2127768/basati-baten-jaiotza) | 02:54 | Versión en euskera de [Nacimiento de un villano](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nacimiento-de-un-villano) |
 | [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos) | 02:58 | Con voz |
 | [Desberdinek Arteko Antolaketa II](https://www.jamendo.com/track/2061815/desberdinek-arteko-antolaketa-ii) | 01:11 | Instrumental |
 | [Código deontológico (Del poemario de Isabel Hualde)](https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde) | 02:34 | Recitado (etiqueta spokenword) |

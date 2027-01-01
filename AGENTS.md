@@ -33,6 +33,8 @@ Estas normas se aplican a todo el repositorio. Antes de editar, revisa la ficha 
 
 ## Decisiones ya confirmadas
 
+- «Nacimiento de un villano» y «Basati baten jaiotza» son versiones paralelas de la misma composición en castellano y euskera. Conserva ambas letras y la grabación dentro de una única ficha.
+
 - «Tumbleweeds» es original de Stidiek.
 - En «Amigos atrás», la letra es de Stidiek y Aijó es el grupo. En «La última carta», la letra es de Stidiek y se conservan los créditos de interpretación.
 - Usa «Zabaldika's mistake» para la ficha identificada como `go-away`. «+ Albertico» es una anotación personal o dedicatoria.

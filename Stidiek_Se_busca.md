@@ -210,3 +210,5 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf�
 - [Nubes](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-1760399): poema de José Hierro; grabación publicada como «Nubes - Live @ Corte Inglés». Texto no incluido.
 
 - [Hoy no voy a despertarme](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2179739): letra completa publicada.
+
+- [Nacimiento de un villano / Basati baten jaiotza](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nacimiento-de-un-villano): versiones paralelas en castellano y euskera; letra en euskera actualizada y grabaciones reunidas en una única ficha.
