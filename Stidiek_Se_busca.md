@@ -208,3 +208,5 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf�
 - [Negro](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2208583): poema hecho canción. Publicado el texto del poemario La letra pequeña.
 
 - [Nubes](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-1760399): poema de José Hierro; grabación publicada como «Nubes - Live @ Corte Inglés». Texto no incluido.
+
+- [Hoy no voy a despertarme](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2179739): letra completa publicada.

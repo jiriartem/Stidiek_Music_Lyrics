@@ -184,7 +184,7 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [Taxi](https://www.jamendo.com/track/2208585/taxi) | 04:31 | Con voz |
 | [Negro](https://www.jamendo.com/track/2208583/negro) | 08:08 | Poema de Stidiek hecho canción · [letra](letras/negro-letra.txt) |
 | [Réquiem a los infinitos](https://www.jamendo.com/track/2191739/requiem-a-los-infinitos) | 03:57 | Instrumental |
-| [Hoy no voy a despertarme](https://www.jamendo.com/track/2179739/hoy-no-voy-a-despertarme) | 03:43 | Con voz |
+| [Hoy no voy a despertarme](https://www.jamendo.com/track/2179739/hoy-no-voy-a-despertarme) | 03:43 | Con voz · [letra](letras/hoy-no-voy-a-despertarme-letra.txt) |
 | [Sadness unlocked](https://www.jamendo.com/track/2169132/sadness-unlocked) | 01:55 | Instrumental |
 | [Ni pueblo, ni especie elegida](https://www.jamendo.com/track/2140240/ni-pueblo-ni-especie-elegida) | 01:46 | Instrumental |
 | [Aire en el sistema solar](https://www.jamendo.com/track/2132311/aire-en-el-sistema-solar) | 02:11 | Título alternativo de Whatever · [ficha de la obra](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan) |
