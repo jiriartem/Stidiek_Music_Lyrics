@@ -35,11 +35,39 @@ tu tristeza sigue ahí,
 sigue ahí,
 sigue ahí...
 
-Acordes y notas de bajo (transcripción de la foto)
+Acordes, posiciones y rasgueos (transcripción de la foto)
 ───────────────────────────────────────────────
 Mi- (con Fa#/Mi)
-Sol (con Re/Mi)
-La (con Fa#/Mi)
-La7 (con Re/Mi)
+1:             0
+2:       7  7  0
+3:       0  0  0
+4:    5  5     5  5
+5: (7) 7  7     7
+6:    0     0  0
+     ↑  ↓  ↑  ↓  ↑  ↓
 
-La foto no indica la colocación de estos acordes sobre los versos. Se conservan las notas entre paréntesis tal como aparecen.
+Sol (con Re/Mi)
+1:       0     0
+2:       0     0
+3:          7     7
+4:    5  5  5     5
+5:    5  5  5     5
+     ↑  ↑  ↓  ↓  ↑  ↓
+
+La (con Fa#/Mi)
+1:          0
+2:       7  0     0
+3:    6  6        6
+4: (7) 7  7     7
+5:    0  0     0
+     ↑  ↓  ↑  ↓  ↑  ↓
+
+La7 (con Re/Mi)
+1:       0     0
+2:       0     0
+3:    6  6  7     7
+4:    5  5  5     5
+5:    0  0  0     0
+     ↑  ↑  ↑  ↓  ↑  ↓
+
+La foto no indica dónde cambian los acordes dentro de cada verso. Estructura anotada: cantar la letra sobre la base, improvisar sobre ella, repetir la letra y cerrar con una outro minimizando los arpegios. La hoja remite a una grabación de 10 minutos. Las correcciones manuscritas de algunos versos no se distinguen con suficiente claridad; se conserva la lectura impresa.
