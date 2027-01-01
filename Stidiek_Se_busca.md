@@ -42,7 +42,7 @@
 | 35 | Whispers | — | — | Letra en inglés. |
 | 36 | [Fuera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#fuera) | — | — | Publicada transcripción parcial de la sección titulada «¡Fuera!» en la foto. Se mantienen los versos borrosos marcados como dudosos. Es independiente de «Chica líquida» (nº 22). |
 | 37 | [Not for You](https://jiriartem.github.io/Stidiek_Music_Lyrics/#not-for-you) | — | — | Publicada la letra de la hoja. En esta página no se distinguen acordes junto a la letra; se mantiene separada de «Reflejos» (nº 19). |
-| 38 | Vivir en ti | — | — | El autor confirma dos versiones similares que cambian de persona. Falta localizar Vivir en ti. El documento que lleva ti en su nombre contiene Vivir en mí. |
+| 38 | [Vivir en ti](https://jiriartem.github.io/Stidiek_Music_Lyrics/#vivir-en-ti) | — | — | Publicada la versión de la hoja con sus acordes manuscritos orientativos. Se mantiene separada de «Vivir en mí» (nº 21), porque cambia la persona de la letra. |
 | 39 | [Simpatético](https://jiriartem.github.io/Stidiek_Music_Lyrics/#simpatetico) | — | — | Publicada la letra y la transcripción orientativa de acordes manuscritos. «Simpatético» es una palabra inventada y el título de la canción. |
 | 40 | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter) | — | — | Publicadas ambas letras, tablaturas y acordes. |
 | 41 | Silently | — | — | Pendiente de localizar. Se desconoce si hubo versión en castellano. |
