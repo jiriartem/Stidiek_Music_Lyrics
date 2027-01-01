@@ -1,7 +1,7 @@
 # Se busca · Stidiek
 
 **Tandas 1 a 10 · 29 de diciembre de 2026**  
-62 entradas provisionales. Incluyen primeros versos, un fragmento de poema y posibles duplicados. Los créditos proceden del dictado. Los nombres se conservan como se han transcrito hasta confirmar su grafía.
+63 entradas provisionales. Incluyen primeros versos, un fragmento de poema y posibles duplicados. Los créditos proceden del dictado. Los nombres se conservan como se han transcrito hasta confirmar su grafía.
 
 | Nº | Título o pista | Letra | Música | Qué queda por hacer |
 | --- | --- | --- | --- | --- |
@@ -67,6 +67,7 @@
 | 60 | I Really Don't Like It | — | — | Letra inglesa transcrita y estilo anotado como «punkygrungy». Los acordes están impresos sobre los versos, pero falta cotejar los símbolos y conservar su posición. |
 | 61 | [Montañas de cristal](https://jiriartem.github.io/Stidiek_Music_Lyrics/#montanas-de-cristal) | — | — | Publicadas variantes del TXT de 2006 y del repertorio Reciclarte con indicaciones musicales; falta la letra inglesa. |
 | 62 | [Lluvia](https://jiriartem.github.io/Stidiek_Music_Lyrics/#lluvia) | — | — | Publicada la letra con los acordes por secciones y originales. |
+| 63 | [Anuncios clasificados](https://jiriartem.github.io/Stidiek_Music_Lyrics/#anuncios-clasificados) | — | — | Letra transcrita de hoja impresa. No se ven acordes; música pendiente de recuperar. Los teléfonos del original se omitieron de la copia pública. |
 
 ## Dudas de dictado
 
