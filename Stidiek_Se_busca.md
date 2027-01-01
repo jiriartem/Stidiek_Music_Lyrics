@@ -55,7 +55,7 @@
 | 48 | [What We Must Overcome / Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender) | — | — | Last.fm identifica What We Must Overcome como versión temprana de Trascender. Publicada la letra castellana de Trascender. Falta localizar y cotejar la inglesa. |
 | 49 | [Following You, Comet / Ideas desde las estrellas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#comet) | Stidiek | — | Publicada en inglés y castellano. Probable coincidencia con «Following your comet» del dictado. |
 | 50 | Warning #1 | — | — | Título provisional. Confirmar la grafía, los asteriscos y si son varias obras. Ver el dictado literal debajo. |
-| 51 | Decisión | — | — | Buscar la letra. |
+| 51 | [Decisión](https://jiriartem.github.io/Stidiek_Music_Lyrics/#decision) | — | — | Publicada la letra de la foto y los acordes legibles. La hoja comparte imagen con «Distancias vacías», pero las canciones están separadas por una línea irregular. Tablaturas numéricas pendientes de cotejo. |
 | 52 | [Distancias vacías](https://jiriartem.github.io/Stidiek_Music_Lyrics/#esfeo-letra-es) | Stidiek | — | Publicada en castellano junto a «Each Song For Each One». |
 | 53 | Sin título identificado · «¿Vives dentro de mis venas?» | — | — | Identificada por el autor como «Rutina de un imposible» (nº 16). [Documento bilingüe](https://docs.google.com/document/d/1PQsh6b1bRuzzFG4PteSiP7uv105UVzPO/edit). Cotejar con el papel y la versión cantada. |
 | 54 | [Nota para su pistola / Bizarre Note to Her Gun](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nota-para-su-pistola) | Stidiek | — | Cotejada otra variante castellana y añadidos los apuntes numéricos de la foto en un TXT separado; correspondencia de los números por confirmar. Sigue pendiente la versión inglesa completa. |
