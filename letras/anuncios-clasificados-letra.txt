@@ -1,6 +1,8 @@
 Anuncios clasificados
 ───────────────────
 
+Los números de teléfono impresos se sustituyen por [teléfono].
+
 SE NECESITA un dulce hogar
 sin los problemas de los demás,
 se necesita un piso en el paraíso;
