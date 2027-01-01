@@ -60,7 +60,7 @@
 | 53 | Sin título identificado · «¿Vives dentro de mis venas?» | — | — | Identificada por el autor como «Rutina de un imposible» (nº 16). [Documento bilingüe](https://docs.google.com/document/d/1PQsh6b1bRuzzFG4PteSiP7uv105UVzPO/edit). Cotejar con el papel y la versión cantada. |
 | 54 | [Nota para su pistola / Bizarre Note to Her Gun](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nota-para-su-pistola) | Stidiek | — | Publicada la versión castellana con pasajes en inglés; pendiente la versión inglesa completa. |
 | 55 | Rexur | — | — | Palabra inventada. Grafía confirmada por el autor, R E X U R. |
-| 56 | Simulador de sueños | — | — | El ejemplar incluye acordes. Conservar su posición y preparar letra sola y letra con acordes. |
+| 56 | [Simulador de sueños](https://jiriartem.github.io/Stidiek_Music_Lyrics/#simulador-de-suenos) | — | — | Publicadas la letra sola y la versión con acordes. Los punteos se conservaron; la tablatura pequeña queda pendiente de cotejo. |
 | 57 | [Una nueva rutina](https://jiriartem.github.io/Stidiek_Music_Lyrics/#una-nueva-rutina) | — | — | Publicada como obra independiente de «Rutina de un imposible». La corrección final se registró; acordes manuscritos pendientes de cotejo. |
 | 58 | Blind Song | — | — | No figura con este título entre las 15 fichas publicadas. Comprobar si existe copia digital con otro nombre. |
 | 59 | Planeta Solitario | Letra transcrita de copia impresa | — | La foto no incluye acordes. Sigue pendiente recuperar la interpretación mediante acordes, tablatura, maqueta o grabación de ensayo. |
