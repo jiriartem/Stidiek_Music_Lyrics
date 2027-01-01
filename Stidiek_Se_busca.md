@@ -9,7 +9,7 @@
 | 02 | Nunca | Teresa Ramos | Stidiek | Buscar también por el nombre de la letrista. |
 | 03 | El pozo | Iosu Moracho | Stidiek | Buscar también por el nombre del letrista. |
 | 04 | Día de trabajo | Stidiek | Stidiek | Localizar la letra. |
-| 05 | Poema sin título identificado | Por confirmar | Por confirmar | Buscar por «Siento cientos de manos urdiendo en mi cabeza». Es un fragmento, no un título. Probar también «manos urdiendo en mi cabeza» |
+| 05 | Poema sin título identificado | Texto localizado en foto | Clasificación pendiente | Foto localizada: comienza «Siento cientos de manos urdiendo en mi cabeza». Se conserva como texto sin título; falta confirmar si corresponde a una canción o a un poema antes de incorporarlo al cancionero. |
 | 06 | Fragile / Frágil | Por confirmar | Por confirmar | Copia impresa localizada. Comprobar el título en papel y digitalizar. La recopilación local «Stidiek, algunas letras.doc» incluye «Fragilidad»; comparar con «Frágil», citado también en el listado «acercandome al Limbo.txt». Confirmada la traducción por cotejo de las primeras estrofas: «Fragilidad» (castellano) en la recopilación DOC y «Fragile» (inglés), encabezado de dos fotografías con acordes en Descargas (`1000084306.jpg`, `1000084307.jpg`). Hay reflejos que dificultan parte de la lectura; solicitar foto completa sin reflejo. |
 | 07 | [Whatever / Cualquier cosa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan) | Por confirmar | Por confirmar | Comparte música con Banan-banan / Una a una según el autor. Publicada Cualquier cosa; pendiente de letra inglesa. |
 | 08 | [Empatía](https://jiriartem.github.io/Stidiek_Music_Lyrics/#empatia) | Por confirmar | Por confirmar | Publicadas versiones de 2006 y 2015, con acordes y originales. |
