@@ -58,3 +58,5 @@ estribillos: do si- mi re sol mi
 cambio1: do#- re#- si la
                      si- do#- la sol
 cambio2: do mi do mi la
+
+La copia impresa con anotaciones a lápiz confirma esta tabla. Las posiciones manuscritas son orientativas y no se asignan a sílabas concretas.
