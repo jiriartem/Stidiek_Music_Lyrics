@@ -27,7 +27,7 @@
 | 20 | [La canción equivocada / Wrong Song](https://jiriartem.github.io/Stidiek_Music_Lyrics/#cancion-equivocada) | — | — | Versiones confirmadas. Publicada la castellana con acordes; falta la inglesa. |
 | 21 | [Vivir en mí](https://jiriartem.github.io/Stidiek_Music_Lyrics/#vivir-en-mi) | — | — | Publicada la letra del documento cuyo encabezado dice Vivir en mi. Existe una segunda variante que cambia de persona. |
 | 22 | [Liquid Girl / Chica líquida](https://jiriartem.github.io/Stidiek_Music_Lyrics/#liquid-girl) | — | — | Publicadas las letras inglesa y castellanas; añadida otra variante castellana con acordes impresos. Correcciones manuscritas dudosas marcadas. «Fuera» (nº 36) es independiente. |
-| 23 | [S](https://jiriartem.github.io/Stidiek_Music_Lyrics/#s) | — | — | Publicadas las tres variantes de letra, confirmadas por el autor. |
+| 23 | [S](https://jiriartem.github.io/Stidiek_Music_Lyrics/#s) | — | — | Publicadas las tres variantes de letra, confirmadas por el autor. Añadidos el punteo de intro y los acordes manuscritos para solos, estribillo y música. |
 | 24 | [Tú lo dijiste](https://jiriartem.github.io/Stidiek_Music_Lyrics/#tu-lo-dijiste) | Stidiek | — | Incorporada la versión corregida por el autor a partir del borrador manuscrito. Los acordes marginales quedan como lectura provisional pendiente de cotejo. |
 | 25 | Cero | — | — | [Contando hacia atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#contando-hacia-atras). Posible coincidencia; el autor aún no confirma que sea Cero. |
 | 26 | [No quiero consejos / No Advice](https://jiriartem.github.io/Stidiek_Music_Lyrics/#advice) | Stidiek | — | Publicada en castellano e inglés en la misma ficha. En la novena tanda apareció otra copia de «No Advice». |
