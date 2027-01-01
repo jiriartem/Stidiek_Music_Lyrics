@@ -28,18 +28,7 @@ for (const item of indexItems) {
 }
 categoryCounts.todas = indexItems.length;
 
-const jamendoRecordings = new Set(
-  Array.from(document.querySelectorAll('article.track a[href*="jamendo.com/track/"]'), link => {
-    const path = new URL(link.href).pathname;
-    return path.split('/')[2];
-  })
-);
 const albumCount = document.querySelectorAll('article.album').length;
-const spotifyRecordings = new Set(Array.from(document.querySelectorAll('article.track a[href*="open.spotify.com/track/"]'), link => new URL(link.href).pathname.split('/')[2]));
-document.getElementById('total-letras').textContent = categoryCounts.letra;
-document.getElementById('total-grabaciones').textContent = jamendoRecordings.size;
-document.getElementById('total-spotify').textContent = spotifyRecordings.size;
-document.getElementById('total-albumes').textContent = albumCount;
 document.getElementById('albumes-cuenta').textContent = albumCount;
 document.getElementById('resumen-catalogo').textContent =
   categoryCounts.todas + ' obras y fichas · ' +
