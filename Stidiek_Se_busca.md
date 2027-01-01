@@ -17,7 +17,7 @@
 | 10 | Las cosas pequeñas | Instrumental | Stidiek | Confirmadas tres páginas de tablatura para dos guitarras, partes P1–P5, con chorus, eco, distorsión y slides. Sin letra. |
 | 11 | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas) | — | — | Publicadas las dos versiones confirmadas por el autor. Comparte música con «Nora joan dira». Son canciones independientes con letras de distinto contenido e idioma. |
 | 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Cotejada con copia impresa: acordes y punteo coinciden con la transcripción publicada. También localizada una copia manuscrita repetida con anotaciones musicales; se conserva como fuente, sin duplicar la letra. Grupo Aijó. |
-| 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
+| 13 | [¿Quieres sentir nieve caer?](https://jiriartem.github.io/Stidiek_Music_Lyrics/#quieres-sentir-nieve-caer) | Stidiek | — | Letra manuscrita localizada y publicada. Stidiek recuerda que se interpretó junto a «Happy Xmas (War Is Over)» de John Lennon para ayudar en el cierre de una galería de arte. |
 | 14 | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel) | — | — | Añadida la variante impresa con acordes. El cierre difiere de la versión anterior: «He estado dando gritos… / para que puedan callarme». DOC original conservado. |
 | 15 | Picking Rain | — | — | Publicada la letra inglesa de la hoja y sus acordes: solos, estribillo y final. Grafía confirmada: «Picking rain». |
 | 16 | Rutina de un imposible | — | — | [Publicada en castellano y euskera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#rutina-de-un-imposible) a partir del documento bilingüe. Cotejada con esta hoja impresa. Añadidos acordes manuscritos de lectura parcial; el texto en euskera termina en coma en el original. |
@@ -96,7 +96,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 10 | ☐ | ☐ | Localizada | Posible instrumental |
 | 11 | ☐ | ☐ | Por confirmar | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas). Publicadas las dos versiones confirmadas por el autor. Comparte música con «Nora joan dira». Son canciones independientes con letras de distinto contenido e idioma. |
 | 12 | [PDF](https://drive.google.com/file/d/1YfTVUG3v8neNkdvsjVUb9XjpGzEVdxVQ/view) | ☐ | Por confirmar | Aijó · Comprobar ordenador. |
-| 13 | ☐ | ☐ | ☐ | Identificar título. |
+| 13 | Letra manuscrita localizada | — | Localizada | [¿Quieres sentir nieve caer?](https://jiriartem.github.io/Stidiek_Music_Lyrics/#quieres-sentir-nieve-caer). Publicada la transcripción; interpretada junto a «Happy Xmas (War Is Over)» de John Lennon en el cierre de una galería de arte. |
 | 14 | Localizada | ☐ | ☐ | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel). Publicada con indicaciones musicales y DOC original. |
 | 15 | ☐ | ☐ | ☐ |  |
 | 16 | Documento bilingüe localizado | ☐ | ☐ | Publicada. Cotejar con el papel y la versión cantada. El texto en euskera termina en coma en el original. |
