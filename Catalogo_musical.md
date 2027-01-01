@@ -202,7 +202,7 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [Giotto](https://www.jamendo.com/track/1890774/giotto) | 02:00 | Instrumental |
 | [ZityZen](https://www.jamendo.com/track/1767659/zityzen) | 02:20 | Instrumental |
 | [Zerhotz](https://www.jamendo.com/track/1763477/zerhotz) | 03:43 | Instrumental |
-| [Nubes - Live @ Corte Inglés](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) | 04:15 | Con voz |
+| [Nubes - Live @ Corte Inglés](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) | 04:15 | Poema «Nubes» de José Hierro · interpretación en directo |
 | [Desberdinek Arteko Antolaketa](https://www.jamendo.com/track/1708558/desberdinek-arteko-antolaketa) | 08:58 | Instrumental |
 | [Antigravitatearen Erreinua](https://www.jamendo.com/track/1708553/antigravitatearen-erreinua) | 05:28 | Instrumental |
 | [Autoportrait Anonyme](https://www.jamendo.com/track/1633314/autoportrait-anonyme) | 03:16 | Instrumental |

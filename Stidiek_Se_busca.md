@@ -206,3 +206,5 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf�
 - Añadidas las variantes de «Montañas de cristal», «Trascender» y «Ciudad - esmeralda - gris» como textos de la recopilación.
 
 - [Negro](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2208583): poema hecho canción. Publicado el texto del poemario La letra pequeña.
+
+- [Nubes](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-1760399): poema de José Hierro; grabación publicada como «Nubes - Live @ Corte Inglés». Texto no incluido.
