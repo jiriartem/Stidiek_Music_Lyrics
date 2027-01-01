@@ -46,7 +46,7 @@
 | 39 | Simpatético | — | — | Localizar la letra.  Es una palabra inventada |
 | 40 | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter) | — | — | Publicadas ambas letras, tablaturas y acordes. |
 | 41 | Silently | — | — | Pendiente de localizar. Se desconoce si hubo versión en castellano. |
-| 42 | Las horas y yo | — | — | Localizar la letra. Mantener separada de «Horas muertas» (nº 11). |
+| 42 | [Las horas y yo](https://jiriartem.github.io/Stidiek_Music_Lyrics/#las-horas-y-yo) | — | — | Publicada la letra y fragmentos de acordes manuscritos. La sección de acordeón está tachada y se mantiene fuera del arreglo. Canción independiente de «Horas muertas» (nº 11). |
 | 43 | [Las dos voces de mis dos botas / Botas y Voces](https://jiriartem.github.io/Stidiek_Music_Lyrics/#botas-voces) | — | — | Publicada la letra y su DOC original. El encabezado original entrelaza las letras con la grafía «b V o O t C a E s S». También identificada como «Otras voces» en el listado de búsqueda. |
 | 44 | [Nora joan dira?](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nora-joan-dira) | Aitor Sánchez (crédito impreso) | — | Publicadas la letra en euskera y las indicaciones de acordes. Comparte música con «Horas muertas»; conserva su letra propia y ficha independiente. |
 | 45 | [Leaving / Movimiento lunar](https://jiriartem.github.io/Stidiek_Music_Lyrics/#leaving) | — | — | Publicadas las dos letras. «Movimiento lunar» es la versión castellana paralela y tiene acordes pendientes de cotejo visual. |
