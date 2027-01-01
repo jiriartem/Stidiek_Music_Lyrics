@@ -64,7 +64,7 @@
 | 57 | Una nueva rutina | — | — | Mantener separada de «Rutina de un imposible» (nº 16). |
 | 58 | Blind Song | — | — | No figura con este título entre las 15 fichas publicadas. Comprobar si existe copia digital con otro nombre. |
 | 59 | Planeta Solitario | — | — | El autor no recuerda cómo tocarla. Buscar acordes, tablatura, una maqueta o una grabación de ensayo para recuperar la interpretación. |
-| 60 | I Really Don't Like It | — | — | En inglés, con acordes. Conservar su posición en la versión con extras y preparar también la letra sola. |
+| 60 | I Really Don't Like It | — | — | Letra inglesa transcrita y estilo anotado como «punkygrungy». Los acordes están impresos sobre los versos, pero falta cotejar los símbolos y conservar su posición. |
 | 61 | [Montañas de cristal](https://jiriartem.github.io/Stidiek_Music_Lyrics/#montanas-de-cristal) | — | — | Publicadas variantes del TXT de 2006 y del repertorio Reciclarte con indicaciones musicales; falta la letra inglesa. |
 | 62 | [Lluvia](https://jiriartem.github.io/Stidiek_Music_Lyrics/#lluvia) | — | — | Publicada la letra con los acordes por secciones y originales. |
 
