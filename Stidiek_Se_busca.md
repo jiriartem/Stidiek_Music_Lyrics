@@ -61,7 +61,7 @@
 | 54 | [Nota para su pistola / Bizarre Note to Her Gun](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nota-para-su-pistola) | Stidiek | — | Publicada la versión castellana con pasajes en inglés; pendiente la versión inglesa completa. |
 | 55 | Rexur | — | — | Palabra inventada. Grafía confirmada por el autor, R E X U R. |
 | 56 | Simulador de sueños | — | — | El ejemplar incluye acordes. Conservar su posición y preparar letra sola y letra con acordes. |
-| 57 | Una nueva rutina | — | — | Mantener separada de «Rutina de un imposible» (nº 16). |
+| 57 | [Una nueva rutina](https://jiriartem.github.io/Stidiek_Music_Lyrics/#una-nueva-rutina) | — | — | Publicada como obra independiente de «Rutina de un imposible». La corrección final se registró; acordes manuscritos pendientes de cotejo. |
 | 58 | Blind Song | — | — | No figura con este título entre las 15 fichas publicadas. Comprobar si existe copia digital con otro nombre. |
 | 59 | Planeta Solitario | Letra transcrita de copia impresa | — | La foto no incluye acordes. Sigue pendiente recuperar la interpretación mediante acordes, tablatura, maqueta o grabación de ensayo. |
 | 60 | I Really Don't Like It | — | — | Letra inglesa transcrita y estilo anotado como «punkygrungy». Los acordes están impresos sobre los versos, pero falta cotejar los símbolos y conservar su posición. |
