@@ -23,7 +23,7 @@
 | 16 | Rutina de un imposible | — | — | [Publicada en castellano y euskera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#rutina-de-un-imposible) a partir del documento bilingüe. Cotejar con el papel y la versión cantada. El texto en euskera termina en coma en el original. |
 | 17 | Faith | — | — | Título provisional. Se oyó justo antes de «Amigos atrás». |
 | 18 | [Filópata](https://jiriartem.github.io/Stidiek_Music_Lyrics/#filopata) | — | — | Publicada castellano con acordes por secciones y PPT original. Falta posible versión inglesa. |
-| 19 | Reflejos | — | — | En la quinta tanda se repite «Reflejos». Puede que ya haya copia. Conservar «Más reflejos» como pista anterior. |
+| 19 | [Reflejos](https://jiriartem.github.io/Stidiek_Music_Lyrics/#reflejos) | — | — | Publicada la letra y fragmentos manuscritos (Sib, Re#, Fa#, Do#- y Sol#-); no se asegura su orden ni colocación. Conservar «Más reflejos» como pista anterior. |
 | 20 | [La canción equivocada / Wrong Song](https://jiriartem.github.io/Stidiek_Music_Lyrics/#cancion-equivocada) | — | — | Versiones confirmadas. Publicada la castellana con acordes; falta la inglesa. |
 | 21 | [Vivir en mí](https://jiriartem.github.io/Stidiek_Music_Lyrics/#vivir-en-mi) | — | — | Publicada la letra del documento cuyo encabezado dice Vivir en mi. Existe una segunda variante que cambia de persona. |
 | 22 | [Liquid Girl / Chica líquida](https://jiriartem.github.io/Stidiek_Music_Lyrics/#liquid-girl) | — | — | Publicadas las dos letras y los acordes de la versión inglesa. Fuera (nº 36) es independiente. |
@@ -41,7 +41,7 @@
 | 34 | Dressed in chains | — | — | Ya hay copia según el dictado. Posible coincidencia fonética con [Dressed in Chains](https://jiriartem.github.io/Stidiek_Music_Lyrics/#dressed-in-chains). Mantener separada hasta confirmación. |
 | 35 | Whispers | — | — | Letra en inglés. |
 | 36 | [Fuera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#fuera) | — | — | Publicada transcripción parcial de la sección titulada «¡Fuera!» en la foto. Se mantienen los versos borrosos marcados como dudosos. Es independiente de «Chica líquida» (nº 22). |
-| 37 | Not For You | — | — | Mencionada dos veces en esta tanda. Posible copia ya disponible. También se mencionó «Reflejos» (nº 19). |
+| 37 | [Not for You](https://jiriartem.github.io/Stidiek_Music_Lyrics/#not-for-you) | — | — | Publicada la letra de la hoja. En esta página no se distinguen acordes junto a la letra; se mantiene separada de «Reflejos» (nº 19). |
 | 38 | Vivir en ti | — | — | El autor confirma dos versiones similares que cambian de persona. Falta localizar Vivir en ti. El documento que lleva ti en su nombre contiene Vivir en mí. |
 | 39 | Simpatético | — | — | Localizar la letra.  Es una palabra inventada |
 | 40 | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter) | — | — | Publicadas ambas letras, tablaturas y acordes. |
