@@ -20,7 +20,7 @@
 | 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
 | 14 | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel) | — | — | Publicada con indicaciones musicales y DOC original. |
 | 15 | Picking Rain | — | — | Conservar la grafía del dictado hasta cotejarla. |
-| 16 | Rutina de un imposible | — | — | [Publicada en castellano y euskera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#rutina-de-un-imposible) a partir del documento bilingüe. Cotejar con el papel y la versión cantada. El texto en euskera termina en coma en el original. |
+| 16 | Rutina de un imposible | — | — | [Publicada en castellano y euskera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#rutina-de-un-imposible) a partir del documento bilingüe. Cotejada con esta hoja impresa. Añadidos acordes manuscritos de lectura parcial; el texto en euskera termina en coma en el original. |
 | 17 | Faith | — | — | Fragmentos en inglés y castellano localizados en esta hoja y publicados en una ficha bilingüe; el documento no parece contener la letra completa. |
 | 18 | [Filópata](https://jiriartem.github.io/Stidiek_Music_Lyrics/#filopata) | — | — | Publicada castellano con acordes por secciones y PPT original. Falta posible versión inglesa. |
 | 19 | [Reflejos](https://jiriartem.github.io/Stidiek_Music_Lyrics/#reflejos) | — | — | Publicada la letra y fragmentos manuscritos (Sib, Re#, Fa#, Do#- y Sol#-); no se asegura su orden ni colocación. Conservar «Más reflejos» como pista anterior. |
