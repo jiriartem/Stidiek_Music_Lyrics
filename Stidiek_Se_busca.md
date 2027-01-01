@@ -26,7 +26,7 @@
 | 19 | [Reflejos](https://jiriartem.github.io/Stidiek_Music_Lyrics/#reflejos) | — | — | Publicada la letra y fragmentos manuscritos (Sib, Re#, Fa#, Do#- y Sol#-); no se asegura su orden ni colocación. Conservar «Más reflejos» como pista anterior. |
 | 20 | [La canción equivocada / Wrong Song](https://jiriartem.github.io/Stidiek_Music_Lyrics/#cancion-equivocada) | — | — | Versiones confirmadas. Publicada la castellana con acordes; falta la inglesa. |
 | 21 | [Vivir en mí](https://jiriartem.github.io/Stidiek_Music_Lyrics/#vivir-en-mi) | — | — | Publicada la letra del documento cuyo encabezado dice Vivir en mi. Existe una segunda variante que cambia de persona. |
-| 22 | [Liquid Girl / Chica líquida](https://jiriartem.github.io/Stidiek_Music_Lyrics/#liquid-girl) | — | — | Publicadas las dos letras y los acordes de la versión inglesa. Fuera (nº 36) es independiente. |
+| 22 | [Liquid Girl / Chica líquida](https://jiriartem.github.io/Stidiek_Music_Lyrics/#liquid-girl) | — | — | Publicadas las letras inglesa y castellanas; añadida otra variante castellana con acordes impresos. Correcciones manuscritas dudosas marcadas. «Fuera» (nº 36) es independiente. |
 | 23 | [S](https://jiriartem.github.io/Stidiek_Music_Lyrics/#s) | — | — | Publicadas las tres variantes de letra, confirmadas por el autor. |
 | 24 | Sin título · «Tú lo dijiste» | — | — | Primeras palabras. Identificar el título.  La letra es reflexión generacional|
 | 25 | Cero | — | — | [Contando hacia atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#contando-hacia-atras). Posible coincidencia; el autor aún no confirma que sea Cero. |
