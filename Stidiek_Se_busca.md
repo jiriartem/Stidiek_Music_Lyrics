@@ -6,7 +6,7 @@
 | Nº | Título o pista | Letra | Música | Qué queda por hacer |
 | --- | --- | --- | --- | --- |
 | 01 | [Código deontológico (de Isabel Hualde)](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2128846) | Isabel Hualde | Stidiek | Localizada y publicada la transcripción de la hoja impresa. Se conserva «carnaval» tal como aparece en la copia. La ficha reúne las publicaciones recitadas y la instrumental por verificar. |
-| 02 | Nunca | Teresa Ramos | Stidiek | Primera foto transcrita parcialmente. Acordes amarillos visibles: C, Bb, D#, F y F#; ubicación orientativa. Faltan revisar palabras dudosas y posible continuación. |
+| 02 | [Nunca (de Teresa Ramos)](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2066789) | Teresa Ramos | Stidiek | Letra cotejada y completada con una copia impresa más legible. Se corrigieron las lecturas provisionales de la primera foto; se mantienen los acordes orientativos de esa copia. |
 | 03 | El pozo | Iosu Moracho | Stidiek | Buscar también por el nombre del letrista. |
 | 04 | [Día de trabajo / 8 horas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2232618) | Stidiek | Stidiek | Letra publicada como «8 horas», versión con voz; «Día de trabajo» es título alternativo. También existe un remix instrumental. |
 | 05 | Poema sin título identificado | Transcripción cotejada | Clasificación pendiente | Foto localizada y transcripción confirmada como correcta por Stidiek. Comienza «Siento cientos de manos urdiendo en mi cabeza». Se conserva sin título; falta confirmar si corresponde a una canción o a un poema antes de incorporarlo al cancionero. |
@@ -85,7 +85,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | Nº | Drives | Correo | Papel | Hallazgo o referencia |
 | --- | --- | --- | --- | --- |
 | 01 | [MP3](https://drive.google.com/file/d/10EZmMdLEW0CfQiJjLuSYne-IJzTnnHAs/view) y WAV | Grabaciones localizadas | Localizada | También MP3 en PC y versiones recitadas. Letra transcrita de la hoja impresa y publicada en la ficha. |
-| 02 | ☐ | MP3 localizado | ☐ | `Nunca_1.0.mp3` en el PC; correo «Nunca. Teresa Ramos». Falta texto. |
+| 02 | Nueva copia impresa localizada | MP3 localizado | Localizada | `Nunca_1.0.mp3` en el PC; correo «Nunca. Teresa Ramos». Letra transcrita y publicada; acordes orientativos proceden de la primera copia. |
 | 03 | [MP3](https://drive.google.com/file/d/1yt8Qu2cPKvA8At-uOGmCkDeFRErGTfSX/view) y WAV | MP3 localizado | ☐ | Grabación de 2023 y recitado de Iosu Moracho Cortés. Falta texto. |
 | 04 | Ficha y letra publicadas en Jamendo / web | — | — | «Día de trabajo» figura como «8 horas»; la letra de la versión con voz está publicada. Hay además un remix instrumental. |
 | 05 | ☐ | ☐ | ☐ | Fragmento sin título |
