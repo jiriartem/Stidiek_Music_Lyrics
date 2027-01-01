@@ -21,7 +21,7 @@
 | 14 | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel) | — | — | Publicada con indicaciones musicales y DOC original. |
 | 15 | Picking Rain | — | — | Conservar la grafía del dictado hasta cotejarla. |
 | 16 | Rutina de un imposible | — | — | [Publicada en castellano y euskera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#rutina-de-un-imposible) a partir del documento bilingüe. Cotejar con el papel y la versión cantada. El texto en euskera termina en coma en el original. |
-| 17 | Faith | — | — | Título provisional. Se oyó justo antes de «Amigos atrás». |
+| 17 | Faith | — | — | Fragmentos en inglés y castellano localizados en esta hoja y publicados en una ficha bilingüe; el documento no parece contener la letra completa. |
 | 18 | [Filópata](https://jiriartem.github.io/Stidiek_Music_Lyrics/#filopata) | — | — | Publicada castellano con acordes por secciones y PPT original. Falta posible versión inglesa. |
 | 19 | [Reflejos](https://jiriartem.github.io/Stidiek_Music_Lyrics/#reflejos) | — | — | Publicada la letra y fragmentos manuscritos (Sib, Re#, Fa#, Do#- y Sol#-); no se asegura su orden ni colocación. Conservar «Más reflejos» como pista anterior. |
 | 20 | [La canción equivocada / Wrong Song](https://jiriartem.github.io/Stidiek_Music_Lyrics/#cancion-equivocada) | — | — | Versiones confirmadas. Publicada la castellana y añadida la letra inglesa «Wrong Song» con sus acordes impresos y cejilla en el quinto traste. |
