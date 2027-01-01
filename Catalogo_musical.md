@@ -16,11 +16,12 @@ En «Bad City», Stidiek confirma que las nueve pistas del álbum actual son ins
 
 El archivo también contiene grabaciones de otros artistas y trabajos de grabación, edición y otras colaboraciones de Stidiek. Esta faceta está documentada de forma parcial. Registrar la autoría de cada obra y, cuando se conozca, la participación técnica concreta de Stidiek. En InVerso Troupe, «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
 
-### Actuaciones y apariciones puntuales
+## Conciertos y actuaciones
 
-Estas referencias son contexto complementario; el eje del catálogo sigue siendo la obra propia de Stidiek. Se documentan de forma breve las participaciones de radio, incluidas las intervenciones musicales en SER Navarra, y actuaciones significativas.
+Sección complementaria al catálogo de obras propias, para documentar actuaciones y participaciones en radio.
 
 - **Reciclarte** — concierto significativo. El repertorio está recogido en un PowerPoint; la lista completa queda pendiente de cotejar. Entre las piezas identificadas figura «God Only Knows», versión de The Beach Boys incluida en *Pet Sounds*, interpretada como homenaje a Brian Wilson. También consta su interpretación en la librería Clarín. Se registra como actuación y versión, no como obra original de Stidiek.
+- **SER Navarra** — participaciones radiofónicas en «Música a otra parte», documentadas como actividad complementaria.
 
 El contexto instrumental y técnico se reúne en [Equipo y herramientas del estudio](Equipo.md).
 
