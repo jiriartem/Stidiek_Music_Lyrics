@@ -44,7 +44,7 @@
 | 37 | [Not for You](https://jiriartem.github.io/Stidiek_Music_Lyrics/#not-for-you) | — | — | Publicada la letra de la hoja. En esta página no se distinguen acordes junto a la letra; se mantiene separada de «Reflejos» (nº 19). |
 | 38 | [Vivir en ti](https://jiriartem.github.io/Stidiek_Music_Lyrics/#vivir-en-ti) | — | — | Publicada la versión de la hoja con sus acordes manuscritos orientativos. Se mantiene separada de «Vivir en mí» (nº 21), porque cambia la persona de la letra. |
 | 39 | [Simpatético](https://jiriartem.github.io/Stidiek_Music_Lyrics/#simpatetico) | — | — | Publicada la letra y la transcripción orientativa de acordes manuscritos. «Simpatético» es una palabra inventada y el título de la canción. |
-| 40 | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter) | — | — | Publicadas ambas letras, tablaturas y acordes. |
+| 40 | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter) | — | Localizada nueva copia impresa | Publicadas ambas letras, tablaturas y acordes. La nueva copia coincide con la tablatura de la ficha; su pie dice «The little bee eater, Aijó, Scrawl… © 1998 Txoko records». Stidiek recuerda haber trabajado parte de la flauta con Maite Neri. |
 | 41 | Silently | — | — | Pendiente de localizar. Se desconoce si hubo versión en castellano. |
 | 42 | [Las horas y yo](https://jiriartem.github.io/Stidiek_Music_Lyrics/#las-horas-y-yo) | — | — | Publicada la letra y fragmentos de acordes manuscritos. La sección de acordeón está tachada y se mantiene fuera del arreglo. Canción independiente de «Horas muertas» (nº 11). |
 | 43 | [Las dos voces de mis dos botas / Botas y Voces](https://jiriartem.github.io/Stidiek_Music_Lyrics/#botas-voces) | — | — | Publicada la letra y su DOC original. El encabezado original entrelaza las letras con la grafía «b V o O t C a E s S». También identificada como «Otras voces» en el listado de búsqueda. |
@@ -123,7 +123,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 37 | ☐ | ☐ | ☐ | Comprobar copia antes de buscar. |
 | 38 | Posible copia | ☐ | ☐ | El autor confirma dos versiones similares que cambian de persona. Falta localizar Vivir en ti. El documento que lleva ti en su nombre contiene Vivir en mí. |
 | 39 | ☐ | ☐ | ☐ |  |
-| 40 | ☐ | ☐ | ☐ | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter). Publicadas ambas letras, tablaturas y acordes. |
+| 40 | Localizada nueva copia impresa | — | — | [Blue Winter / Triste invierno azul](https://jiriartem.github.io/Stidiek_Music_Lyrics/#blue-winter). Cotejada: coincide con la tablatura publicada. La copia recuerda la colaboración de Maite Neri en parte de la flauta, según Stidiek. |
 | 41 | ☐ | ☐ | ☐ | Confirmar idiomas. |
 | 42 | ☐ | ☐ | ☐ |  |
 | 43 | ☐ | ☐ | Localizada | Publicada la letra y su DOC original. El encabezado original entrelaza las letras con la grafía «b V o O t C a E s S». También identificada como «Otras voces» en el listado de búsqueda. |
