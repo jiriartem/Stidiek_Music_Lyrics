@@ -6,7 +6,7 @@
 | Nº | Título o pista | Letra | Música | Qué queda por hacer |
 | --- | --- | --- | --- | --- |
 | 01 | Código deontológico | Isabel Hualde | Stidiek | Localizar el texto o la grabación. |
-| 02 | Nunca | Teresa Ramos | Stidiek | Buscar también por el nombre de la letrista. |
+| 02 | Nunca | Teresa Ramos | Stidiek | Primera foto transcrita parcialmente. Acordes amarillos visibles: C, Bb, D#, F y F#; ubicación orientativa. Faltan revisar palabras dudosas y posible continuación. |
 | 03 | El pozo | Iosu Moracho | Stidiek | Buscar también por el nombre del letrista. |
 | 04 | Día de trabajo | Stidiek | Stidiek | Localizar la letra. |
 | 05 | Poema sin título identificado | Transcripción cotejada | Clasificación pendiente | Foto localizada y transcripción confirmada como correcta por Stidiek. Comienza «Siento cientos de manos urdiendo en mi cabeza». Se conserva sin título; falta confirmar si corresponde a una canción o a un poema antes de incorporarlo al cancionero. |
