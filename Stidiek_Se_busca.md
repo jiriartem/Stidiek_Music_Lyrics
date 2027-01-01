@@ -19,7 +19,7 @@
 | 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Cotejada con esta copia impresa: acordes y punteo coinciden con la transcripción publicada. Grupo Aijó. |
 | 13 | Sin título · «Quieres sentir nieve caer» | — | — | Primer verso. Buscar también por «sentir nieve caer». |
 | 14 | [Piel](https://jiriartem.github.io/Stidiek_Music_Lyrics/#piel) | — | — | Publicada con indicaciones musicales y DOC original. |
-| 15 | Picking Rain | — | — | Conservar la grafía del dictado hasta cotejarla. |
+| 15 | Picking Rain | — | — | Publicada la letra inglesa de la hoja y sus acordes: solos, estribillo y final. Grafía confirmada: «Picking rain». |
 | 16 | Rutina de un imposible | — | — | [Publicada en castellano y euskera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#rutina-de-un-imposible) a partir del documento bilingüe. Cotejada con esta hoja impresa. Añadidos acordes manuscritos de lectura parcial; el texto en euskera termina en coma en el original. |
 | 17 | Faith | — | — | Fragmentos en inglés y castellano localizados en esta hoja y publicados en una ficha bilingüe; el documento no parece contener la letra completa. |
 | 18 | [Filópata](https://jiriartem.github.io/Stidiek_Music_Lyrics/#filopata) | — | — | Publicada castellano con acordes por secciones y PPT original. Falta posible versión inglesa. |
