@@ -39,7 +39,7 @@
 | 32 | [Él](https://jiriartem.github.io/Stidiek_Music_Lyrics/#el) | Alberto Sánchez | Stidiek | Publicada la letra de Alberto Sánchez, música de Stidiek, acordes y créditos de interpretación. |
 | 33 | [Me quedé dormido mientras pensaba](https://jiriartem.github.io/Stidiek_Music_Lyrics/#me-quede-dormido) | — | — | Publicada la letra y su DOC original. |
 | 34 | Dressed in chains | — | — | Ya hay copia según el dictado. Posible coincidencia fonética con [Dressed in Chains](https://jiriartem.github.io/Stidiek_Music_Lyrics/#dressed-in-chains). Mantener separada hasta confirmación. |
-| 35 | Whispers | — | — | Letra en inglés. |
+| 35 | [Whispers](https://jiriartem.github.io/Stidiek_Music_Lyrics/#whispers) | Stidiek | — | Publicada la letra inglesa y los fragmentos de acordes. La copia manuscrita es de Raúl Muñoz. |
 | 36 | [Fuera](https://jiriartem.github.io/Stidiek_Music_Lyrics/#fuera) | — | — | Publicada transcripción parcial de la sección titulada «¡Fuera!» en la foto. Se mantienen los versos borrosos marcados como dudosos. Es independiente de «Chica líquida» (nº 22). |
 | 37 | [Not for You](https://jiriartem.github.io/Stidiek_Music_Lyrics/#not-for-you) | — | — | Publicada la letra de la hoja. En esta página no se distinguen acordes junto a la letra; se mantiene separada de «Reflejos» (nº 19). |
 | 38 | [Vivir en ti](https://jiriartem.github.io/Stidiek_Music_Lyrics/#vivir-en-ti) | — | — | Publicada la versión de la hoja con sus acordes manuscritos orientativos. Se mantiene separada de «Vivir en mí» (nº 21), porque cambia la persona de la letra. |
