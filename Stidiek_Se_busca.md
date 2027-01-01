@@ -13,7 +13,7 @@
 | 06 | Fragile / Frágil | Inglés transcrito; castellano localizado | Acordes orientativos transcritos | La foto actual permite leer la letra inglesa y los acordes como notas orientativas, sin posición exacta. La recopilación «Stidiek, algunas letras.doc» contiene «Fragilidad» en castellano; queda cotejar e incorporar esa versión. |
 | 07 | [Whatever / Cualquier cosa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan) | Por confirmar | Por confirmar | Comparte música con Banan-banan / Una a una. Publicada Cualquier cosa; pendiente de letra inglesa. |
 | 08 | [Empatía](https://jiriartem.github.io/Stidiek_Music_Lyrics/#empatia) | Por confirmar | Por confirmar | Publicadas versiones de 2006 y 2015, con acordes y originales. |
-| 09 | Inventario | Socorro Latasa | Stidiek | Homenaje a Nati Goñi Idoate. Letra, partituras y grabación localizadas. Conservar la dedicatoria. |
+| 09 | [Inventario](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2038039) | Socorro Latasa | Stidiek | Homenaje a Nati Goñi Idoate. Publicadas la letra y la copia con acordes de 2023. |
 | 10 | Las cosas pequeñas | Instrumental | Stidiek | Confirmadas tres páginas de tablatura para dos guitarras, partes P1–P5, con chorus, eco, distorsión y slides. Sin letra. |
 | 11 | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas) | — | — | Publicadas las dos versiones. Comparte música con «Nora joan dira». Son canciones independientes con letras de distinto contenido e idioma. |
 | 12 | [Amigos atrás](https://jiriartem.github.io/Stidiek_Music_Lyrics/#amigos-atras) | Stidiek | Por confirmar | Cotejada con copia impresa: acordes y punteo coinciden con la transcripción publicada. También localizada una copia manuscrita repetida con anotaciones musicales; se conserva como fuente, sin duplicar la letra. Grupo Aijó. |
@@ -92,7 +92,7 @@ Marcar cada fuente cuando se haya revisado. Anotar la ubicación de la mejor cop
 | 06 | ☐ | Dos fotos localizadas | Localizada | Correo «Frágiles acordes» con dos JPG; posible texto «Fragilidad» en recopilación local, cotejar. La recopilación local «Stidiek, algunas letras.doc» incluye «Fragilidad»; comparar con «Frágil», citado también en el listado «acercandome al Limbo.txt». Confirmada la traducción por cotejo de las primeras estrofas: «Fragilidad» (castellano) en la recopilación DOC y «Fragile» (inglés), encabezado de dos fotografías con acordes en Descargas (`1000084306.jpg`, `1000084307.jpg`). Hay reflejos que dificultan parte de la lectura; solicitar foto completa sin reflejo. |
 | 07 | ☐ | ☐ | Localizada | [Whatever / Cualquier cosa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#banan-banan). Comparte música con Banan-banan / Una a una. Publicada Cualquier cosa; pendiente de letra inglesa. |
 | 08 | Dos copias | ☐ | ☐ | [Empatía](https://jiriartem.github.io/Stidiek_Music_Lyrics/#empatia). Publicadas versiones de 2006 y 2015, con acordes y originales. |
-| 09 | [MP3](https://drive.google.com/file/d/1Llkxl21qEvwn0LtZC8jImNgrigANbUmv/view) y WAV | DOCX, TXT, partituras y MP3 localizados | ☐ | Correo «Poema: Inventario»; el poema es de Socorro Latasa y está dedicado a Nati Goñi Idoate. Créditos confirmados. |
+| 09 | [MP3](https://drive.google.com/file/d/1Llkxl21qEvwn0LtZC8jImNgrigANbUmv/view) y WAV | DOCX, TXT, partituras y MP3 localizados | ☐ | Letra y acordes publicados a partir del correo «Poema: Inventario». Poema de Socorro Latasa; música de Stidiek. Dedicado a Nati Goñi Idoate. |
 | 10 | ☐ | ☐ | Localizada | Posible instrumental |
 | 11 | ☐ | ☐ | Por confirmar | [Horas muertas](https://jiriartem.github.io/Stidiek_Music_Lyrics/#horas-muertas). Publicadas las dos versiones. Comparte música con «Nora joan dira». Son canciones independientes con letras de distinto contenido e idioma. |
 | 12 | [PDF](https://drive.google.com/file/d/1YfTVUG3v8neNkdvsjVUb9XjpGzEVdxVQ/view) | ☐ | Por confirmar | Aijó · Comprobar ordenador. |
@@ -204,3 +204,5 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf�
 - Publicados «Manifiesto de ombligos unidos» en sus dos formas y «Nos acompañará siempre».
 - Publicadas «Flor ruidosa» (documento «Las flores estrepitosas», relación confirmada) y «El bar», junto al poema «Nos vemos».
 - Añadidas las variantes de «Montañas de cristal», «Trascender» y «Ciudad - esmeralda - gris» como textos de la recopilación.
+
+- [Negro](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2208583): poema hecho canción. Publicado el texto del poemario La letra pequeña.

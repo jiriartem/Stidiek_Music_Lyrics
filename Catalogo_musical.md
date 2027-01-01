@@ -182,7 +182,7 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [En blanco](https://www.jamendo.com/track/2208590/en-blanco) | 03:15 | Con voz |
 | [Excluido](https://www.jamendo.com/track/2208588/excluido) | 03:36 | Con voz |
 | [Taxi](https://www.jamendo.com/track/2208585/taxi) | 04:31 | Con voz |
-| [Negro](https://www.jamendo.com/track/2208583/negro) | 08:08 | Con voz |
+| [Negro](https://www.jamendo.com/track/2208583/negro) | 08:08 | Poema de Stidiek hecho canción · [letra](letras/negro-letra.txt) |
 | [Réquiem a los infinitos](https://www.jamendo.com/track/2191739/requiem-a-los-infinitos) | 03:57 | Instrumental |
 | [Hoy no voy a despertarme](https://www.jamendo.com/track/2179739/hoy-no-voy-a-despertarme) | 03:43 | Con voz |
 | [Sadness unlocked](https://www.jamendo.com/track/2169132/sadness-unlocked) | 01:55 | Instrumental |
@@ -194,7 +194,7 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos) | 02:58 | Con voz |
 | [Desberdinek Arteko Antolaketa II](https://www.jamendo.com/track/2061815/desberdinek-arteko-antolaketa-ii) | 01:11 | Instrumental |
 | [Código deontológico (Del poemario de Isabel Hualde)](https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde) | 02:34 | Recitado (etiqueta spokenword) |
-| [Inventario (A Nati Goñi Idoate) 2023](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023) | 02:57 | Con voz |
+| [Inventario (A Nati Goñi Idoate) 2023](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023) | 02:57 | Poema de Socorro Latasa · música de Stidiek · [letra](letras/inventario-letra.txt) y [acordes](letras/inventario-letra-con-acordes.txt) |
 | [Habia hutsena hirian](https://www.jamendo.com/track/2018701/habia-hutsena-hirian) | 02:20 | Con voz |
 | [El Pozo (Iosu Moracho Cortés)](https://www.jamendo.com/track/2004387/el-pozo-iosu-moracho-cortes) | 03:31 | Con voz |
 | [Urederra](https://www.jamendo.com/track/1952592/urederra) | 02:06 | Instrumental |
