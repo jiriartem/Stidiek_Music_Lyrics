@@ -18,11 +18,11 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 
 #### Bandas sonoras
 
-- **Forest Frames** — colaboración de Aitor Unzu, Stidiek y Tote Garjón. Stidiek participó en la producción y la música, y en el guion de *Net@dona*. Entre los cortometrajes realizados: *Bad City*, *Sueños*, *Net@dona*, *Náufragos*, *Los Malditos*, *Resaca* y *La lucha*.
+- **Forest Frames** — colaboración de Aitor Unzu, Stidiek y Tote Garjón. Stidiek participó en la producción y la música, y en el guion de *Net@dona*. Entre los cortometrajes realizados: *Bad City*, *Sueños*, *Net@dona*, *Náufragos*, *Los Malditos*, *Resaca* y *La lucha*. «Bad City» es la banda sonora de *Bad City, Chapter II: Wendy* ([ficha de enero de 2009](https://spanishprogressiverock.blogspot.com/2009/01/)); «Náufragos BSO / OST» acompaña el corto homónimo de Aitor Unzu ([ficha de abril de 2009](https://spanishprogressiverock.blogspot.com/2009/04/)).
 - **Alejandra Viejo López de Roda** — «Sadness locked in a song» acompañó la promoción del tráiler de su primer cortometraje.
 - ***ESA* (2011)** — cortometraje dirigido por Alejandra Viejo López de Roda. Banda sonora compuesta por Stidiek y Omar Cosgaya Martín. La película recibió premios internacionales. [Ficha del British Council](https://filmsandfestivals.britishcouncil.org/projects/esa) · [ficha y premios en IMDb](https://www.imdb.com/title/tt1992131/).
 - ***Arrotzak*** — cortometraje de Irene Ortiz Llorens y Miren Zarautz, con banda sonora instrumental de José Luis Iriarte (Stidiek).
-- **Otros cortometrajes** — «Bad City» es la banda sonora de *Bad City, Chapter II: Wendy* ([ficha de enero de 2009](https://spanishprogressiverock.blogspot.com/2009/01/)); «Náufragos BSO / OST» acompaña el corto homónimo de Aitor Unzu ([ficha de abril de 2009](https://spanishprogressiverock.blogspot.com/2009/04/)). «Un Planeta Menos» también figura como banda sonora, pendiente de identificar aquí la producción audiovisual.
+
 
 #### Participación técnica
 
