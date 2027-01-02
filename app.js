@@ -31,11 +31,12 @@ categoryCounts.todas = indexItems.length;
 const albumCount = document.querySelectorAll('article.album').length;
 document.getElementById('albumes-cuenta').textContent = albumCount;
 document.getElementById('resumen-catalogo').textContent =
-  categoryCounts.todas + ' obras y fichas · ' +
-  categoryCounts.instrumental + ' con versión instrumental · ' +
+  categoryCounts.todas + ' fichas en el índice · ' +
+  categoryCounts.letra + ' con letra disponible · ' +
+  categoryCounts.instrumental + ' instrumentales · ' +
   categoryCounts.pendiente + ' letras por recuperar · ' +
   categoryCounts.recitado + ' con versión recitada · ' +
-  categoryCounts.verificar + ' grabaciones por clasificar (una obra puede tener varias categorías)';
+  categoryCounts.verificar + ' por clasificar. Las categorías pueden solaparse.';
 for (const option of filter.options) {
   option.textContent += ' (' + categoryCounts[option.value] + ')';
 }
