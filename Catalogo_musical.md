@@ -41,6 +41,7 @@ Participaciones en «Música a otra parte», de Cadena SER Navarra.
 
 #### Grabaciones de otros artistas y colaboraciones
 
+- **«Una ilusión compartida»** — pieza instrumental de Stidiek a partir de un poema de Agustín Satrústegi (Kapirutxo). [Ver la colaboración en YouTube](https://www.youtube.com/watch?v=mJcDMjgNfNs).
 - **Rockefeller (Vitoria-Gasteiz)** — «No hay corazón», grabación del grupo. [Jamendo](https://www.jamendo.com/track/2234228/no-hay-corazon).
 - **Spoilt** — participé como teclista. [Ficha del grupo en Last.fm](https://www.last.fm/es/music/Spoilt).
 - **InVerso Troupe** — «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
