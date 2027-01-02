@@ -14,14 +14,35 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 
 ## Otras facetas de la actividad musical
 
-### Grabaciones de otros artistas y colaboraciones
+### Música de Stidiek en otros medios
+
+#### Bandas sonoras
+
+- **Forest Frames** — colaboración de Aitor Unzu, Stidiek y Tote Garjón. Stidiek participó en la producción y la música, y en el guion de *Net@dona*. Entre los cortometrajes realizados: *Bad City*, *Sueños*, *Net@dona*, *Náufragos*, *Los Malditos*, *Resaca* y *La lucha*.
+- **Alejandra Viejo López de Roda** — «Sadness locked in a song» acompañó la promoción del tráiler de su primer cortometraje. Stidiek compuso, junto a Omar Cosgaya Martín, la banda sonora de *ESA* (2011), cortometraje dirigido por Viejo López de Roda y reconocido con premios internacionales. [Ficha del British Council](https://filmsandfestivals.britishcouncil.org/projects/esa) · [ficha y premios en IMDb](https://www.imdb.com/title/tt1992131/).
+- ***Arrotzak*** — cortometraje de Irene Ortiz Llorens y Miren Zarautz, con banda sonora instrumental de José Luis Iriarte (Stidiek).
+- **Otros cortometrajes** — «Bad City» es la banda sonora de *Bad City, Chapter II: Wendy* ([ficha de enero de 2009](https://spanishprogressiverock.blogspot.com/2009/01/)); «Náufragos BSO / OST» acompaña el corto homónimo de Aitor Unzu ([ficha de abril de 2009](https://spanishprogressiverock.blogspot.com/2009/04/)). «Un Planeta Menos» también figura como banda sonora, pendiente de identificar aquí la producción audiovisual.
+
+#### Participación técnica
+
+- ***Ultreia: Camino a Santiago*** — participé como técnico de sonido en esta serie documental dedicada al Camino de Santiago. [Ficha de 601 Producciones Audiovisuales](https://www.601.es/tv).
+
+#### Vídeos, pódcast y otras apariciones
+
+- [African Skies 2 [4K]](https://www.youtube.com/watch?v=pwQg-UeWCNs) — timelapse de LRTimelapse. Música: «The Bad Begins».
+- [Orchidelia — a one minute film](https://vjlabor.blogspot.com/2010/11/) — corto de Vibeke Bertelsen. Música: «Boxing For a Job».
+- [Off Book: Type](https://vimeo.com/27205502) — vídeo de PBS Digital Studios. Stidiek figura entre los artistas de la banda sonora.
+- [educ@conTIC podcast #35: El Cine en la Educación](https://e-aprendizaje.es/2013/06/14/educcontic-podcast-35-el-cine-en-la-educacion/) — música: «Smoking Love», de *Bad City*.
+- **Celofan** — corto de animación dirigido por Erik Berlin. En el archivo aparece una referencia a «High and Slow». El [crédito público de SGAE Nova Autoria](https://academiadelcinema.cat/ca/actualitat/1399-els-premis-sgae-nova-autoria-se-celebren-el-dissabte-12-d-octubre-al-festival-de-cinema-fantastic-de-catalunya-sitges-2013) recoge «Pactum Serva», de Zero Project, como música original. El corto aparece en el [reel de Erik Berlin](https://vimeo.com/235638708#t=50s) (00:50).
+- Las actuaciones en radio se reúnen en [Con la música a otra parte · Cadena SER](#radio).
+
+#### Grabaciones de otros artistas y colaboraciones
 
 - **Rockefeller (Vitoria-Gasteiz)** — «No hay corazón», grabación del grupo. [Jamendo](https://www.jamendo.com/track/2234228/no-hay-corazon).
 - **Spoilt** — participé como teclista. [Ficha del grupo en Last.fm](https://www.last.fm/es/music/Spoilt).
 - **InVerso Troupe** — «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
 
-El archivo reúne también trabajos de grabación y edición, otras colaboraciones y sus créditos de autoría y participación técnica.
-
+El archivo reúne también trabajos de grabación y edición y otros créditos de autoría y participación técnica.
 ## Conciertos y actuaciones
 
 Sección complementaria al catálogo de obras propias, para documentar actuaciones y participaciones en radio.
