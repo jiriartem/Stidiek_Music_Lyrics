@@ -284,3 +284,13 @@ En la web se reúnen las publicaciones homónimas de Arrotzak, Boxing for a job,
 El enlace de Spotify a Haunted House se ha corregido por cotejo de catálogo; Crystal Mountains mantiene su ficha junto a Montañas de cristal.
 
 - **High and Slow** — pieza instrumental. Grabación en vídeo con InVerso Troupe en Onki Xin, por recuperar. El archivo también contiene una referencia a Celofan.
+
+
+## Poemas en Galaxiaplanismo Lab
+
+El índice de [Stidiek · Music Lyrics](https://jiriartem.github.io/Stidiek_Music_Lyrics/) incluye la categoría **Poema**, con enlace directo a cada texto publicado en Galaxiaplanismo Lab. Las fichas de «Negro» y «Estepicursores» también enlazan sus correspondencias musicales («Negro» y «Tumbleweeds»).
+
+- [La letra pequeña](https://jiriartem.github.io/Galaxiaplanism-lab/poesia/letra.html) — 34 poemas.
+- [Janice pudo escribir](https://jiriartem.github.io/Galaxiaplanism-lab/poesia/janice.html) — 9 poemas.
+- [Poemas III](https://jiriartem.github.io/Galaxiaplanism-lab/poesia/poemas-iii.html) — 15 poemas.
+- [En mi río](https://jiriartem.github.io/Galaxiaplanism-lab/poesia/en-mi-rio.html).
