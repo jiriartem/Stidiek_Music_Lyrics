@@ -18,7 +18,7 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 
 #### Bandas sonoras
 
-- **Forest Frames** — colaboración de Aitor Unzu, Stidiek y Tote Garjón. Stidiek participó en la producción y la música, y en el guion de *Net@dona*. Entre los cortometrajes realizados: *Bad City*, *Sueños*, *Net@dona*, *Náufragos*, *Los Malditos*, *Resaca* y *La lucha*. «Bad City» es la banda sonora de *Bad City, Chapter II: Wendy* ([ficha de enero de 2009](https://spanishprogressiverock.blogspot.com/2009/01/)); «Náufragos BSO / OST» acompaña el corto homónimo de Aitor Unzu ([ficha de abril de 2009](https://spanishprogressiverock.blogspot.com/2009/04/)).
+- **Forest Frames** — colaboración de Aitor Unzu, Stidiek y Tote Garjón. Stidiek participó en la producción y la música, y en el guion de *Net@dona*. Entre los cortometrajes realizados: *Bad City*, *Sueños*, *Net@dona*, *Náufragos*, *Los Malditos*, *Resaca* y *La lucha*. En *Sueños* colaboramos con 601 Producciones Audiovisuales. «Bad City» es la banda sonora de *Bad City, Chapter II: Wendy* ([ficha de enero de 2009](https://spanishprogressiverock.blogspot.com/2009/01/)); «Náufragos BSO / OST» acompaña el corto homónimo de Aitor Unzu ([ficha de abril de 2009](https://spanishprogressiverock.blogspot.com/2009/04/)).
 - **Alejandra Viejo López de Roda** — «Sadness locked in a song» acompañó la promoción del tráiler de su primer cortometraje.
 - ***ESA* (2011)** — cortometraje dirigido por Alejandra Viejo López de Roda. Banda sonora compuesta por Stidiek y Omar Cosgaya Martín. La película recibió premios internacionales. [Ficha del British Council](https://filmsandfestivals.britishcouncil.org/projects/esa) · [ficha y premios en IMDb](https://www.imdb.com/title/tt1992131/).
 - ***Arrotzak*** — cortometraje de Irene Ortiz Llorens y Miren Zarautz, con banda sonora instrumental de José Luis Iriarte (Stidiek).
@@ -26,7 +26,7 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 
 #### Participación técnica
 
-- ***Ultreia: Camino a Santiago*** — participé como técnico de sonido en esta serie documental dedicada al Camino de Santiago. [Ficha de 601 Producciones Audiovisuales](https://www.601.es/tv).
+- ***Ultreia* (cortometraje)** — participé como técnico de sonido. Es una producción distinta de la serie documental homónima de Navarra Televisión sobre el Camino de Santiago.
 
 #### Vídeos, pódcast y otras apariciones
 
