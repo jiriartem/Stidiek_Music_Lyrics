@@ -188,7 +188,7 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf�
 
 - [Escribes en el aire tu voz](https://jiriartem.github.io/Stidiek_Music_Lyrics/#escribes-en-el-aire-tu-voz). Publicada la versión poema «Respirando». Cotejar con la letra cantada.
 - [Habia hutsena hirian / La selva esmeralda se ha vuelto gris](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2018701), variantes de título confirmadas. Publicadas las versiones en euskera y castellano del documento «Habi hutsena hirian - Ciudad verde esmeralda».
-- [No quiero](https://jiriartem.github.io/Stidiek_Music_Lyrics/#no-quiero), letra de Nerea Aguado. Corresponde al archivo de indicaciones musicales [«Quiero»](https://drive.google.com/file/d/1Jli2FQJMIH6fDB08zx53-R3CTiR8zZR8/view). Falta localizar la letra.
+- [No quiero](https://jiriartem.github.io/Stidiek_Music_Lyrics/#no-quiero), letra de Nerea Aguado. Incorporada la letra completa; termina en «QUIERO SER». Corresponde al archivo de indicaciones musicales [«Quiero»](https://drive.google.com/file/d/1Jli2FQJMIH6fDB08zx53-R3CTiR8zZR8/view).
 - [Princesa](https://jiriartem.github.io/Stidiek_Music_Lyrics/#princesa-recitada), spoken word de Luisfe Pérez.
 - [Trascender](https://jiriartem.github.io/Stidiek_Music_Lyrics/#trascender), véase nº 48.
 
