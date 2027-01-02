@@ -19,7 +19,8 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 #### Bandas sonoras
 
 - **Forest Frames** — colaboración de Aitor Unzu, Stidiek y Tote Garjón. Stidiek participó en la producción y la música, y en el guion de *Net@dona*. Entre los cortometrajes realizados: *Bad City*, *Sueños*, *Net@dona*, *Náufragos*, *Los Malditos*, *Resaca* y *La lucha*.
-- **Alejandra Viejo López de Roda** — «Sadness locked in a song» acompañó la promoción del tráiler de su primer cortometraje. Stidiek compuso, junto a Omar Cosgaya Martín, la banda sonora de *ESA* (2011), cortometraje dirigido por Viejo López de Roda y reconocido con premios internacionales. [Ficha del British Council](https://filmsandfestivals.britishcouncil.org/projects/esa) · [ficha y premios en IMDb](https://www.imdb.com/title/tt1992131/).
+- **Alejandra Viejo López de Roda** — «Sadness locked in a song» acompañó la promoción del tráiler de su primer cortometraje.
+- ***ESA* (2011)** — cortometraje dirigido por Alejandra Viejo López de Roda. Banda sonora compuesta por Stidiek y Omar Cosgaya Martín. La película recibió premios internacionales. [Ficha del British Council](https://filmsandfestivals.britishcouncil.org/projects/esa) · [ficha y premios en IMDb](https://www.imdb.com/title/tt1992131/).
 - ***Arrotzak*** — cortometraje de Irene Ortiz Llorens y Miren Zarautz, con banda sonora instrumental de José Luis Iriarte (Stidiek).
 - **Otros cortometrajes** — «Bad City» es la banda sonora de *Bad City, Chapter II: Wendy* ([ficha de enero de 2009](https://spanishprogressiverock.blogspot.com/2009/01/)); «Náufragos BSO / OST» acompaña el corto homónimo de Aitor Unzu ([ficha de abril de 2009](https://spanishprogressiverock.blogspot.com/2009/04/)). «Un Planeta Menos» también figura como banda sonora, pendiente de identificar aquí la producción audiovisual.
 
@@ -34,7 +35,9 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 - [Off Book: Type](https://vimeo.com/27205502) — vídeo de PBS Digital Studios. Stidiek figura entre los artistas de la banda sonora.
 - [educ@conTIC podcast #35: El Cine en la Educación](https://e-aprendizaje.es/2013/06/14/educcontic-podcast-35-el-cine-en-la-educacion/) — música: «Smoking Love», de *Bad City*.
 - **Celofan** — corto de animación dirigido por Erik Berlin. En el archivo aparece una referencia a «High and Slow». El [crédito público de SGAE Nova Autoria](https://academiadelcinema.cat/ca/actualitat/1399-els-premis-sgae-nova-autoria-se-celebren-el-dissabte-12-d-octubre-al-festival-de-cinema-fantastic-de-catalunya-sitges-2013) recoge «Pactum Serva», de Zero Project, como música original. El corto aparece en el [reel de Erik Berlin](https://vimeo.com/235638708#t=50s) (00:50).
-- Las actuaciones en radio se reúnen en [Con la música a otra parte · Cadena SER](#radio).
+#### Radio
+
+Participaciones en «Música a otra parte», de Cadena SER Navarra.
 
 #### Grabaciones de otros artistas y colaboraciones
 
