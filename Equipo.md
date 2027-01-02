@@ -13,7 +13,7 @@ También en [mi perfil de Hispasonic](https://www.hispasonic.com/usuarios/stidie
 | Teclados y sintetizadores | Casio CT-S1; Casio CTK-671; Casio VL-Tone VL-1 |
 | Guitarras | Heart Art Pretty (eléctrica); MEMPHIS (electroacústica fina) |
 | Amplificación | ENGL Screamer 50 E-330 |
-| Efectos de guitarra | Line 6 Floor Pod Plus; Zoom G1 FOUR; Zoom G3; Zoom MS-50G; Zoom MS-60B; Zoom MS-70CDR; pedal selector A/B/Y |
+| Modeladores y efectos de guitarra | Line 6 POD X3; Line 6 POD XT (formato de riñón); Line 6 Floor Pod Plus; Zoom G1 FOUR; Zoom G3; Zoom MS-50G; Zoom MS-60B; Zoom MS-70CDR; pedal selector A/B/Y |
 
 ## Software musical
 
