@@ -231,12 +231,12 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [Flor ruidosa](https://www.jamendo.com/track/2128984/flor-ruidosa) | 02:46 | Con voz |
 | [Desberdinek Arteko Antolaketa II - BI (Clean Mix)](https://www.jamendo.com/track/2128857/desberdinek-arteko-antolaketa-ii-bi-clean-mix) | 01:11 | Instrumental |
 | [Basati baten jaiotza](https://www.jamendo.com/track/2127768/basati-baten-jaiotza) | 02:54 | Versión en euskera de [Nacimiento de un villano](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nacimiento-de-un-villano) |
-| [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos) | 02:58 | Con voz |
+| [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos) | 02:58 | Poema de Teresa Ramos · música de Stidiek · con voz |
 | [Desberdinek Arteko Antolaketa II](https://www.jamendo.com/track/2061815/desberdinek-arteko-antolaketa-ii) | 01:11 | Instrumental |
 | [Código deontológico (Del poemario de Isabel Hualde)](https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde) | 02:34 | Recitado (etiqueta spokenword) |
 | [Inventario (A Nati Goñi Idoate) 2023](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023) | 02:57 | Poema de Socorro Latasa · música de Stidiek · [letra](letras/inventario-letra.txt) y [acordes](letras/inventario-letra-con-acordes.txt) |
 | [Habia hutsena hirian](https://www.jamendo.com/track/2018701/habia-hutsena-hirian) | 02:20 | Con voz |
-| [El Pozo (Iosu Moracho Cortés)](https://www.jamendo.com/track/2004387/el-pozo-iosu-moracho-cortes) | 03:31 | Con voz |
+| [El Pozo (Iosu Moracho Cortés)](https://www.jamendo.com/track/2004387/el-pozo-iosu-moracho-cortes) | 03:31 | Poema de Iosu Moracho Cortés · música e interpretación de Stidiek |
 | [Urederra](https://www.jamendo.com/track/1952592/urederra) | 02:06 | Instrumental |
 | [Ching Shih](https://www.jamendo.com/track/1911343/ching-shih) | 03:44 | Instrumental |
 | [Giotto](https://www.jamendo.com/track/1890774/giotto) | 02:00 | Instrumental |
@@ -299,3 +299,13 @@ El índice de [Stidiek · Music Lyrics](https://jiriartem.github.io/Stidiek_Musi
 ## Poemas de otros autores
 
 - **«Las nubes» / «Nubes» — poema de José Hierro, musicado e interpretado por Stidiek.** La colaboración se solicitó para El Corte Inglés y se compuso, grabó e interpretó en cuestión de días. El audio publicado como [«Nubes - Live @ Corte Inglés»](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) no es una grabación del evento. El índice lo incluye en **Poema** y conserva por separado los créditos del texto y de la música.
+
+
+### Otros poemas musicados
+
+Estas obras aparecen también en la categoría **Poema** del índice, con los créditos de texto y música separados:
+
+- **«Código deontológico»** — poema de Isabel Hualde; música de Stidiek. Incluye la versión recitada por Isabel y una versión instrumental.
+- **«Nunca»** — poema de Teresa Ramos; música de Stidiek.
+- **«Inventario»** — poema de Socorro Latasa; música de Stidiek; dedicado a Nati Goñi Idoate.
+- **«El Pozo»** — poema de Iosu Moracho Cortés; música e interpretación de Stidiek.
