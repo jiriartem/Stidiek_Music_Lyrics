@@ -36,6 +36,7 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 - [educ@conTIC podcast #35: El Cine en la Educación](https://e-aprendizaje.es/2013/06/14/educcontic-podcast-35-el-cine-en-la-educacion/) — música: «Smoking Love», de *Bad City*.
 - [Poème de Josyane Moral, extrait de *Cristaux d'émois*](https://www.youtube.com/watch?v=u9gj4Sf3QSc) — poema de Josyane Moral con música de Stidiek: «Little Umbrella».
 - [Spiel des Monats Juni 2013 (Colonization)](https://www.youtube.com/watch?v=JI3eo4-h6pQ) — vídeo de Writing Bull; incluye «Erase una vez el cuento de nunca acabar», de Stidiek.
+- [Speed art](https://www.youtube.com/watch?v=X0ffXjuhYd0) — vídeo de speed art con música de Stidiek; la pieza no aparece identificada en el título.
 - Un vídeo italiano utiliza «The Smoke Can’t Be Locked», de *Bad City*. [Ver en YouTube](https://www.youtube.com/watch?v=9MU7JdcR3I4).
 - «Sadness locked in a song», la pieza de Stidiek con más usos en vídeos: [un vídeo](https://www.youtube.com/watch?v=Ij2x5Fdg59Y) y [otro uso](https://www.youtube.com/watch?v=Pc6JQQaMw5U).
 - «Shooting star dandelion» aparece en un juego de disparos. [Ver el vídeo en YouTube](https://www.youtube.com/watch?v=3w5sbRpPH_A).
