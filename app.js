@@ -36,7 +36,8 @@ document.getElementById('resumen-catalogo').textContent =
   categoryCounts.instrumental + ' instrumentales · ' +
   categoryCounts.pendiente + ' letras por recuperar · ' +
   categoryCounts.recitado + ' con versión recitada · ' +
-  categoryCounts.verificar + ' por clasificar. Las categorías pueden solaparse.';
+  categoryCounts.verificar + ' por clasificar · ' +
+  categoryCounts.poema + ' poemas. Las categorías pueden solaparse.';
 for (const option of filter.options) {
   option.textContent += ' (' + categoryCounts[option.value] + ')';
 }
