@@ -294,3 +294,8 @@ El índice de [Stidiek · Music Lyrics](https://jiriartem.github.io/Stidiek_Musi
 - [Janice pudo escribir](https://jiriartem.github.io/Galaxiaplanism-lab/poesia/janice.html) — 9 poemas.
 - [Poemas III](https://jiriartem.github.io/Galaxiaplanism-lab/poesia/poemas-iii.html) — 15 poemas.
 - [En mi río](https://jiriartem.github.io/Galaxiaplanism-lab/poesia/en-mi-rio.html).
+
+
+## Poemas de otros autores
+
+- **«Las nubes» / «Nubes» — José Hierro.** Poema incorporado con su atribución y texto limpio, junto a la referencia de la lectura en directo publicada como [«Nubes - Live @ Corte Inglés»](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles). El índice lo incluye en **Poema**; no se atribuye a Stidiek.
