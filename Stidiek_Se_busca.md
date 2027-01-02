@@ -212,3 +212,5 @@ Consulta [Escanear](Escanear.md) para las hojas impresas pendientes de fotograf√
 - [Hoy no voy a despertarme](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2179739): letra completa publicada.
 
 - [Nacimiento de un villano / Basati baten jaiotza](https://jiriartem.github.io/Stidiek_Music_Lyrics/#nacimiento-de-un-villano): versiones paralelas en castellano y euskera; letra en euskera actualizada y grabaciones reunidas en una √∫nica ficha.
+
+- [Taxi](https://jiriartem.github.io/Stidiek_Music_Lyrics/#jamendo-2208585): letra y apuntes de posiciones incorporados desde el texto compartido por Stidiek.

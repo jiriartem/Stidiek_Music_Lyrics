@@ -181,7 +181,7 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [A través de mi](https://www.jamendo.com/track/2208592/a-traves-de-mi) | 03:07 | Instrumental |
 | [En blanco](https://www.jamendo.com/track/2208590/en-blanco) | 03:15 | Con voz |
 | [Excluido](https://www.jamendo.com/track/2208588/excluido) | 03:36 | Con voz |
-| [Taxi](https://www.jamendo.com/track/2208585/taxi) | 04:31 | Con voz |
+| [Taxi](https://www.jamendo.com/track/2208585/taxi) | 04:31 | Con voz · [letra](letras/taxi-letra.txt) · [letra y tablatura](letras/taxi-letra-con-tablatura.txt) |
 | [Negro](https://www.jamendo.com/track/2208583/negro) | 08:08 | Poema de Stidiek hecho canción · [letra](letras/negro-letra.txt) |
 | [Réquiem a los infinitos](https://www.jamendo.com/track/2191739/requiem-a-los-infinitos) | 03:57 | Instrumental |
 | [Hoy no voy a despertarme](https://www.jamendo.com/track/2179739/hoy-no-voy-a-despertarme) | 03:43 | Con voz · [letra](letras/hoy-no-voy-a-despertarme-letra.txt) |
