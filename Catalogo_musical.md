@@ -36,6 +36,7 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 - [educ@conTIC podcast #35: El Cine en la Educación](https://e-aprendizaje.es/2013/06/14/educcontic-podcast-35-el-cine-en-la-educacion/) — música: «Smoking Love», de *Bad City*.
 - Un vídeo italiano utiliza «The Smoke Can’t Be Locked», de *Bad City*. [Ver en YouTube](https://www.youtube.com/watch?v=9MU7JdcR3I4).
 - «Sadness locked in a song», la pieza de Stidiek con más usos en vídeos: [un vídeo](https://www.youtube.com/watch?v=Ij2x5Fdg59Y) y [otro uso](https://www.youtube.com/watch?v=Pc6JQQaMw5U).
+- «Shooting star dandelion» aparece en un juego de disparos. [Ver el vídeo en YouTube](https://www.youtube.com/watch?v=3w5sbRpPH_A).
 - **Celofan** — corto de animación dirigido por Erik Berlin. En el archivo aparece una referencia a «High and Slow». El [crédito público de SGAE Nova Autoria](https://academiadelcinema.cat/ca/actualitat/1399-els-premis-sgae-nova-autoria-se-celebren-el-dissabte-12-d-octubre-al-festival-de-cinema-fantastic-de-catalunya-sitges-2013) recoge «Pactum Serva», de Zero Project, como música original. El corto aparece en el [reel de Erik Berlin](https://vimeo.com/235638708#t=50s) (00:50).
 #### Radio
 
