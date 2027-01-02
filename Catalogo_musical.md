@@ -308,4 +308,4 @@ Estas obras aparecen también en la categoría **Poema** del índice, con los cr
 - **«Código deontológico»** — poema de Isabel Hualde; música de Stidiek. Incluye la versión recitada por Isabel y una versión instrumental.
 - **«Nunca»** — poema de Teresa Ramos; música de Stidiek.
 - **«Inventario»** — poema de Socorro Latasa; música de Stidiek; dedicado a Nati Goñi Idoate.
-- **«El Pozo»** — poema de Iosu Moracho Cortés; música e interpretación de Stidiek. Se interpretó en un acto en el Parlamento de Navarra relacionado con los problemas de las pateras y la inmigración.
+- **«El Pozo»** — poema de Iosu Moracho Cortés; música e interpretación de Stidiek. Se interpretó en un acto en el Parlamento de Navarra relacionado con la pérdida de vidas en pateras.
