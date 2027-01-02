@@ -34,6 +34,7 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 - [Orchidelia — a one minute film](https://vjlabor.blogspot.com/2010/11/) — corto de Vibeke Bertelsen. Música: «Boxing For a Job».
 - [Off Book: Type](https://vimeo.com/27205502) — vídeo de PBS Digital Studios. Stidiek figura entre los artistas de la banda sonora.
 - [educ@conTIC podcast #35: El Cine en la Educación](https://e-aprendizaje.es/2013/06/14/educcontic-podcast-35-el-cine-en-la-educacion/) — música: «Smoking Love», de *Bad City*.
+- Un vídeo italiano utiliza «The Smoke Can’t Be Locked», de *Bad City*. [Ver en YouTube](https://www.youtube.com/watch?v=9MU7JdcR3I4).
 - **Celofan** — corto de animación dirigido por Erik Berlin. En el archivo aparece una referencia a «High and Slow». El [crédito público de SGAE Nova Autoria](https://academiadelcinema.cat/ca/actualitat/1399-els-premis-sgae-nova-autoria-se-celebren-el-dissabte-12-d-octubre-al-festival-de-cinema-fantastic-de-catalunya-sitges-2013) recoge «Pactum Serva», de Zero Project, como música original. El corto aparece en el [reel de Erik Berlin](https://vimeo.com/235638708#t=50s) (00:50).
 #### Radio
 
