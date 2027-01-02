@@ -251,6 +251,8 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 - Last.fm presenta [What we must overcome (Trascender early version)](https://www.last.fm/es/music/Stidiek/_/What+we+must+overcome+(Trascender+early+version)), la versión inglesa temprana de Trascender.
 - Jamendo conserva [Nunca (de Teresa Ramos)](https://www.jamendo.com/track/2066789/nunca-de-teresa-ramos), [Código deontológico](https://www.jamendo.com/track/2056339/codigo-deontologico-del-poemario-de-isabel-hualde) e [Inventario](https://www.jamendo.com/track/2038039/inventario-a-nati-goni-idoate-2023).
 
+- **Weekend Protractor Machine** — canción de Stidiek. [Vídeo de referencia en YouTube](https://www.youtube.com/watch?v=1PFANvsVxeE).
+
 ## Cotejo de Last.fm
 
 Títulos, versiones y relaciones entre obras:
