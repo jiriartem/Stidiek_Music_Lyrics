@@ -50,7 +50,8 @@ El archivo reúne también trabajos de grabación y edición y otros créditos d
 
 Sección complementaria al catálogo de obras propias, para documentar actuaciones y participaciones en radio.
 
-- **Reciclarte** — concierto significativo. El repertorio se conserva en un PowerPoint. Entre las piezas identificadas figura «God Only Knows», versión de The Beach Boys incluida en *Pet Sounds*, interpretada como homenaje a Brian Wilson. También consta su interpretación en la librería Clarín. Actuación y versión de The Beach Boys.
+- **Reciclarte** — concierto significativo. El repertorio se conserva en un PowerPoint.
+- **Librería Clarín** — interpretación en directo de «God Only Knows», de The Beach Boys, como homenaje a Brian Wilson. Esta actuación fue bastante posterior a Reciclarte. [Ver la versión en YouTube](https://www.youtube.com/watch?v=zBt9Dd4v1a4).
 - **SER Navarra** — participaciones radiofónicas en «Música a otra parte», enlaces a las grabaciones del programa.
 
 El contexto instrumental y técnico se reúne en [Equipo y herramientas del estudio](Equipo.md).
