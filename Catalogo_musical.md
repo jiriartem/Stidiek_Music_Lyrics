@@ -26,7 +26,7 @@ Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en
 
 #### Participación técnica
 
-- ***Ultreia* (2014)** — cortometraje paraguayo de Leticia Galeano. Participé como técnico de sonido. La película cuenta el viaje de Laura, que atraviesa un momento de desconcierto y falta de trabajo. Es una producción distinta de la serie documental homónima de Navarra Televisión sobre el Camino de Santiago. [Referencia del Centro de Documentación y Estudios](https://cde.org.py/conversatorio-asunciones-sobre-mujer-y-sociedad/) · [apoyo de la Secretaría Nacional de Cultura de Paraguay](https://cultura.gov.py/2015/06/nueve-proyectos-audiovisuales-reciben-apoyo-de-cultura/).
+- ***Ultreia* (2014)** — cortometraje paraguayo de Leticia Galeano. Participé como técnico de sonido. La película cuenta el viaje de Laura, que atraviesa un momento de desconcierto y falta de trabajo. [Ver el cortometraje en YouTube](https://www.youtube.com/watch?v=DwCchxtoxEY). Es una producción distinta de la serie documental homónima de Navarra Televisión sobre el Camino de Santiago. [Referencia del Centro de Documentación y Estudios](https://cde.org.py/conversatorio-asunciones-sobre-mujer-y-sociedad/) · [apoyo de la Secretaría Nacional de Cultura de Paraguay](https://cultura.gov.py/2015/06/nueve-proyectos-audiovisuales-reciben-apoyo-de-cultura/).
 
 #### Vídeos, pódcast y otras apariciones
 
