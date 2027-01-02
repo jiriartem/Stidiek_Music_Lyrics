@@ -9,8 +9,10 @@ También en [mi perfil de Hispasonic](https://www.hispasonic.com/usuarios/stidie
 | Categoría | Equipo |
 | --- | --- |
 | Interfaces de audio | Line 6 Toneport UX2; Yamaha AG06 (mezclador e interfaz USB) |
-| Controladores MIDI | M-Audio Keystation Pro 88; Native Instruments Komplete Kontrol A49 |
-| Teclados y sintetizadores | Casio CT-S1; Casio CTK-671; Casio VL-Tone VL-1 |
+| Controladores MIDI | M-Audio Keystation Pro 88; Native Instruments Komplete Kontrol A49; teclado Behringer (modelo no legible); controlador de guitarra You Rock Guitar |
+| Teclados y sintetizadores | Casio CT-S1; Casio CTK-671; Casio VL-Tone VL-1; teclado compacto con controles y pantalla (modelo no legible) |
+| Microfonía | Micrófono de condensador MXL con soporte antivibración y filtro antipop (modelo no legible) |
+| Audio de ordenador y monitorización | Equipo de audio Creative y sistema de altavoces con subwoofer Creative (modelos no legibles) |
 | Guitarras | Heart Art Pretty (eléctrica); MEMPHIS (electroacústica fina) |
 | Amplificación | ENGL Screamer 50 E-330 |
 | Modeladores y efectos de guitarra | Line 6 POD X3; Line 6 POD XT (formato de riñón); Line 6 Floor Pod Plus; Zoom G1 FOUR; Zoom G3; Zoom MS-50G; Zoom MS-60B; Zoom MS-70CDR; pedal selector A/B/Y |
