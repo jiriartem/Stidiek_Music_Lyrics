@@ -8,12 +8,12 @@ También en [mi perfil de Hispasonic](https://www.hispasonic.com/usuarios/stidie
 
 | Categoría | Equipo |
 | --- | --- |
-| Interfaz de audio | Line 6 Toneport UX2 |
+| Interfaces de audio | Line 6 Toneport UX2; Yamaha AG06 (mezclador e interfaz USB) |
 | Controladores MIDI | M-Audio Keystation Pro 88; Native Instruments Komplete Kontrol A49 |
 | Teclados y sintetizadores | Casio CT-S1; Casio CTK-671; Casio VL-Tone VL-1 |
 | Guitarras | Heart Art Pretty (eléctrica); MEMPHIS (electroacústica fina) |
 | Amplificación | ENGL Screamer 50 E-330 |
-| Efectos de guitarra | Line 6 Floor Pod Plus; Zoom G3; Zoom MS-70CDR |
+| Efectos de guitarra | Line 6 Floor Pod Plus; Zoom G1 FOUR; Zoom G3; Zoom MS-50G; Zoom MS-60B; Zoom MS-70CDR; pedal selector A/B/Y |
 
 ## Software musical
 
