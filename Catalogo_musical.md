@@ -242,7 +242,7 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [Giotto](https://www.jamendo.com/track/1890774/giotto) | 02:00 | Instrumental |
 | [ZityZen](https://www.jamendo.com/track/1767659/zityzen) | 02:20 | Instrumental |
 | [Zerhotz](https://www.jamendo.com/track/1763477/zerhotz) | 03:43 | Instrumental |
-| [Nubes - Live @ Corte Inglés](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) | 04:15 | Poema «Las nubes» de José Hierro, musicado e interpretado por Stidiek · grabación en directo |
+| [Nubes - Live @ Corte Inglés](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) | 04:15 | Poema «Las nubes» de José Hierro · música e interpretación de Stidiek · colaboración creada en cuestión de días; el audio no es una grabación del evento |
 | [Desberdinek Arteko Antolaketa](https://www.jamendo.com/track/1708558/desberdinek-arteko-antolaketa) | 08:58 | Instrumental |
 | [Antigravitatearen Erreinua](https://www.jamendo.com/track/1708553/antigravitatearen-erreinua) | 05:28 | Instrumental |
 | [Autoportrait Anonyme](https://www.jamendo.com/track/1633314/autoportrait-anonyme) | 03:16 | Instrumental |
@@ -298,4 +298,4 @@ El índice de [Stidiek · Music Lyrics](https://jiriartem.github.io/Stidiek_Musi
 
 ## Poemas de otros autores
 
-- **«Las nubes» / «Nubes» — poema de José Hierro, musicado e interpretado por Stidiek.** La grabación en directo se publicó como [«Nubes - Live @ Corte Inglés»](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles). El índice lo incluye en **Poema** y conserva por separado los créditos del texto y de la música.
+- **«Las nubes» / «Nubes» — poema de José Hierro, musicado e interpretado por Stidiek.** La colaboración se solicitó para El Corte Inglés y se compuso, grabó e interpretó en cuestión de días. El audio publicado como [«Nubes - Live @ Corte Inglés»](https://www.jamendo.com/track/1760399/nubes-live-corte-ingles) no es una grabación del evento. El índice lo incluye en **Poema** y conserva por separado los créditos del texto y de la música.
