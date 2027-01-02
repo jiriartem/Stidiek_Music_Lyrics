@@ -8,13 +8,19 @@
 
 ## Estado del inventario
 
-El inventario reúne los 11 álbumes y sus singles. **113 grabaciones catalogadas** (73 pistas de álbumes y 40 singles); **73 grabaciones instrumentales**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. En el índice web se presenta una sola ficha por obra; las pistas y los enlaces de cada álbum permanecen separados dentro de esa ficha. Las categorías pueden solaparse cuando hay versiones de distinto tipo. Consulta la [lista de instrumentales](Instrumentales.md).
+El inventario reúne los 11 álbumes y sus singles. **112 grabaciones catalogadas** (73 pistas de álbumes y 39 singles); **73 grabaciones instrumentales**. Se cuentan grabaciones y versiones publicadas, aunque compartan composición. En el índice web se presenta una sola ficha por obra; las pistas y los enlaces de cada álbum permanecen separados dentro de esa ficha. Las categorías pueden solaparse cuando hay versiones de distinto tipo. Consulta la [lista de instrumentales](Instrumentales.md).
 
 Las nueve pistas del álbum «Bad City» son instrumentales. Versión cantada en francés, si se incorpora: letra de Stéphane Deprost. Las dos pistas de título idéntico «Código deontológico» conservan sus identificadores individuales: una de ellas es instrumental; la etiqueta filmscore corresponde a la pista 2128845.
 
 ## Otras facetas de la actividad musical
 
-El archivo reúne también grabaciones de otros artistas, trabajos de grabación y edición, otras colaboraciones y sus créditos de autoría y participación técnica. En InVerso Troupe, «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
+### Grabaciones de otros artistas y colaboraciones
+
+- **Rockefeller (Vitoria-Gasteiz)** — «No hay corazón», grabación del grupo. [Jamendo](https://www.jamendo.com/track/2234228/no-hay-corazon).
+- **Spoilt** — participé como teclista. [Ficha del grupo en Last.fm](https://www.last.fm/es/music/Spoilt).
+- **InVerso Troupe** — «Louis» y «Les mouchoirs» son canciones de Stephan Deprost.
+
+El archivo reúne también trabajos de grabación y edición, otras colaboraciones y sus créditos de autoría y participación técnica.
 
 ## Conciertos y actuaciones
 
@@ -175,7 +181,7 @@ El contexto instrumental y técnico se reúne en [Equipo y herramientas del estu
 | [Un día frío](https://www.jamendo.com/track/2236446/un-dia-frio) | 04:21 | Con voz |
 | [Blue Winter](https://www.jamendo.com/track/2236445/blue-winter) | 03:30 | Con voz |
 | [Retorno (Theremin mix)](https://www.jamendo.com/track/2234294/retorno-theremin-mix) | 03:30 | Instrumental |
-| [No hay corazón](https://www.jamendo.com/track/2234228/no-hay-corazon) | 04:50 | Con voz |
+
 | [Desenredarse](https://www.jamendo.com/track/2223762/desenredarse) | 02:29 | Con voz |
 | [Olagarro txikiena (Antiheroica)](https://www.jamendo.com/track/2209180/olagarro-txikiena-antiheroica) | 09:57 | Instrumental |
 | [A través de mi](https://www.jamendo.com/track/2208592/a-traves-de-mi) | 03:07 | Instrumental |
